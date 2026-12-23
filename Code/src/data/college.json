@@ -1,0 +1,85 @@
+{
+  "general": {
+    "collegeName": { "value": "High Tech Engineering and Technology", "isPlaceholder": false },
+    "shortName": { "value": "HTET", "isPlaceholder": false },
+    "collegeType": { "value": "Private Engineering College", "isPlaceholder": false },
+    "established": { "value": 2012, "isPlaceholder": false },
+    "collegeCode": { "value": "HTET2026", "isPlaceholder": false },
+    "university": { "value": "Advanced Technical University (Fictional)", "isPlaceholder": true },
+    "affiliation": { "value": "State Technical Education Board (Fictional)", "isPlaceholder": true },
+    "approval": { "value": "Demo AI-generated approval information", "isPlaceholder": true },
+    "accreditation": { "value": "Fictional Grade A+", "isPlaceholder": true },
+    "institutionCategory": { "value": "Engineering and Technology", "isPlaceholder": false },
+    "campusType": { "value": "Urban campus", "isPlaceholder": false },
+    "campusArea": { "value": "300 acres", "acres": 300, "isPlaceholder": false },
+    "languageOfInstruction": { "value": "English", "isPlaceholder": false },
+    "academicSystem": { "value": "Semester system", "isPlaceholder": false },
+    "workingDays": { "value": "Monday to Saturday", "isPlaceholder": false },
+    "collegeTiming": { "value": "9:00 AM to 4:30 PM", "isPlaceholder": false },
+    "academicYear": { "value": "2023–2027", "isPlaceholder": false }
+  },
+  "contact": {
+    "address": { "value": "Plot No. 45, Knowledge Park", "isPlaceholder": false },
+    "area": { "value": "Tech Valley", "isPlaceholder": false },
+    "city": { "value": "Vijayawada", "isPlaceholder": false },
+    "district": { "value": "NTR District", "isPlaceholder": false },
+    "state": { "value": "Andhra Pradesh", "isPlaceholder": false },
+    "country": { "value": "India", "isPlaceholder": false },
+    "pinCode": { "value": "520099", "note": "fictional demo address", "isPlaceholder": true },
+    "phone": { "value": "+91-00000-00000", "note": "placeholder", "isPlaceholder": true },
+    "alternativePhone": { "value": "+91-11111-11111", "note": "placeholder", "isPlaceholder": true },
+    "generalEmail": { "value": "info@htet.example", "isPlaceholder": true },
+    "website": { "value": "www.htet.example", "isPlaceholder": true },
+    "admissionEmail": { "value": "admissions@htet.example", "isPlaceholder": true },
+    "principalEmail": { "value": "principal@htet.example", "isPlaceholder": true }
+  },
+  "leadership": [
+    { "position": "Chairman", "name": "Dr. R. Vikram Rao", "experienceYears": 25, "experienceLabel": "25 years" },
+    { "position": "Vice Chairman", "name": "Mr. K. Arjun Kumar", "experienceYears": 18, "experienceLabel": "18 years" },
+    { "position": "Secretary", "name": "Mrs. S. Kavitha Devi", "experienceYears": 15, "experienceLabel": "15 years" },
+    { "position": "Principal", "name": "Dr. P. Suresh Varma", "experienceYears": 22, "experienceLabel": "22 years" },
+    { "position": "Vice Principal", "name": "Dr. M. Anil Kumar", "experienceYears": 17, "experienceLabel": "17 years" },
+    { "position": "Academic Dean", "name": "Dr. N. Prakash", "experienceYears": 15, "experienceLabel": "15 years" },
+    { "position": "Placement Officer", "name": "Mr. Rahul Sharma", "experienceYears": 10, "experienceLabel": "10 years" },
+    { "position": "Examination Controller", "name": "Dr. V. Ramesh", "experienceYears": 14, "experienceLabel": "14 years" },
+    { "position": "Administrative Officer", "name": "Mr. K. Srinivas", "experienceYears": 12, "experienceLabel": "12 years" }
+  ],
+  "admissions": {
+    "admissionType": { "value": "Undergraduate and Postgraduate", "isPlaceholder": false },
+    "postgraduateNote": { "value": "Postgraduate admissions (details on request)", "isPlaceholder": false },
+    "eligibility": { "value": "10+2 or equivalent", "isPlaceholder": false },
+    "requiredSubjects": { "value": "Mathematics, Physics, and Chemistry", "isPlaceholder": false },
+    "entranceExamination": { "value": "State Engineering Entrance (fictional)", "isPlaceholder": true },
+    "directAdmission": { "value": "Subject to eligibility criteria", "sourceNote": "Subject to demo eligibility criteria", "isPlaceholder": true },
+    "applicationMode": { "value": "Online", "isPlaceholder": false },
+    "applicationFee": { "value": "₹500", "numericValue": 500, "sourceNote": "Rendered from broken currency glyph ■500 (fictional) in source PDF", "isPlaceholder": true },
+    "counselling": { "value": "Online and offline", "isPlaceholder": false },
+    "admissionOffice": { "value": "Block A, Ground Floor", "isPlaceholder": false }
+  },
+  "departmentsSummary": {
+    "totalDepartments": 2,
+    "totalBTechBranches": 2,
+    "academicSystem": "Semester System",
+    "academicYear": "2023–2027"
+  },
+  "departments": [
+    {
+      "code": "CSE",
+      "name": "Computer Science and Engineering",
+      "hod": "Dr. A. Kiran",
+      "degree": "B.Tech",
+      "batchSize": 45,
+      "rollRange": "HTECSE001–HTECSE045",
+      "subjectRange": "HTC01–HTC72"
+    },
+    {
+      "code": "ECE",
+      "name": "Electronics and Communication Engineering",
+      "hod": "Dr. V. Swathi",
+      "degree": "B.Tech",
+      "batchSize": 40,
+      "rollRange": "HTEECE001–HTEECE040",
+      "subjectRange": "HTE01–HTE70"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "audience": "Students, Placement Officer",
+  "access": "public",
+  "qa_pairs": [
+    {"id": "HTET-PLC-001", "q": "What is the placement eligibility criteria?", "alt_q": ["can I apply for placements"], "a": "Minimum CGPA 6.5, no active backlogs, 75% attendance, no pending disciplinary action [DEMO].", "source": "14_Placement_and_Internship_Policies.md, HTET-PLC-001"},
+    {"id": "HTET-INT-001", "q": "Is an internship compulsory?", "alt_q": ["internship requirement"], "a": "Yes. Each student completes at least one 6-week internship in the 3rd or 4th year, approved in advance by the HOD [DEMO].", "source": "14_Placement_and_Internship_Policies.md, HTET-INT-001"},
+    {"id": "HTET-PLC-003", "q": "Can I reject a placement offer?", "alt_q": ["offer rejection"], "a": "Once accepted, an offer cannot be rejected later without a written reason accepted by the Placement Officer.", "source": "14_Placement_and_Internship_Policies.md, HTET-PLC-003"}
+  ]
+}

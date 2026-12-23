@@ -1,0 +1,2737 @@
+{
+  "branch": "ECE",
+  "section": "A",
+  "semesters": {
+    "1": {
+      "year": "1st Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE01",
+            "subject": "Engineering Physics",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE09",
+            "subject": "Computer Programming Laboratory",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE06",
+            "subject": "IT Workshop",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTE03",
+            "subject": "Basic Electrical & Electronics Engineering",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE01",
+            "subject": "Engineering Physics",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE04",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTE08",
+            "subject": "Electrical & Electronics Engineering Workshop",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE07",
+            "subject": "Engineering Physics Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE04",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE02",
+            "subject": "Linear Algebra & Calculus",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE03",
+            "subject": "Basic Electrical & Electronics Engineering",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE09",
+            "subject": "Computer Programming Laboratory",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE06",
+            "subject": "IT Workshop",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE05",
+            "subject": "Introduction to Programming",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTE02",
+            "subject": "Linear Algebra & Calculus",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE05",
+            "subject": "Introduction to Programming",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE10",
+            "subject": "NSS / NCC / Community Service",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE07",
+            "subject": "Engineering Physics Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE04",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE01",
+            "subject": "Engineering Physics",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE05",
+            "subject": "Introduction to Programming",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE03",
+            "subject": "Basic Electrical & Electronics Engineering",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE02",
+            "subject": "Linear Algebra & Calculus",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "2": {
+      "year": "1st Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE15",
+            "subject": "Electronic Devices and Circuits",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE19",
+            "subject": "Electronics Workshop / Laboratory",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE16",
+            "subject": "Communicative English Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE13",
+            "subject": "Differential Equations & Vector Calculus",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTE15",
+            "subject": "Electronic Devices and Circuits",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE11",
+            "subject": "Communicative English",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE11*",
+            "subject": "Basic Civil & Mechanical Engineering",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1,
+            "needs_review": true
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTE18",
+            "subject": "Engineering Workshop",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE17",
+            "subject": "Engineering Chemistry Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE11*",
+            "subject": "Basic Civil & Mechanical Engineering",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1,
+            "needs_review": true
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE11",
+            "subject": "Communicative English",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE19",
+            "subject": "Electronics Workshop / Laboratory",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE16",
+            "subject": "Communicative English Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE13",
+            "subject": "Differential Equations & Vector Calculus",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTE11*",
+            "subject": "Basic Civil & Mechanical Engineering",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1,
+            "needs_review": true
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE20",
+            "subject": "Health and Wellness, Yoga and Sports",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE17",
+            "subject": "Engineering Chemistry Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE13",
+            "subject": "Differential Equations & Vector Calculus",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE11",
+            "subject": "Communicative English",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE15",
+            "subject": "Electronic Devices and Circuits",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "3": {
+      "year": "2nd Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE28",
+            "subject": "Python Programming Laboratory",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE27",
+            "subject": "Digital System Design Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE25",
+            "subject": "Probability Theory and Stochastic Processes",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTE21",
+            "subject": "Electronic Circuit Analysis",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE24",
+            "subject": "Electromagnetic Waves and Transmission Lines",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE29",
+            "subject": "Skill Development Course",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE26",
+            "subject": "Electronic Devices and Circuits Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE24",
+            "subject": "Electromagnetic Waves and Transmission Lines",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE22",
+            "subject": "Signals and Systems",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE21",
+            "subject": "Electronic Circuit Analysis",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE27",
+            "subject": "Digital System Design Laboratory",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE28",
+            "subject": "Python Programming Laboratory",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE22",
+            "subject": "Signals and Systems",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE23",
+            "subject": "Digital System Design",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE21",
+            "subject": "Electronic Circuit Analysis",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTE25",
+            "subject": "Probability Theory and Stochastic Processes",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE24",
+            "subject": "Electromagnetic Waves and Transmission Lines",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE23",
+            "subject": "Digital System Design",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE25",
+            "subject": "Probability Theory and Stochastic Processes",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE26",
+            "subject": "Electronic Devices and Circuits Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE22",
+            "subject": "Signals and Systems",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE23",
+            "subject": "Digital System Design",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "4": {
+      "year": "2nd Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE31",
+            "subject": "Linear IC Applications",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE34",
+            "subject": "Electronic Circuit Analysis Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE30",
+            "subject": "Analog Communications",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE33",
+            "subject": "Control Systems",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE37",
+            "subject": "Universal Human Values",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE30",
+            "subject": "Analog Communications",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE32",
+            "subject": "Analog and Digital Electronics",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE37",
+            "subject": "Universal Human Values",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE36",
+            "subject": "Linear IC Applications Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTE32",
+            "subject": "Analog and Digital Electronics",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE37",
+            "subject": "Universal Human Values",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE31",
+            "subject": "Linear IC Applications",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE33",
+            "subject": "Control Systems",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE35",
+            "subject": "Analog Communications Laboratory",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE32",
+            "subject": "Analog and Digital Electronics",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE38",
+            "subject": "Skill Development Course",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTE35",
+            "subject": "Analog Communications Laboratory",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE34",
+            "subject": "Electronic Circuit Analysis Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE33",
+            "subject": "Control Systems",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE30",
+            "subject": "Analog Communications",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE31",
+            "subject": "Linear IC Applications",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE36",
+            "subject": "Linear IC Applications Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "5": {
+      "year": "3rd Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE42",
+            "subject": "Digital Signal Processing",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE40",
+            "subject": "Microprocessors and Microcontrollers",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE46",
+            "subject": "Digital Signal Processing Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE45",
+            "subject": "Microprocessors Laboratory",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE43",
+            "subject": "Professional Elective - I",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTE40",
+            "subject": "Microprocessors and Microcontrollers",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE39",
+            "subject": "Digital Communications",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE43",
+            "subject": "Professional Elective - I",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE44",
+            "subject": "Digital Communications Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE42",
+            "subject": "Digital Signal Processing",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE46",
+            "subject": "Digital Signal Processing Laboratory",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE39",
+            "subject": "Digital Communications",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE41",
+            "subject": "Antennas and Wave Propagation",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE47",
+            "subject": "Skill Development Course",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE44",
+            "subject": "Digital Communications Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE43",
+            "subject": "Professional Elective - I",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE39",
+            "subject": "Digital Communications",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE42",
+            "subject": "Digital Signal Processing",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE41",
+            "subject": "Antennas and Wave Propagation",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE40",
+            "subject": "Microprocessors and Microcontrollers",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE41",
+            "subject": "Antennas and Wave Propagation",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE45",
+            "subject": "Microprocessors Laboratory",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "6": {
+      "year": "3rd Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE53",
+            "subject": "VLSI Design Laboratory",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE56",
+            "subject": "Internship",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE49",
+            "subject": "Computer Networks",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE51",
+            "subject": "Professional Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTE52",
+            "subject": "Open Elective - I",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE51",
+            "subject": "Professional Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE54",
+            "subject": "Microwave Engineering Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTE55",
+            "subject": "Mini Project",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE52",
+            "subject": "Open Elective - I",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE49",
+            "subject": "Computer Networks",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE50",
+            "subject": "Microwave Engineering",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE54",
+            "subject": "Microwave Engineering Laboratory",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE55",
+            "subject": "Mini Project",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE48",
+            "subject": "VLSI Design",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE48",
+            "subject": "VLSI Design",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE52",
+            "subject": "Open Elective - I",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE51",
+            "subject": "Professional Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE49",
+            "subject": "Computer Networks",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE50",
+            "subject": "Microwave Engineering",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE48",
+            "subject": "VLSI Design",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE50",
+            "subject": "Microwave Engineering",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE53",
+            "subject": "VLSI Design Laboratory",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "7": {
+      "year": "4th Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTE63",
+            "subject": "Embedded Systems Laboratory",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE62",
+            "subject": "Optical Communications Laboratory",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE57",
+            "subject": "Optical Communications",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE58",
+            "subject": "Embedded Systems",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE65",
+            "subject": "Seminar",
+            "faculty": "Dr. Radhika Kota",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE57",
+            "subject": "Optical Communications",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE60",
+            "subject": "Professional Elective - IV",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE61",
+            "subject": "Open Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE63",
+            "subject": "Embedded Systems Laboratory",
+            "faculty": "Dr. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE58",
+            "subject": "Embedded Systems",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE58",
+            "subject": "Embedded Systems",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE64",
+            "subject": "Project Work - Phase I",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE60",
+            "subject": "Professional Elective - IV",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE59",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE61",
+            "subject": "Open Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE62",
+            "subject": "Optical Communications Laboratory",
+            "faculty": "Dr. Srinivasa Naidu",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE59",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTE57",
+            "subject": "Optical Communications",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTE64",
+            "subject": "Project Work - Phase I",
+            "faculty": "Ms. Kavitha Kumari",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE60",
+            "subject": "Professional Elective - IV",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTE61",
+            "subject": "Open Elective - II",
+            "faculty": "Dr. Sridevi Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTE59",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "8": {
+      "year": "4th Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTE66",
+            "subject": "Professional Elective - V",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE69",
+            "subject": "Internship / Industrial Training",
+            "faculty": "Dr. Venkata Murthy",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTE67",
+            "subject": "Open Elective - III",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTE66",
+            "subject": "Professional Elective - V",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE68",
+            "subject": "Project Work - Phase II",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTE70",
+            "subject": "Comprehensive Viva-Voce",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTE67",
+            "subject": "Open Elective - III",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTE68",
+            "subject": "Project Work - Phase II",
+            "faculty": "Dr. Kavitha Vemula",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTE66",
+            "subject": "Professional Elective - V",
+            "faculty": "Dr. Prasanna Naidu",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTE67",
+            "subject": "Open Elective - III",
+            "faculty": "Dr. Radhika Naidu",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    }
+  }
+}

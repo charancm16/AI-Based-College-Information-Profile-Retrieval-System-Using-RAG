@@ -1,0 +1,2734 @@
+{
+  "branch": "CSE",
+  "section": "A",
+  "semesters": {
+    "1": {
+      "year": "1st Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC05",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC10",
+            "subject": "Engineering Workshop",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC07",
+            "subject": "Applied Physics Laboratory",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC04",
+            "subject": "Basic Electrical and Electronics Engineering",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC06",
+            "subject": "English / Communication Skills",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC01",
+            "subject": "Mathematics - I",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC03",
+            "subject": "Programming for Problem Solving",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTC09",
+            "subject": "Basic Electrical Engineering Laboratory",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC08",
+            "subject": "Programming for Problem Solving Laboratory",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC05",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC02",
+            "subject": "Applied Physics",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC01",
+            "subject": "Mathematics - I",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC06",
+            "subject": "English / Communication Skills",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC07",
+            "subject": "Applied Physics Laboratory",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC09",
+            "subject": "Basic Electrical Engineering Laboratory",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC04",
+            "subject": "Basic Electrical and Electronics Engineering",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC05",
+            "subject": "Engineering Graphics",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC03",
+            "subject": "Programming for Problem Solving",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC04",
+            "subject": "Basic Electrical and Electronics Engineering",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC08",
+            "subject": "Programming for Problem Solving Laboratory",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC02",
+            "subject": "Applied Physics",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC06",
+            "subject": "English / Communication Skills",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC01",
+            "subject": "Mathematics - I",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC03",
+            "subject": "Programming for Problem Solving",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC02",
+            "subject": "Applied Physics",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "2": {
+      "year": "1st Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC20",
+            "subject": "Engineering Workshop",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC17",
+            "subject": "Engineering Chemistry Laboratory",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTC13",
+            "subject": "Basic Civil and Mechanical Engineering",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC16",
+            "subject": "Communicative English",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC15",
+            "subject": "Digital Logic Design",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC11",
+            "subject": "Mathematics - II",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC14",
+            "subject": "Data Structures",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTC19",
+            "subject": "IT Workshop",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC18",
+            "subject": "Data Structures Laboratory",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC14",
+            "subject": "Data Structures",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC11",
+            "subject": "Mathematics - II",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC15",
+            "subject": "Digital Logic Design",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC16",
+            "subject": "Communicative English",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC17",
+            "subject": "Engineering Chemistry Laboratory",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC19",
+            "subject": "IT Workshop",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTC15",
+            "subject": "Digital Logic Design",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC13",
+            "subject": "Basic Civil and Mechanical Engineering",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC18",
+            "subject": "Data Structures Laboratory",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC16",
+            "subject": "Communicative English",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC12",
+            "subject": "Engineering Chemistry",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC14",
+            "subject": "Data Structures",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC11",
+            "subject": "Mathematics - II",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC13",
+            "subject": "Basic Civil and Mechanical Engineering",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "3": {
+      "year": "2nd Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTC27",
+            "subject": "DBMS Laboratory",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC21",
+            "subject": "Discrete Mathematics",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC26",
+            "subject": "OOP Laboratory",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC24",
+            "subject": "Database Management Systems",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTC29",
+            "subject": "Skill Development Course",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC30",
+            "subject": "Environmental Science",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC21",
+            "subject": "Discrete Mathematics",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC22",
+            "subject": "Mathematics - III",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTC30",
+            "subject": "Environmental Science",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC25",
+            "subject": "Operating Systems",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC28",
+            "subject": "Operating Systems Laboratory",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC28",
+            "subject": "Operating Systems Laboratory",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC27",
+            "subject": "DBMS Laboratory",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC24",
+            "subject": "Database Management Systems",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC22",
+            "subject": "Mathematics - III",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC23",
+            "subject": "Object Oriented Programming",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC24",
+            "subject": "Database Management Systems",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC21",
+            "subject": "Discrete Mathematics",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC25",
+            "subject": "Operating Systems",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC23",
+            "subject": "Object Oriented Programming",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC30",
+            "subject": "Environmental Science",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC26",
+            "subject": "OOP Laboratory",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC25",
+            "subject": "Operating Systems",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC22",
+            "subject": "Mathematics - III",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC23",
+            "subject": "Object Oriented Programming",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "4": {
+      "year": "2nd Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTC37",
+            "subject": "Design and Analysis of Algorithms Laboratory",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC33",
+            "subject": "Software Engineering",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC35",
+            "subject": "Probability and Statistics",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC31",
+            "subject": "Computer Networks",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC32",
+            "subject": "Design and Analysis of Algorithms",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTC39",
+            "subject": "Web Technologies Laboratory",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC40",
+            "subject": "Skill Development Course",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC33",
+            "subject": "Software Engineering",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTC39",
+            "subject": "Web Technologies Laboratory",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC31",
+            "subject": "Computer Networks",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC35",
+            "subject": "Probability and Statistics",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC36",
+            "subject": "Computer Networks Laboratory",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC37",
+            "subject": "Design and Analysis of Algorithms Laboratory",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC32",
+            "subject": "Design and Analysis of Algorithms",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC34",
+            "subject": "Formal Languages and Automata Theory",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC35",
+            "subject": "Probability and Statistics",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTC34",
+            "subject": "Formal Languages and Automata Theory",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC32",
+            "subject": "Design and Analysis of Algorithms",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC36",
+            "subject": "Computer Networks Laboratory",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC38",
+            "subject": "Software Engineering Laboratory",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC31",
+            "subject": "Computer Networks",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC33",
+            "subject": "Software Engineering",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC34",
+            "subject": "Formal Languages and Automata Theory",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC38",
+            "subject": "Software Engineering Laboratory",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "5": {
+      "year": "3rd Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTC48",
+            "subject": "Artificial Intelligence Laboratory",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC41",
+            "subject": "Machine Learning",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC46",
+            "subject": "Machine Learning Laboratory",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC42",
+            "subject": "Computer Organization and Architecture",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": "HTC47",
+            "subject": "Compiler Design Laboratory",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC45",
+            "subject": "Professional Elective - I",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC44",
+            "subject": "Artificial Intelligence",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC43",
+            "subject": "Compiler Design",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC42",
+            "subject": "Computer Organization and Architecture",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC42",
+            "subject": "Computer Organization and Architecture",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC41",
+            "subject": "Machine Learning",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC45",
+            "subject": "Professional Elective - I",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC43",
+            "subject": "Compiler Design",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC44",
+            "subject": "Artificial Intelligence",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC47",
+            "subject": "Compiler Design Laboratory",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTC49",
+            "subject": "Skill Development Course",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC46",
+            "subject": "Machine Learning Laboratory",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC41",
+            "subject": "Machine Learning",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC48",
+            "subject": "Artificial Intelligence Laboratory",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC44",
+            "subject": "Artificial Intelligence",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC45",
+            "subject": "Professional Elective - I",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC43",
+            "subject": "Compiler Design",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "6": {
+      "year": "3rd Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTC57",
+            "subject": "Mini Project",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC50",
+            "subject": "Cloud Computing",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC52",
+            "subject": "Software Project Management",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC54",
+            "subject": "Open Elective - I",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC51",
+            "subject": "Cryptography and Network Security",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC57",
+            "subject": "Mini Project",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC56",
+            "subject": "Network Security Laboratory",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC53",
+            "subject": "Professional Elective - II",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC52",
+            "subject": "Software Project Management",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC58",
+            "subject": "Internship / Skill Development Course",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC55",
+            "subject": "Cloud Computing Laboratory",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC51",
+            "subject": "Cryptography and Network Security",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC50",
+            "subject": "Cloud Computing",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC54",
+            "subject": "Open Elective - I",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC53",
+            "subject": "Professional Elective - II",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC56",
+            "subject": "Network Security Laboratory",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC55",
+            "subject": "Cloud Computing Laboratory",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC54",
+            "subject": "Open Elective - I",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC50",
+            "subject": "Cloud Computing",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC51",
+            "subject": "Cryptography and Network Security",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC52",
+            "subject": "Software Project Management",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC53",
+            "subject": "Professional Elective - II",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "7": {
+      "year": "4th Year",
+      "term": "Odd Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": "HTC61",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": "HTC62",
+            "subject": "Professional Elective - IV",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC59",
+            "subject": "Deep Learning",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC63",
+            "subject": "Open Elective - II",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC65",
+            "subject": "IoT Laboratory",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC63",
+            "subject": "Open Elective - II",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC60",
+            "subject": "Internet of Things (IoT)",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC62",
+            "subject": "Professional Elective - IV",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC64",
+            "subject": "Deep Learning Laboratory",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC61",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC65",
+            "subject": "IoT Laboratory",
+            "faculty": "Ms. Narayana Dasari",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC59",
+            "subject": "Deep Learning",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC62",
+            "subject": "Professional Elective - IV",
+            "faculty": "Mr. Srinivasa Chowdary",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC60",
+            "subject": "Internet of Things (IoT)",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTC66",
+            "subject": "Project Work - Phase I",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC60",
+            "subject": "Internet of Things (IoT)",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": "HTC67",
+            "subject": "Seminar",
+            "faculty": "Ms. Ramesh Nallamilli",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": "HTC63",
+            "subject": "Open Elective - II",
+            "faculty": "Mr. Srikanth Kota",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC59",
+            "subject": "Deep Learning",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": "HTC61",
+            "subject": "Professional Elective - III",
+            "faculty": "Dr. Kalyani Varma",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC64",
+            "subject": "Deep Learning Laboratory",
+            "faculty": "Dr. Padmaja Yadav",
+            "type": "Laboratory",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC66",
+            "subject": "Project Work - Phase I",
+            "faculty": "Ms. Madhavi Bhupathi",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    },
+    "8": {
+      "year": "4th Year",
+      "term": "Even Term",
+      "periods": [
+        {
+          "id": "P1",
+          "time": "9:00-9:55"
+        },
+        {
+          "id": "P2",
+          "time": "9:55-10:50"
+        },
+        {
+          "id": "P3",
+          "time": "11:05-12:00"
+        },
+        {
+          "id": "P4",
+          "time": "12:00-12:55"
+        },
+        {
+          "id": "P5",
+          "time": "1:40-2:35"
+        },
+        {
+          "id": "P6",
+          "time": "2:35-3:30"
+        },
+        {
+          "id": "P7",
+          "time": "3:30-4:25"
+        }
+      ],
+      "breaks": [
+        {
+          "id": "TEA",
+          "time": "10:50-11:05",
+          "afterPeriod": "P2"
+        },
+        {
+          "id": "LUNCH",
+          "time": "12:55-1:40",
+          "afterPeriod": "P4"
+        }
+      ],
+      "days": {
+        "Mon": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": "HTC70",
+            "subject": "Project Work - Phase II",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P5",
+            "code": "HTC68",
+            "subject": "Professional Elective - V",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Tue": [
+          {
+            "period": "P1",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC68",
+            "subject": "Professional Elective - V",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Wed": [
+          {
+            "period": "P1",
+            "code": "HTC72",
+            "subject": "Comprehensive Viva-Voce",
+            "faculty": "Dr. Jagadish Tadepalli",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": "HTC69",
+            "subject": "Open Elective - III",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": "HTC68",
+            "subject": "Professional Elective - V",
+            "faculty": "Ms. Padmaja Rao",
+            "type": "Theory",
+            "span": 1
+          }
+        ],
+        "Thu": [
+          {
+            "period": "P1",
+            "code": "HTC69",
+            "subject": "Open Elective - III",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P2",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Fri": [
+          {
+            "period": "P1",
+            "code": "HTC71",
+            "subject": "Internship / Industrial Training",
+            "faculty": "Ms. Rajesh Nallamilli",
+            "type": "Practical / Activity",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": "HTC69",
+            "subject": "Open Elective - III",
+            "faculty": "Mr. Rajesh Murthy",
+            "type": "Theory",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ],
+        "Sat": [
+          {
+            "period": "P1",
+            "code": "HTC70",
+            "subject": "Project Work - Phase II",
+            "faculty": "Dr. Rajesh Dasari",
+            "type": "Project",
+            "span": 2
+          },
+          {
+            "period": "P3",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P4",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P5",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P6",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          },
+          {
+            "period": "P7",
+            "code": null,
+            "subject": null,
+            "faculty": null,
+            "type": "free",
+            "span": 1
+          }
+        ]
+      }
+    }
+  }
+}

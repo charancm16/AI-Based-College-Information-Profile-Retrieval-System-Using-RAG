@@ -1,0 +1,43 @@
+{
+  "college": {
+    "name": "High Tech Engineering and Technology",
+    "short_name": "HTET",
+    "code": "HTET2026",
+    "type": "Private Engineering College",
+    "established": 2012,
+    "university": "Advanced Technical University (Fictional)",
+    "affiliation": "State Technical Education Board (Fictional)",
+    "accreditation": "Fictional Grade A+ [DEMO]",
+    "campus_area": "300 Acres",
+    "address": "Plot No. 45, Knowledge Park, Tech Valley, Vijayawada, NTR District, Andhra Pradesh, India - 520099 (fictional)",
+    "academic_system": "Semester System",
+    "academic_year": "2023-2027",
+    "working_days": "Monday to Saturday",
+    "timing": "9:00 AM - 4:30 PM",
+    "language": "English",
+    "contacts_demo": {"info": "info@htet.example", "admissions": "admissions@htet.example", "principal": "principal@htet.example", "website": "www.htet.example"}
+  },
+  "leadership": [
+    {"role": "Chairman", "name": "Dr. R. Vikram Rao", "experience_years": 25},
+    {"role": "Vice Chairman", "name": "Mr. K. Arjun Kumar", "experience_years": 18},
+    {"role": "Secretary", "name": "Mrs. S. Kavitha Devi", "experience_years": 15},
+    {"role": "Principal", "name": "Dr. P. Suresh Varma", "experience_years": 22},
+    {"role": "Vice Principal", "name": "Dr. M. Anil Kumar", "experience_years": 17},
+    {"role": "Academic Dean", "name": "Dr. N. Prakash", "experience_years": 15},
+    {"role": "Placement Officer", "name": "Mr. Rahul Sharma", "experience_years": 10},
+    {"role": "Examination Controller", "name": "Dr. V. Ramesh", "experience_years": 14},
+    {"role": "Administrative Officer", "name": "Mr. K. Srinivas", "experience_years": 12}
+  ],
+  "departments": [
+    {"name": "Computer Science and Engineering", "short": "CSE", "hod": "Dr. A. Kiran"},
+    {"name": "Electronics and Communication Engineering", "short": "ECE", "hod": "Dr. V. Swathi"}
+  ],
+  "admissions": {
+    "types": "Undergraduate and Postgraduate",
+    "eligibility": "10+2 or equivalent with Mathematics, Physics and Chemistry",
+    "entrance_exam": "State Engineering Entrance (fictional)",
+    "mode": "Online",
+    "application_fee": "Rs. 500 (fictional)",
+    "counselling": "Online and Offline"
+  }
+}

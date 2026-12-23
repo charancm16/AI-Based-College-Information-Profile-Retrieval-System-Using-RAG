@@ -1,0 +1,1862 @@
+{
+  "sourceDirectory": "Data-Set/HTET_College_Policies",
+  "totalDocuments": 25,
+  "totalJsonFiles": 7,
+  "jsonDatasets": {
+    "htet_academic_rules": {
+      "audience": "Students, Faculty, HOD",
+      "access": "public",
+      "qa_pairs": [
+        {
+          "id": "HTET-ACAD-004",
+          "q": "How is CGPA calculated?",
+          "alt_q": [
+            "SGPA formula",
+            "how to calculate CGPA"
+          ],
+          "a": "SGPA = sum of (credit x grade point) / total credits in the semester. CGPA = average of all SGPAs [DEMO].",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-004"
+        },
+        {
+          "id": "HTET-ACAD-005",
+          "q": "How many credits do I need to graduate?",
+          "alt_q": [
+            "total credits required"
+          ],
+          "a": "160 credits for B.Tech [DEMO].",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-005"
+        },
+        {
+          "id": "HTET-ACAD-001",
+          "q": "What are the year-wise promotion rules?",
+          "alt_q": [
+            "can I move to next year"
+          ],
+          "a": "First to second year: 50% of first-year credits cleared. Second to third: 50% of cumulative credits. Third to fourth: 60% of cumulative credits [DEMO].",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-001"
+        },
+        {
+          "id": "HTET-ACAD-003",
+          "q": "How are assignments evaluated?",
+          "alt_q": [
+            "assignment marks"
+          ],
+          "a": "Assignments are evaluated within 10 working days and shown to students before the next internal exam.",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-003"
+        }
+      ]
+    },
+    "htet_college_master": {
+      "college": {
+        "name": "High Tech Engineering and Technology",
+        "short_name": "HTET",
+        "code": "HTET2026",
+        "type": "Private Engineering College",
+        "established": 2012,
+        "university": "Advanced Technical University (Fictional)",
+        "affiliation": "State Technical Education Board (Fictional)",
+        "accreditation": "Fictional Grade A+ [DEMO]",
+        "campus_area": "300 Acres",
+        "address": "Plot No. 45, Knowledge Park, Tech Valley, Vijayawada, NTR District, Andhra Pradesh, India - 520099 (fictional)",
+        "academic_system": "Semester System",
+        "academic_year": "2023-2027",
+        "working_days": "Monday to Saturday",
+        "timing": "9:00 AM - 4:30 PM",
+        "language": "English",
+        "contacts_demo": {
+          "info": "info@htet.example",
+          "admissions": "admissions@htet.example",
+          "principal": "principal@htet.example",
+          "website": "www.htet.example"
+        }
+      },
+      "leadership": [
+        {
+          "role": "Chairman",
+          "name": "Dr. R. Vikram Rao",
+          "experience_years": 25
+        },
+        {
+          "role": "Vice Chairman",
+          "name": "Mr. K. Arjun Kumar",
+          "experience_years": 18
+        },
+        {
+          "role": "Secretary",
+          "name": "Mrs. S. Kavitha Devi",
+          "experience_years": 15
+        },
+        {
+          "role": "Principal",
+          "name": "Dr. P. Suresh Varma",
+          "experience_years": 22
+        },
+        {
+          "role": "Vice Principal",
+          "name": "Dr. M. Anil Kumar",
+          "experience_years": 17
+        },
+        {
+          "role": "Academic Dean",
+          "name": "Dr. N. Prakash",
+          "experience_years": 15
+        },
+        {
+          "role": "Placement Officer",
+          "name": "Mr. Rahul Sharma",
+          "experience_years": 10
+        },
+        {
+          "role": "Examination Controller",
+          "name": "Dr. V. Ramesh",
+          "experience_years": 14
+        },
+        {
+          "role": "Administrative Officer",
+          "name": "Mr. K. Srinivas",
+          "experience_years": 12
+        }
+      ],
+      "departments": [
+        {
+          "name": "Computer Science and Engineering",
+          "short": "CSE",
+          "hod": "Dr. A. Kiran"
+        },
+        {
+          "name": "Electronics and Communication Engineering",
+          "short": "ECE",
+          "hod": "Dr. V. Swathi"
+        }
+      ],
+      "admissions": {
+        "types": "Undergraduate and Postgraduate",
+        "eligibility": "10+2 or equivalent with Mathematics, Physics and Chemistry",
+        "entrance_exam": "State Engineering Entrance (fictional)",
+        "mode": "Online",
+        "application_fee": "Rs. 500 (fictional)",
+        "counselling": "Online and Offline"
+      }
+    },
+    "htet_examination_rules": {
+      "audience": "Students, Faculty, Exam Cell",
+      "access": "public",
+      "qa_pairs": [
+        {
+          "id": "HTET-EXAM-002",
+          "q": "When do I get my hall ticket?",
+          "alt_q": [
+            "admit card"
+          ],
+          "a": "The Examination Cell issues hall tickets 5 working days before the exam. Carry it with your ID card.",
+          "source": "04_Examination_Rules.md, HTET-EXAM-002"
+        },
+        {
+          "id": "HTET-EXAM-006",
+          "q": "When is the supplementary exam?",
+          "alt_q": [
+            "supply exam"
+          ],
+          "a": "Held once a year, 45 days after results. Fee Rs. 500 per subject [DEMO].",
+          "source": "04_Examination_Rules.md, HTET-EXAM-006"
+        },
+        {
+          "id": "HTET-EXAM-007",
+          "q": "What is examination malpractice?",
+          "alt_q": [
+            "cheating in exam"
+          ],
+          "a": "Copying, impersonation or carrying prohibited material. The Principal decides consequences, which can include exam cancellation and suspension.",
+          "source": "04_Examination_Rules.md, HTET-EXAM-007"
+        },
+        {
+          "id": "HTET-EXAM-008",
+          "q": "How are lab exams conducted?",
+          "alt_q": [
+            "practical exam"
+          ],
+          "a": "One internal and one external examiner. Marks are shared with students the same day [VERIFY external examiner norms].",
+          "source": "04_Examination_Rules.md, HTET-EXAM-008"
+        }
+      ]
+    },
+    "htet_faculty_policies": {
+      "audience": "Faculty and HOD",
+      "access": "restricted",
+      "qa_pairs": [
+        {
+          "id": "HTET-FAC-001",
+          "q": "What are faculty working hours?",
+          "alt_q": [
+            "faculty timings"
+          ],
+          "a": "Monday to Saturday, 9:00 AM to 4:30 PM [DEMO].",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-001"
+        },
+        {
+          "id": "HTET-FAC-007",
+          "q": "How can I apply for leave?",
+          "alt_q": [
+            "faculty leave application"
+          ],
+          "a": "Apply in writing to the HOD at least 2 days in advance, except emergencies. Casual leave up to 12 days per year [DEMO].",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-007"
+        },
+        {
+          "id": "HTET-FAC-003",
+          "q": "What are my academic responsibilities?",
+          "alt_q": [
+            "faculty duties"
+          ],
+          "a": "Lesson planning and syllabus completion, attendance marking within 15 minutes of each period, internal marks submission, mentoring, lab supervision and examination duties.",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-003 to 006"
+        },
+        {
+          "id": "HTET-ACAD-002",
+          "q": "What is the procedure for submitting internal marks?",
+          "alt_q": [
+            "how to submit internal marks"
+          ],
+          "a": "Submit through the HOD to the Examination Cell within 5 working days after the last internal exam.",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-002"
+        },
+        {
+          "id": "HTET-FAC-002",
+          "q": "How many classes should I handle?",
+          "alt_q": [
+            "teaching load"
+          ],
+          "a": "Full-time faculty handle up to 16 periods per week. Lab periods count as 2 periods [DEMO].",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-002"
+        },
+        {
+          "id": "HTET-FAC-006",
+          "q": "What are the examination duties?",
+          "alt_q": [
+            "invigilation duty"
+          ],
+          "a": "Invigilation, evaluation and lab exam duties as assigned by the Examination Controller. Refusal without valid reason is misconduct.",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-006"
+        },
+        {
+          "id": "HTET-FAC-008",
+          "q": "How do I report student misconduct?",
+          "alt_q": [
+            "report ragging",
+            "report a student"
+          ],
+          "a": "Record the incident in writing and inform the HOD within 24 hours. The HOD refers it to the Disciplinary Committee if needed.",
+          "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-008"
+        }
+      ]
+    },
+    "htet_master_policy_index": {
+      "college": "HTET",
+      "policies": [
+        {
+          "file": "01_General_College_Rules.md",
+          "title": "01 General College Rules",
+          "category": "General",
+          "audience": "All",
+          "access": "public",
+          "policy_ids": [
+            "HTET-ATT-001",
+            "HTET-DISC-001",
+            "HTET-GEN-001",
+            "HTET-GEN-002",
+            "HTET-GEN-003",
+            "HTET-GEN-004",
+            "HTET-GEN-005",
+            "HTET-LIB-001"
+          ],
+          "keywords": [
+            "HTET",
+            "college rules",
+            "general rules",
+            "timings",
+            "ID card",
+            "visitors",
+            "notices",
+            "property."
+          ]
+        },
+        {
+          "file": "02_Student_Attendance_Policy.md",
+          "title": "02 Student Attendance Policy",
+          "category": "Attendance",
+          "audience": "Students, Faculty, HOD",
+          "access": "public",
+          "policy_ids": [
+            "HTET-ATT-001",
+            "HTET-ATT-002",
+            "HTET-ATT-003",
+            "HTET-ATT-004",
+            "HTET-EXAM-001",
+            "HTET-LEAVE-001",
+            "HTET-LEAVE-002"
+          ],
+          "keywords": [
+            "attendance",
+            "75%",
+            "shortage",
+            "detention",
+            "late entry",
+            "punctuality",
+            "eligibility",
+            "appeal."
+          ]
+        },
+        {
+          "file": "03_Academic_Regulations.md",
+          "title": "03 Academic Regulations",
+          "category": "Academic",
+          "audience": "Students, Faculty, HOD",
+          "access": "public",
+          "policy_ids": [
+            "HTET-ACAD-001",
+            "HTET-ACAD-002",
+            "HTET-ACAD-003",
+            "HTET-ACAD-004",
+            "HTET-ACAD-005",
+            "HTET-ACAD-006"
+          ],
+          "keywords": [
+            "academic rules",
+            "CGPA",
+            "SGPA",
+            "credits",
+            "internal marks",
+            "assignments",
+            "progression."
+          ]
+        },
+        {
+          "file": "04_Examination_Rules.md",
+          "title": "04 Examination Rules",
+          "category": "Examination",
+          "audience": "Students, Faculty, Exam Cell",
+          "access": "public",
+          "policy_ids": [
+            "HTET-ATT-001",
+            "HTET-EXAM-001",
+            "HTET-EXAM-002",
+            "HTET-EXAM-003",
+            "HTET-EXAM-004",
+            "HTET-EXAM-005",
+            "HTET-EXAM-006",
+            "HTET-EXAM-007",
+            "HTET-EXAM-008"
+          ],
+          "keywords": [
+            "exam",
+            "examination",
+            "hall ticket",
+            "revaluation",
+            "recounting",
+            "backlog",
+            "supplementary",
+            "malpractice."
+          ]
+        },
+        {
+          "file": "05_Student_Leave_OD_Policy.md",
+          "title": "05 Student Leave and On-Duty (OD) Policy",
+          "category": "Leave",
+          "audience": "Students, HOD",
+          "access": "public",
+          "policy_ids": [
+            "HTET-LEAVE-001",
+            "HTET-LEAVE-002",
+            "HTET-LEAVE-003",
+            "HTET-LEAVE-004"
+          ],
+          "keywords": [
+            "leave",
+            "OD",
+            "on duty",
+            "medical leave",
+            "casual leave",
+            "approval",
+            "HOD."
+          ]
+        },
+        {
+          "file": "06_Student_Code_of_Conduct.md",
+          "title": "06 Student Code of Conduct and Discipline",
+          "category": "Discipline",
+          "audience": "Students, HOD, Principal",
+          "access": "public",
+          "policy_ids": [
+            "HTET-DISC-001",
+            "HTET-DISC-002",
+            "HTET-DISC-003",
+            "HTET-DISC-004",
+            "HTET-DISC-005",
+            "HTET-DISC-006"
+          ],
+          "keywords": [
+            "code of conduct",
+            "discipline",
+            "phone",
+            "alcohol",
+            "property",
+            "social media",
+            "disciplinary committee",
+            "appeal."
+          ]
+        },
+        {
+          "file": "07_Anti_Ragging_and_Anti_Harassment.md",
+          "title": "07 Anti-Ragging and Anti-Harassment Policy",
+          "category": "Anti-Ragging",
+          "audience": "All",
+          "access": "public",
+          "policy_ids": [
+            "HTET-ARG-001",
+            "HTET-ARG-002",
+            "HTET-HAR-001",
+            "HTET-HAR-002"
+          ],
+          "keywords": [
+            "ragging",
+            "anti-ragging",
+            "harassment",
+            "bullying",
+            "discrimination",
+            "report",
+            "committee."
+          ]
+        },
+        {
+          "file": "08_Dress_Code_and_Campus_Behaviour.md",
+          "title": "08 Dress Code and Campus Behaviour",
+          "category": "Dress Code",
+          "audience": "Students",
+          "access": "public",
+          "policy_ids": [
+            "HTET-DRESS-001",
+            "HTET-DRESS-002",
+            "HTET-DRESS-003"
+          ],
+          "keywords": [
+            "dress code",
+            "uniform",
+            "apron",
+            "campus behaviour",
+            "ID card."
+          ]
+        },
+        {
+          "file": "09_Library_Rules.md",
+          "title": "09 Library Rules and Regulations",
+          "category": "Library",
+          "audience": "Students, Faculty",
+          "access": "public",
+          "policy_ids": [
+            "HTET-LIB-001",
+            "HTET-LIB-002",
+            "HTET-LIB-003",
+            "HTET-LIB-004",
+            "HTET-LIB-005"
+          ],
+          "keywords": [
+            "library",
+            "timings",
+            "borrow",
+            "fine",
+            "books",
+            "e-journal."
+          ]
+        },
+        {
+          "file": "10_Laboratory_Rules.md",
+          "title": "10 Laboratory Rules (Computer and Electronics)",
+          "category": "Laboratory",
+          "audience": "Students, Faculty, Lab staff",
+          "access": "public",
+          "policy_ids": [
+            "HTET-DISC-004",
+            "HTET-LAB-001",
+            "HTET-LAB-002",
+            "HTET-LAB-003",
+            "HTET-LAB-004",
+            "HTET-LAB-005",
+            "HTET-LAB-006"
+          ],
+          "keywords": [
+            "lab",
+            "laboratory",
+            "CSE lab",
+            "ECE lab",
+            "apron",
+            "booking",
+            "lab record",
+            "safety."
+          ]
+        },
+        {
+          "file": "11_Hostel_Policies.md",
+          "title": "11 Hostel Policies",
+          "category": "Hostel",
+          "audience": "Students, Admin",
+          "access": "public",
+          "policy_ids": [
+            "HTET-HOST-001",
+            "HTET-HOST-002",
+            "HTET-HOST-003",
+            "HTET-HOST-004"
+          ],
+          "keywords": [
+            "hostel",
+            "warden",
+            "gate timing",
+            "curfew",
+            "visitors",
+            "accommodation."
+          ]
+        },
+        {
+          "file": "12_Transport_Policies.md",
+          "title": "12 Transport Policies",
+          "category": "Transport",
+          "audience": "Students, Admin",
+          "access": "public",
+          "policy_ids": [
+            "HTET-TRANS-001",
+            "HTET-TRANS-002",
+            "HTET-TRANS-003"
+          ],
+          "keywords": [
+            "transport",
+            "bus",
+            "pass",
+            "route",
+            "conduct."
+          ]
+        },
+        {
+          "file": "13_Fees_and_Scholarship_Policies.md",
+          "title": "13 Fees and Scholarship Policies",
+          "category": "Fees",
+          "audience": "Students, Admin",
+          "access": "public",
+          "policy_ids": [
+            "HTET-EXAM-001",
+            "HTET-FEE-001",
+            "HTET-FEE-002",
+            "HTET-FEE-003",
+            "HTET-FEE-004",
+            "HTET-SCH-001",
+            "HTET-SCH-002"
+          ],
+          "keywords": [
+            "fees",
+            "tuition",
+            "payment",
+            "late fee",
+            "refund",
+            "scholarship",
+            "waiver."
+          ]
+        },
+        {
+          "file": "14_Placement_and_Internship_Policies.md",
+          "title": "14 Placement and Internship Policies",
+          "category": "Placement",
+          "audience": "Students, Placement Officer",
+          "access": "public",
+          "policy_ids": [
+            "HTET-INT-001",
+            "HTET-INT-002",
+            "HTET-PLC-001",
+            "HTET-PLC-002",
+            "HTET-PLC-003"
+          ],
+          "keywords": [
+            "placement",
+            "eligibility",
+            "CGPA",
+            "internship",
+            "offer",
+            "Placement Officer."
+          ]
+        },
+        {
+          "file": "15_Sports_and_Cultural_Policies.md",
+          "title": "15 Sports and Cultural Activity Policies",
+          "category": "Sports and Culture",
+          "audience": "Students",
+          "access": "public",
+          "policy_ids": [
+            "HTET-CUL-001",
+            "HTET-HAR-001",
+            "HTET-SPT-001",
+            "HTET-SPT-002"
+          ],
+          "keywords": [
+            "sports",
+            "cultural",
+            "events",
+            "OD",
+            "approval",
+            "ground."
+          ]
+        },
+        {
+          "file": "16_Student_Welfare_Policies.md",
+          "title": "16 Student Welfare and Counselling Policies",
+          "category": "Welfare",
+          "audience": "Students, Faculty",
+          "access": "public",
+          "policy_ids": [
+            "HTET-WEL-001",
+            "HTET-WEL-002",
+            "HTET-WEL-003"
+          ],
+          "keywords": [
+            "counselling",
+            "welfare",
+            "advisor",
+            "mental health",
+            "support."
+          ]
+        },
+        {
+          "file": "17_Faculty_Rules_and_Responsibilities.md",
+          "title": "17 Faculty Rules and Responsibilities",
+          "category": "Faculty",
+          "audience": "Faculty, HOD",
+          "access": "restricted",
+          "policy_ids": [
+            "HTET-ACAD-002",
+            "HTET-ATT-004",
+            "HTET-FAC-001",
+            "HTET-FAC-002",
+            "HTET-FAC-003",
+            "HTET-FAC-004",
+            "HTET-FAC-005",
+            "HTET-FAC-006",
+            "HTET-FAC-007",
+            "HTET-FAC-008",
+            "HTET-FAC-009",
+            "HTET-WEL-002"
+          ],
+          "keywords": [
+            "faculty",
+            "working hours",
+            "leave",
+            "internal marks",
+            "invigilation",
+            "mentoring",
+            "misconduct."
+          ]
+        },
+        {
+          "file": "18_HOD_and_Department_Policies.md",
+          "title": "18 HOD and Department Administration Policies",
+          "category": "HOD",
+          "audience": "HOD, Principal",
+          "access": "restricted",
+          "policy_ids": [
+            "HTET-HOD-001",
+            "HTET-HOD-002",
+            "HTET-HOD-003",
+            "HTET-HOD-004",
+            "HTET-HOD-005",
+            "HTET-HOD-006"
+          ],
+          "keywords": [
+            "HOD",
+            "department",
+            "OD approval",
+            "faculty attendance",
+            "academic performance",
+            "timetable."
+          ]
+        },
+        {
+          "file": "19_Management_and_Administration_Policies.md",
+          "title": "19 Management, Principal, Academic Dean and Administrative Policies",
+          "category": "Administration",
+          "audience": "Staff",
+          "access": "restricted",
+          "policy_ids": [
+            "HTET-ADM-001",
+            "HTET-ADM-002",
+            "HTET-ADM-003",
+            "HTET-ADM-004",
+            "HTET-ADM-005"
+          ],
+          "keywords": [
+            "approval",
+            "Principal",
+            "Academic Dean",
+            "Vice Principal",
+            "admin staff",
+            "admission",
+            "records",
+            "escalation."
+          ]
+        },
+        {
+          "file": "20_IT_and_Digital_Security_Policies.md",
+          "title": "20 IT, Internet and Digital Security Policies",
+          "category": "IT",
+          "audience": "All",
+          "access": "public",
+          "policy_ids": [
+            "HTET-IT-001",
+            "HTET-IT-002",
+            "HTET-IT-003",
+            "HTET-IT-004",
+            "HTET-IT-005"
+          ],
+          "keywords": [
+            "IT",
+            "internet",
+            "wifi",
+            "password",
+            "software",
+            "data privacy",
+            "phishing",
+            "cyber security."
+          ]
+        },
+        {
+          "file": "21_Project_and_Research_Guidelines.md",
+          "title": "21 Project, Mini-Project and Research Guidelines",
+          "category": "Projects",
+          "audience": "Students, Faculty",
+          "access": "public",
+          "policy_ids": [
+            "HTET-PRJ-001",
+            "HTET-PRJ-002",
+            "HTET-PRJ-003",
+            "HTET-PRJ-004"
+          ],
+          "keywords": [
+            "project",
+            "mini-project",
+            "major project",
+            "viva",
+            "research",
+            "plagiarism",
+            "guide."
+          ]
+        },
+        {
+          "file": "22_Grievance_and_Complaint_Policies.md",
+          "title": "22 Student Grievance and Complaint Policies",
+          "category": "Grievance",
+          "audience": "All",
+          "access": "public",
+          "policy_ids": [
+            "HTET-GRV-001",
+            "HTET-GRV-002",
+            "HTET-GRV-003"
+          ],
+          "keywords": [
+            "grievance",
+            "complaint",
+            "appeal",
+            "escalation",
+            "committee",
+            "harassment."
+          ]
+        },
+        {
+          "file": "23_Emergency_and_Safety_Policies.md",
+          "title": "23 Medical, Emergency and Campus Safety Policies",
+          "category": "Safety",
+          "audience": "All",
+          "access": "public",
+          "policy_ids": [
+            "HTET-LEAVE-002",
+            "HTET-SAF-001",
+            "HTET-SAF-002",
+            "HTET-SAF-003",
+            "HTET-SAF-004"
+          ],
+          "keywords": [
+            "emergency",
+            "medical",
+            "safety",
+            "first aid",
+            "fire",
+            "security",
+            "evacuation."
+          ]
+        },
+        {
+          "file": "24_Certificate_and_Student_Services.md",
+          "title": "24 Certificate and Student Service Procedures",
+          "category": "Services",
+          "audience": "Students, Admin",
+          "access": "public",
+          "policy_ids": [
+            "HTET-CERT-001",
+            "HTET-CERT-002",
+            "HTET-CERT-003",
+            "HTET-CERT-004",
+            "HTET-CERT-005"
+          ],
+          "keywords": [
+            "certificate",
+            "bonafide",
+            "transfer certificate",
+            "marks memo",
+            "conduct certificate",
+            "duplicate."
+          ]
+        },
+        {
+          "file": "25_Graduation_and_Degree_Regulations.md",
+          "title": "25 Graduation and Degree Regulations",
+          "category": "Graduation",
+          "audience": "Students, Admin",
+          "access": "public",
+          "policy_ids": [
+            "HTET-GRAD-001",
+            "HTET-GRAD-002",
+            "HTET-GRAD-003"
+          ],
+          "keywords": [
+            "graduation",
+            "degree",
+            "convocation",
+            "eligibility",
+            "credits",
+            "degree certificate."
+          ]
+        }
+      ]
+    },
+    "htet_placement_rules": {
+      "audience": "Students, Placement Officer",
+      "access": "public",
+      "qa_pairs": [
+        {
+          "id": "HTET-PLC-001",
+          "q": "What is the placement eligibility criteria?",
+          "alt_q": [
+            "can I apply for placements"
+          ],
+          "a": "Minimum CGPA 6.5, no active backlogs, 75% attendance, no pending disciplinary action [DEMO].",
+          "source": "14_Placement_and_Internship_Policies.md, HTET-PLC-001"
+        },
+        {
+          "id": "HTET-INT-001",
+          "q": "Is an internship compulsory?",
+          "alt_q": [
+            "internship requirement"
+          ],
+          "a": "Yes. Each student completes at least one 6-week internship in the 3rd or 4th year, approved in advance by the HOD [DEMO].",
+          "source": "14_Placement_and_Internship_Policies.md, HTET-INT-001"
+        },
+        {
+          "id": "HTET-PLC-003",
+          "q": "Can I reject a placement offer?",
+          "alt_q": [
+            "offer rejection"
+          ],
+          "a": "Once accepted, an offer cannot be rejected later without a written reason accepted by the Placement Officer.",
+          "source": "14_Placement_and_Internship_Policies.md, HTET-PLC-003"
+        }
+      ]
+    },
+    "htet_student_policies": {
+      "audience": "Students",
+      "access": "public",
+      "qa_pairs": [
+        {
+          "id": "HTET-ATT-001",
+          "q": "What is the minimum attendance required at HTET?",
+          "alt_q": [
+            "attendance requirement",
+            "how much attendance do I need"
+          ],
+          "a": "75% attendance in each subject is required to write the semester exam [DEMO].",
+          "source": "02_Student_Attendance_Policy.md, HTET-ATT-001"
+        },
+        {
+          "id": "HTET-ATT-001-B",
+          "q": "What happens if my attendance is below 75%?",
+          "alt_q": [
+            "attendance shortage",
+            "I have low attendance"
+          ],
+          "a": "You are not eligible for that subject's semester exam. Between 65% and 75% you get a written warning; below 65% you may be detained, subject to HOD review. You can appeal to the HOD within 7 working days [DEMO].",
+          "source": "02_Student_Attendance_Policy.md, HTET-ATT-001"
+        },
+        {
+          "id": "HTET-LEAVE-001",
+          "q": "How many leaves can I take?",
+          "alt_q": [
+            "how many casual leaves",
+            "leave limit"
+          ],
+          "a": "Up to 10 casual leave days per semester [DEMO]. Medical leave is counted separately with a certificate.",
+          "source": "05_Student_Leave_OD_Policy.md, HTET-LEAVE-001"
+        },
+        {
+          "id": "HTET-LEAVE-003",
+          "q": "Can I apply for OD?",
+          "alt_q": [
+            "on duty for event",
+            "how to get OD"
+          ],
+          "a": "Yes, for approved events. Apply at least 2 working days in advance: faculty advisor recommends, HOD approves. Maximum 15 OD days per semester [DEMO].",
+          "source": "05_Student_Leave_OD_Policy.md, HTET-LEAVE-003"
+        },
+        {
+          "id": "HTET-EXAM-001",
+          "q": "What are the examination rules?",
+          "alt_q": [
+            "exam rules",
+            "rules for semester exam"
+          ],
+          "a": "Attendance of 75%, cleared internals, no fee dues, hall ticket and ID card required, arrive 15 minutes early, no phones or unauthorised material [DEMO].",
+          "source": "04_Examination_Rules.md, HTET-EXAM-001 to 003"
+        },
+        {
+          "id": "HTET-ACAD-002",
+          "q": "How many internal marks are available?",
+          "alt_q": [
+            "internal marks",
+            "internal assessment marks"
+          ],
+          "a": "Theory subjects have 40 internal marks and 60 external marks. Lab subjects have 50 internal and 50 external [DEMO].",
+          "source": "03_Academic_Regulations.md, HTET-ACAD-002"
+        },
+        {
+          "id": "HTET-PLC-001",
+          "q": "What is the placement eligibility criteria?",
+          "alt_q": [
+            "placement eligibility",
+            "can I sit for placements"
+          ],
+          "a": "Minimum CGPA 6.5 at registration, no active backlogs, 75% attendance, and no pending disciplinary action [DEMO].",
+          "source": "14_Placement_and_Internship_Policies.md, HTET-PLC-001"
+        },
+        {
+          "id": "HTET-LIB-001",
+          "q": "What are the library timings?",
+          "alt_q": [
+            "library hours",
+            "when is library open"
+          ],
+          "a": "Monday to Friday 9:00 AM to 5:00 PM; Saturday 9:00 AM to 1:00 PM. Closed on holidays [DEMO].",
+          "source": "09_Library_Rules.md, HTET-LIB-001"
+        },
+        {
+          "id": "HTET-EXAM-005",
+          "q": "What happens if I have backlogs?",
+          "alt_q": [
+            "arrears",
+            "I failed a subject"
+          ],
+          "a": "You can clear backlogs in the next regular exam or the supplementary exam (fee Rs. 500 per subject). More than 6 active backlogs blocks promotion to the next year [DEMO].",
+          "source": "04_Examination_Rules.md, HTET-EXAM-005 and 006"
+        },
+        {
+          "id": "HTET-DRESS-001",
+          "q": "What is the dress code?",
+          "alt_q": [
+            "what should I wear",
+            "uniform"
+          ],
+          "a": "Neat, decent clothing. Shorts, sleeveless tops and torn clothes are not allowed. An apron is compulsory in CSE and ECE labs [DEMO].",
+          "source": "08_Dress_Code_and_Campus_Behaviour.md, HTET-DRESS-001"
+        },
+        {
+          "id": "HTET-EXAM-004",
+          "q": "Can I get my answer sheet rechecked?",
+          "alt_q": [
+            "revaluation",
+            "recounting"
+          ],
+          "a": "Recounting within 7 working days (Rs. 300 per subject). Revaluation within 10 working days (Rs. 800 per subject) [DEMO].",
+          "source": "04_Examination_Rules.md, HTET-EXAM-004"
+        },
+        {
+          "id": "HTET-GEN-002",
+          "q": "What if I lose my ID card?",
+          "alt_q": [
+            "lost id card"
+          ],
+          "a": "Report to the Administrative Office within 24 hours. Replacement fee Rs. 100 [DEMO].",
+          "source": "01_General_College_Rules.md, HTET-GEN-002"
+        },
+        {
+          "id": "HTET-GRV-001",
+          "q": "How do I file a complaint?",
+          "alt_q": [
+            "grievance",
+            "I have a problem with a teacher"
+          ],
+          "a": "Start with your faculty advisor within 5 working days. If unresolved, go to the HOD, then the Academic Dean, then the Principal.",
+          "source": "22_Grievance_and_Complaint_Policies.md, HTET-GRV-001"
+        }
+      ]
+    }
+  },
+  "documents": [
+    {
+      "id": "01",
+      "filename": "01_General_College_Rules.md",
+      "title": "01 General College Rules",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "01",
+        "and",
+        "asked",
+        "campus",
+        "card",
+        "college",
+        "communication",
+        "entry",
+        "frequently",
+        "gen",
+        "general",
+        "hours",
+        "htet",
+        "identity",
+        "keywords",
+        "md",
+        "notices",
+        "of",
+        "profile",
+        "property",
+        "questions",
+        "rules",
+        "search",
+        "use",
+        "visitors",
+        "working"
+      ],
+      "content": "# 01 General College Rules\n**Category:** General | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** All | **Access:** Public\n\n## HTET-GEN-001 College Profile and Working Hours\n- **Purpose:** State the basic facts every member of HTET should know.\n- **Rules:** HTET is a private engineering college in Vijayawada, Andhra Pradesh, established in 2012, with a semester system and academic year 2023–2027. Working days are Monday to Saturday. College timing is 9:00 AM to 4:30 PM [DEMO].\n- **Departments:** Computer Science and Engineering (CSE) and Electronics and Communication Engineering (ECE).\n- **Approval Authority:** Principal.\n- **Violation:** Not applicable.\n- **Appeal:** Not applicable.\n- **Related:** HTET-ATT-001, HTET-LIB-001.\n- **FAQ:** Q: Does HTET work on Sundays? A: No. Working days are Monday to Saturday.\n- **Keywords:** college timing, working days, office hours, HTET, Vijayawada.\n\n## HTET-GEN-002 Identity Card\n- **Rules:** Every student and staff member must carry a valid HTET ID card on campus. Lost cards must be reported to the Administrative Office (Block A, Ground Floor) within 24 hours. A replacement is issued after a fee of ₹100 [DEMO].\n- **Approval Authority:** Administrative Officer.\n- **Keywords:** ID card, lost card, identity card.\n\n## HTET-GEN-003 Campus Entry and Visitors\n- **Rules:** Visitors must sign the register at the main gate and wear a visitor pass. Students may not bring outside guests into classrooms or labs without HOD permission.\n- **Approval Authority:** Administrative Officer; HOD for academic areas.\n- **Keywords:** visitor, guest, entry, gate pass.\n\n## HTET-GEN-004 Notices and Communication\n- **Rules:** Official notices are published on the notice board and the college website (www.htet.example). Only notices from the Principal's office, HODs or the Examination Cell are official. Students should check notices at least once every working day.\n- **Contacts [DEMO placeholders]:** info@htet.example; admissions@htet.example; principal@htet.example.\n- **Keywords:** notice, announcement, circular, contact.\n\n## HTET-GEN-005 Use of College Property\n- **Rules:** College property must be used only for academic, administrative or approved activities. Personal use of college equipment requires permission.\n- **Violation:** Handled under HTET-DISC-001 (see Policy 06).\n- **Keywords:** property, equipment, misuse.\n\n## Frequently Asked Questions\n- **Q:** What are the college timings? **A:** 9:00 AM to 4:30 PM, Monday to Saturday [DEMO].\n- **Q:** Where is the admission office? **A:** Block A, Ground Floor.\n- **Q:** What do I do if I lose my ID card? **A:** Report it to the Administrative Office within 24 hours.\n\n## Search Keywords\nHTET, college rules, general rules, timings, ID card, visitors, notices, property."
+    },
+    {
+      "id": "02",
+      "filename": "02_Student_Attendance_Policy.md",
+      "title": "02 Student Attendance Policy",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "02",
+        "asked",
+        "att",
+        "attendance",
+        "faculty",
+        "frequently",
+        "htet",
+        "keywords",
+        "md",
+        "minimum",
+        "policy",
+        "procedure",
+        "punctuality",
+        "questions",
+        "recording",
+        "requirement",
+        "search",
+        "shortage",
+        "student"
+      ],
+      "content": "# 02 Student Attendance Policy\n**Category:** Attendance | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty, HOD | **Access:** Public\n\n## HTET-ATT-001 Minimum Attendance Requirement\n- **Purpose:** Ensure regular attendance and eligibility for examinations.\n- **Scope:** All B.Tech students of CSE and ECE, all semesters.\n- **Rules:**\n  - Minimum attendance required in each subject: **75%** [DEMO].\n  - Attendance is calculated separately for theory, laboratory and tutorial components.\n  - Students with attendance below 75% in a subject are not eligible to write the semester examination for that subject.\n  - Attendance is marked by the faculty in the classroom attendance system. Records are reviewed by the HOD at the end of each month.\n- **Approval Authority:** HOD (department level); Academic Dean (policy).\n- **Violation and Consequences:**\n  - 65% to below 75%: written warning and parent/guardian notification [DEMO].\n  - Below 65%: detention from that subject's examination, subject to HOD review.\n- **Exceptions:** Medical and approved OD absences are counted as present, as per HTET-LEAVE-002 (Policy 05). Maximum such exemptions: 10 days per semester [DEMO].\n- **Appeal:** Student may appeal to the HOD within 7 working days, then to the Academic Dean.\n- **Related:** HTET-LEAVE-001, HTET-EXAM-001 (Policy 04).\n- **Keywords:** attendance, 75 percent, shortage, detention, eligibility.\n\n## HTET-ATT-002 Attendance Shortage Procedure\n- **Rules:** At the mid-semester mark, the HOD prepares a list of students below 80%. Students in this list must meet the faculty advisor within 5 working days.\n- **Approval Authority:** HOD.\n- **Keywords:** shortage, low attendance, advisor.\n\n## HTET-ATT-003 Punctuality\n- **Rules:** Students must be in class within 10 minutes of the period start. Late entry beyond 10 minutes is recorded as absent for that period [DEMO]. Three late entries equal one absence [DEMO].\n- **Keywords:** late, punctuality, late entry.\n\n## HTET-ATT-004 Faculty Attendance Recording\n- **Rules:** Faculty must mark attendance in the system within 15 minutes of each period. Corrections are allowed only through the HOD within 3 working days.\n- **Keywords:** faculty attendance marking, correction.\n\n## Frequently Asked Questions\n- **Q:** What is the minimum attendance at HTET? **A:** 75% in each subject [DEMO].\n- **Q:** What happens if my attendance is below 75%? **A:** You are not eligible for that subject's semester exam. You can appeal to the HOD within 7 working days.\n- **Q:** Does a medical leave count as present? **A:** Yes, up to 10 days per semester with valid documents [DEMO].\n\n## Search Keywords\nattendance, 75%, shortage, detention, late entry, punctuality, eligibility, appeal."
+    },
+    {
+      "id": "03",
+      "filename": "03_Academic_Regulations.md",
+      "title": "03 Academic Regulations",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "03",
+        "acad",
+        "academic",
+        "and",
+        "asked",
+        "assessment",
+        "assignment",
+        "cgpa",
+        "credit",
+        "dishonesty",
+        "evaluation",
+        "frequently",
+        "htet",
+        "internal",
+        "keywords",
+        "md",
+        "progression",
+        "questions",
+        "regulations",
+        "requirements",
+        "search",
+        "sgpa",
+        "wise",
+        "year"
+      ],
+      "content": "# 03 Academic Regulations\n**Category:** Academic | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty, HOD | **Access:** Public\n\n> All criteria in this policy are fictional HTET demo rules. Verify against the affiliating university's official regulations [VERIFY].\n\n## HTET-ACAD-001 Year-wise Progression\n- **Rules [DEMO]:**\n  - First year to second year: at least 50% of first-year credits cleared.\n  - Second to third year: at least 50% of cumulative credits cleared up to that point.\n  - Third to fourth year: at least 60% of cumulative credits cleared.\n- **Approval Authority:** Academic Dean; Examination Controller confirms results.\n- **Keywords:** promotion, year, progression, credits.\n\n## HTET-ACAD-002 Internal Assessment\n- **Rules [DEMO]:** Each theory subject has 40 internal marks and 60 external marks (semester exam). Internal marks are split as: two mid-term exams (20 marks), assignments (10 marks), attendance-independent quizzes (10 marks).\n- **Lab subjects:** 50 internal and 50 external [DEMO].\n- **Submission:** Faculty submit internal marks to the Examination Cell through the HOD within 5 working days after the last internal exam.\n- **Keywords:** internal marks, 40 marks, assessment, mid-term.\n\n## HTET-ACAD-003 Assignment Evaluation\n- **Rules:** Assignments are evaluated within 10 working days. Results are shown to students before the next internal exam.\n- **Keywords:** assignment, evaluation, submission.\n\n## HTET-ACAD-004 CGPA and SGPA\n- **Rules [DEMO]:** SGPA = sum of (credit × grade point) ÷ total credits in the semester. CGPA = average of all semester SGPAs. Grade scale: O = 10, A+ = 9, A = 8, B+ = 7, B = 6, C = 5, F = 0 (fail).\n- **Keywords:** CGPA, SGPA, grade points, calculation.\n\n## HTET-ACAD-005 Credit Requirements\n- **Rules [DEMO]:** Total credits required for B.Tech graduation: 160. Each semester is planned for 20 to 24 credits.\n- **Keywords:** credits, 160 credits, graduation credits.\n\n## HTET-ACAD-006 Academic Dishonesty\n- **Rules:** Copying, impersonation and unauthorised help in assignments or exams are academic dishonesty. Consequences are set in Policy 06.\n- **Keywords:** cheating, plagiarism, dishonesty.\n\n## Frequently Asked Questions\n- **Q:** How many internal marks are there? **A:** 40 marks per theory subject; 60 marks are for the semester exam [DEMO].\n- **Q:** How is CGPA calculated? **A:** Average of your SGPAs across all semesters, using credit-weighted grade points.\n- **Q:** How many credits do I need? **A:** 160 credits for B.Tech [DEMO].\n\n## Search Keywords\nacademic rules, CGPA, SGPA, credits, internal marks, assignments, progression."
+    },
+    {
+      "id": "04",
+      "filename": "04_Examination_Rules.md",
+      "title": "04 Examination Rules",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "04",
+        "and",
+        "asked",
+        "backlogs",
+        "conduct",
+        "eligibility",
+        "exam",
+        "examination",
+        "examinations",
+        "frequently",
+        "hall",
+        "htet",
+        "keywords",
+        "laboratory",
+        "malpractice",
+        "md",
+        "questions",
+        "recounting",
+        "revaluation",
+        "rules",
+        "search",
+        "semester",
+        "supplementary",
+        "ticket"
+      ],
+      "content": "# 04 Examination Rules\n**Category:** Examination | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty, Exam Cell | **Access:** Public\n\n## HTET-EXAM-001 Semester Examination Eligibility\n- **Rules:** Attendance of 75% in the subject (HTET-ATT-001), clearance of all internal assessments, and no pending fee dues.\n- **Approval Authority:** Examination Controller (Dr. V. Ramesh).\n- **Keywords:** exam eligibility, hall ticket.\n\n## HTET-EXAM-002 Hall Ticket\n- **Rules:** Hall tickets are issued by the Examination Cell 5 working days before the exam. Students must carry the hall ticket and ID card.\n- **Keywords:** hall ticket, admit card.\n\n## HTET-EXAM-003 Exam Conduct\n- **Rules:** Students must reach the exam hall 15 minutes early. Late entry is allowed only up to 30 minutes after start [DEMO]. Mobile phones, smart watches and unauthorised materials are prohibited.\n- **Keywords:** exam hall, late entry, prohibited items.\n\n## HTET-EXAM-004 Revaluation and Recounting\n- **Rules [DEMO]:** Students may apply for recounting within 7 working days of result publication (fee ₹300 per subject). Revaluation is allowed within 10 working days (fee ₹800 per subject). Results may change after either process.\n- **Approval Authority:** Examination Controller.\n- **Keywords:** revaluation, recounting, re-evaluation, result dispute.\n\n## HTET-EXAM-005 Backlogs\n- **Rules [DEMO]:** A failed subject is a backlog. Backlog subjects may be cleared in the next regular exam or the supplementary exam. Students with more than 6 active backlogs cannot be promoted to the next year.\n- **Keywords:** backlog, arrears, fail, supplementary.\n\n## HTET-EXAM-006 Supplementary Examinations\n- **Rules [DEMO]:** Supplementary exams are held once a year, 45 days after results. Application fee: ₹500 per subject.\n- **Keywords:** supplementary, supply, re-exam.\n\n## HTET-EXAM-007 Examination Malpractice\n- **Rules:** Using unfair means, copying, impersonation or carrying prohibited materials is malpractice. The Principal decides consequences under Policy 06, which can include cancellation of the exam and suspension.\n- **Keywords:** malpractice, cheating, unfair means.\n\n## HTET-EXAM-008 Laboratory Examination\n- **Rules:** Lab exams are conducted by one internal and one external examiner [VERIFY external examiner norms]. Marks are shared with students on the same day.\n- **Keywords:** lab exam, practical exam.\n\n## Frequently Asked Questions\n- **Q:** What are the exam rules? **A:** Attend with hall ticket and ID card, arrive 15 minutes early, and bring no phones or unauthorised materials.\n- **Q:** Can I get my answer sheet rechecked? **A:** Yes, recounting within 7 working days (₹300) or revaluation within 10 working days (₹800) [DEMO].\n- **Q:** What happens if I have backlogs? **A:** You can clear them in the next exam or supplementary exam. More than 6 active backlogs blocks promotion [DEMO].\n\n## Search Keywords\nexam, examination, hall ticket, revaluation, recounting, backlog, supplementary, malpractice."
+    },
+    {
+      "id": "05",
+      "filename": "05_Student_Leave_OD_Policy.md",
+      "title": "05 Student Leave and On-Duty (OD) Policy",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "05",
+        "and",
+        "application",
+        "asked",
+        "duty",
+        "entitlement",
+        "frequently",
+        "htet",
+        "keywords",
+        "leave",
+        "md",
+        "medical",
+        "od",
+        "on",
+        "policy",
+        "procedure",
+        "questions",
+        "search",
+        "student"
+      ],
+      "content": "# 05 Student Leave and On-Duty (OD) Policy\n**Category:** Leave | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, HOD | **Access:** Public\n\n## HTET-LEAVE-001 Leave Entitlement\n- **Rules [DEMO]:** Students may take up to 10 days of casual leave per semester. Leave beyond this requires a medical certificate or a valid reason approved by the HOD.\n- **Approval Authority:** Class advisor (up to 2 days); HOD (up to 10 days).\n- **Keywords:** leave, how many leaves, casual leave.\n\n## HTET-LEAVE-002 Medical Leave\n- **Rules [DEMO]:** Medical leave up to 10 days per semester is counted as present for attendance if supported by a medical certificate from a registered doctor, submitted within 3 working days of return.\n- **Keywords:** medical leave, sick leave, certificate.\n\n## HTET-LEAVE-003 On-Duty (OD)\n- **Rules:** OD is granted for approved activities: inter-college events, approved sports, technical events, placement drives, and official college work. OD application must be submitted at least 2 working days before the event, or within 2 days after an emergency.\n- **Procedure:** Student applies through the department OD form → faculty advisor recommends → HOD approves.\n- **Maximum [DEMO]:** 15 OD days per semester.\n- **Keywords:** OD, on duty, event, approval.\n\n## HTET-LEAVE-004 Leave Application Procedure\n- **Steps:** Apply in writing or through the HTET portal → class advisor → HOD. Emergency leave may be reported by phone and documented within 2 days.\n- **Keywords:** apply leave, leave form.\n\n## Frequently Asked Questions\n- **Q:** Can I apply for OD? **A:** Yes, for approved events. Apply at least 2 working days in advance through your advisor to the HOD.\n- **Q:** How many leaves can I take? **A:** Up to 10 casual days per semester [DEMO]. Medical leave is counted separately.\n- **Q:** Does OD count as present? **A:** Yes, approved OD counts as present for attendance.\n\n## Search Keywords\nleave, OD, on duty, medical leave, casual leave, approval, HOD."
+    },
+    {
+      "id": "06",
+      "filename": "06_Student_Code_of_Conduct.md",
+      "title": "06 Student Code of Conduct and Discipline",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "06",
+        "and",
+        "asked",
+        "code",
+        "conduct",
+        "damage",
+        "disc",
+        "disciplinary",
+        "discipline",
+        "frequently",
+        "general",
+        "htet",
+        "items",
+        "keywords",
+        "md",
+        "media",
+        "mobile",
+        "of",
+        "phones",
+        "procedure",
+        "prohibited",
+        "property",
+        "questions",
+        "search",
+        "social",
+        "student",
+        "substances"
+      ],
+      "content": "# 06 Student Code of Conduct and Discipline\n**Category:** Discipline | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, HOD, Principal | **Access:** Public (procedure sections restricted to staff)\n\n## HTET-DISC-001 General Conduct\n- **Rules:** Students must behave respectfully toward faculty, staff and peers; keep classrooms and labs clean; and follow instructions of faculty and staff.\n- **Keywords:** conduct, behaviour, respect.\n\n## HTET-DISC-002 Mobile Phones\n- **Rules [DEMO]:** Phones must be on silent in classrooms and labs. Use in labs and exam halls is prohibited. Repeated violation leads to phone confiscation until the end of the day, and a warning on the second offence.\n- **Keywords:** mobile phone, phone restriction.\n\n## HTET-DISC-003 Prohibited Items and Substances\n- **Rules:** Alcohol, tobacco, drugs and any prohibited substance are banned on campus. Possession or use leads to immediate referral to the Principal and possible suspension [VERIFY state laws].\n- **Keywords:** alcohol, drugs, smoking, substances.\n\n## HTET-DISC-004 Property Damage\n- **Rules:** Damage to college property must be reported. The student responsible pays the repair or replacement cost.\n- **Keywords:** damage, property, vandalism.\n\n## HTET-DISC-005 Social Media\n- **Rules:** Students must not post content that defames, threatens or harasses any member of HTET, or shares confidential college information.\n- **Keywords:** social media, posts, online behaviour.\n\n## HTET-DISC-006 Disciplinary Procedure\n- **Steps:** (1) Complaint is recorded by faculty or staff. (2) Show-cause notice to the student within 3 working days. (3) Student replies within 5 working days. (4) Disciplinary Committee hears the case. (5) Principal decides.\n- **Committee [DEMO]:** Chaired by the Vice Principal (Dr. M. Anil Kumar), with the Academic Dean, one HOD and one senior faculty member.\n- **Penalties:** Warning, fine, loss of privileges, suspension, or expulsion.\n- **Appeal:** To the Chairman / Management within 15 days of the decision.\n- **Keywords:** disciplinary committee, show cause, suspension, appeal.\n\n## Frequently Asked Questions\n- **Q:** Can I use my phone in class? **A:** No. Keep it on silent in classrooms and labs.\n- **Q:** What happens if I am caught with alcohol? **A:** You are referred to the Principal and may be suspended [VERIFY].\n- **Q:** Can I appeal a disciplinary decision? **A:** Yes, to the Chairman / Management within 15 days.\n\n## Search Keywords\ncode of conduct, discipline, phone, alcohol, property, social media, disciplinary committee, appeal."
+    },
+    {
+      "id": "07",
+      "filename": "07_Anti_Ragging_and_Anti_Harassment.md",
+      "title": "07 Anti-Ragging and Anti-Harassment Policy",
+      "keywords": [
+        "001",
+        "002",
+        "07",
+        "and",
+        "anti",
+        "arg",
+        "asked",
+        "bullying",
+        "committee",
+        "confidentiality",
+        "demo",
+        "frequently",
+        "har",
+        "harassment",
+        "htet",
+        "keywords",
+        "md",
+        "policy",
+        "prohibition",
+        "protection",
+        "questions",
+        "ragging",
+        "search",
+        "squad"
+      ],
+      "content": "# 07 Anti-Ragging and Anti-Harassment Policy\n**Category:** Anti-Ragging | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** All | **Access:** Public\n\n> Legal note: This policy must be aligned with the UGC Regulations on Curbing the Menace of Ragging and Anti-Ragging Act provisions in force [VERIFY]. Helpline numbers must be verified before publication.\n\n## HTET-ARG-001 Ragging Prohibition\n- **Rules:** Ragging in any form is prohibited on campus, in hostels, in transport and in any off-campus college activity. It includes physical, verbal, psychological and sexual ragging, and any act causing discomfort, fear or humiliation.\n- **Approval Authority:** Not applicable (zero tolerance).\n- **Violation:** Immediate referral to the Anti-Ragging Committee; possible expulsion and police complaint.\n- **Keywords:** ragging, senior, junior, prohibited.\n\n## HTET-ARG-002 Anti-Ragging Committee and Squad [DEMO]\n- **Rules:** The committee is chaired by the Principal, with the Vice Principal, HODs and student representatives. A monitoring squad patrols hostels and campus areas.\n- **Reporting:** Report to the class advisor, HOD, Anti-Ragging Committee or the national anti-ragging helpline [VERIFY number]. Reports may be anonymous.\n- **Keywords:** anti-ragging committee, report ragging, squad.\n\n## HTET-HAR-001 Harassment and Bullying\n- **Rules:** Harassment, bullying, stalking and any unwelcome conduct based on gender, caste, religion, region, disability or other protected status is prohibited.\n- **Procedure:** Complaints go to the Internal Complaints Committee (see Policy 22).\n- **Keywords:** harassment, bullying, discrimination, stalking.\n\n## HTET-HAR-002 Confidentiality and Protection\n- **Rules:** Complainants are protected from retaliation. Complaints are handled confidentially, shared only with those who need to act.\n- **Keywords:** confidential, protection, complaint.\n\n## Frequently Asked Questions\n- **Q:** What is ragging? **A:** Any conduct by a student causing physical or mental harm, fear or humiliation to a fellow student.\n- **Q:** How do I report ragging? **A:** Tell your class advisor, HOD or the Anti-Ragging Committee. You can report anonymously.\n- **Q:** Is harassment covered? **A:** Yes. See HTET-HAR-001.\n\n## Search Keywords\nragging, anti-ragging, harassment, bullying, discrimination, report, committee."
+    },
+    {
+      "id": "08",
+      "filename": "08_Dress_Code_and_Campus_Behaviour.md",
+      "title": "08 Dress Code and Campus Behaviour",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "08",
+        "and",
+        "asked",
+        "behaviour",
+        "campus",
+        "card",
+        "code",
+        "display",
+        "dress",
+        "frequently",
+        "htet",
+        "id",
+        "keywords",
+        "md",
+        "questions",
+        "search",
+        "students"
+      ],
+      "content": "# 08 Dress Code and Campus Behaviour\n**Category:** Dress Code | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students | **Access:** Public\n\n## HTET-DRESS-001 Dress Code (Students)\n- **Rules [DEMO]:** Students should wear neat, decent clothing. Formal shirts or polo shirts and trousers are acceptable for all days. Shorts, sleeveless tops, torn clothes and clothes with offensive prints are not allowed.\n- **Lab days:** Apron or lab coat is compulsory in computer and electronics labs.\n- **Events:** Dress code for official events is announced by the event coordinator.\n- **Approval Authority:** HOD.\n- **Violation:** Warning on first offence; repeat offence referred to HOD.\n- **Keywords:** dress code, uniform, clothing, apron.\n\n## HTET-DRESS-002 Campus Behaviour\n- **Rules:** Students must not play loud music, shout or block corridors. Public display of affection that makes others uncomfortable is not allowed.\n- **Keywords:** campus behaviour, corridor, noise.\n\n## HTET-DRESS-003 ID Card Display\n- **Rules:** ID card must be visible at all times on campus.\n- **Keywords:** ID card, display.\n\n## Frequently Asked Questions\n- **Q:** What is the dress code? **A:** Neat, decent clothing. No shorts, sleeveless tops or torn clothes [DEMO]. Labs require an apron.\n- **Q:** Is an apron needed in lab? **A:** Yes, in computer and electronics labs.\n\n## Search Keywords\ndress code, uniform, apron, campus behaviour, ID card."
+    },
+    {
+      "id": "09",
+      "filename": "09_Library_Rules.md",
+      "title": "09 Library Rules and Regulations",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "09",
+        "and",
+        "asked",
+        "borrowing",
+        "conduct",
+        "demo",
+        "digital",
+        "fines",
+        "frequently",
+        "htet",
+        "keywords",
+        "lib",
+        "library",
+        "limits",
+        "md",
+        "questions",
+        "regulations",
+        "resources",
+        "rules",
+        "search",
+        "timings"
+      ],
+      "content": "# 09 Library Rules and Regulations\n**Category:** Library | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty | **Access:** Public\n\n## HTET-LIB-001 Library Timings [DEMO]\n- **Rules:** Monday to Friday 9:00 AM to 5:00 PM; Saturday 9:00 AM to 1:00 PM. Closed on public holidays and college-declared holidays.\n- **Approval Authority:** Librarian under the Administrative Officer.\n- **Keywords:** library timing, library hours, open.\n\n## HTET-LIB-002 Borrowing Limits [DEMO]\n- **Rules:** Students may borrow up to 3 books for 14 days. Faculty may borrow up to 6 books for 30 days. Renewal once, if no reservation exists.\n- **Keywords:** borrow, issue, renew.\n\n## HTET-LIB-003 Fines\n- **Rules [DEMO]:** Overdue books incur ₹5 per day. Lost books must be replaced or paid for at 2× the price.\n- **Keywords:** fine, overdue, lost book.\n\n## HTET-LIB-004 Library Conduct\n- **Rules:** Maintain silence. Food and drinks are not allowed. Bags must be kept at the counter.\n- **Keywords:** silence, conduct, bag.\n\n## HTET-LIB-005 Digital Resources\n- **Rules:** E-journal access is available from campus networks and through student login. Downloads for personal use only.\n- **Keywords:** e-journal, digital library, online resource.\n\n## Frequently Asked Questions\n- **Q:** What are the library timings? **A:** Mon–Fri 9:00 AM–5:00 PM; Sat 9:00 AM–1:00 PM [DEMO].\n- **Q:** How many books can I borrow? **A:** Students: 3 books for 14 days [DEMO].\n\n## Search Keywords\nlibrary, timings, borrow, fine, books, e-journal."
+    },
+    {
+      "id": "10",
+      "filename": "10_Laboratory_Rules.md",
+      "title": "10 Laboratory Rules (Computer and Electronics)",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "10",
+        "and",
+        "asked",
+        "booking",
+        "computer",
+        "cse",
+        "damage",
+        "ece",
+        "electronics",
+        "frequently",
+        "general",
+        "htet",
+        "keywords",
+        "lab",
+        "laboratory",
+        "md",
+        "questions",
+        "records",
+        "rules",
+        "safety",
+        "search",
+        "timings"
+      ],
+      "content": "# 10 Laboratory Rules (Computer and Electronics)\n**Category:** Laboratory | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty, Lab staff | **Access:** Public\n\n## HTET-LAB-001 General Lab Safety\n- **Rules:** Wear apron and ID card. No food or drinks. Report damaged equipment immediately. Switch off systems and power supplies at the end of each session.\n- **Approval Authority:** HOD (CSE / ECE).\n- **Keywords:** lab safety, apron, food.\n\n## HTET-LAB-002 Computer Lab (CSE)\n- **Rules [DEMO]:** Use only assigned systems. Installing software requires IT approval (see Policy 20). Storage devices must be scanned before use.\n- **Keywords:** computer lab, CSE lab, software.\n\n## HTET-LAB-003 Electronics Lab (ECE)\n- **Rules [DEMO]:** Power supply must be checked by the lab in-charge before circuit setup. Soldering only under supervision. Report any component damage in the log book.\n- **Keywords:** electronics lab, ECE lab, soldering.\n\n## HTET-LAB-004 Lab Records\n- **Rules:** Each student maintains a lab record, which must be signed by the faculty in each session. Missing signatures mean no credit for that experiment.\n- **Keywords:** lab record, observation book.\n\n## HTET-LAB-005 Lab Booking and Timings\n- **Rules [DEMO]:** Labs are open 9:00 AM to 4:30 PM on working days. Extra lab time requires HOD approval and a booking request one day in advance.\n- **Keywords:** lab timing, lab booking.\n\n## HTET-LAB-006 Lab Damage\n- **Rules:** Students responsible for damage pay the repair cost (see HTET-DISC-004).\n- **Keywords:** lab damage, equipment repair.\n\n## Frequently Asked Questions\n- **Q:** Do I need an apron in lab? **A:** Yes, in CSE and ECE labs.\n- **Q:** Can I install software on lab systems? **A:** Only with IT approval.\n- **Q:** How do I book extra lab time? **A:** Request one day in advance and get HOD approval.\n\n## Search Keywords\nlab, laboratory, CSE lab, ECE lab, apron, booking, lab record, safety."
+    },
+    {
+      "id": "11",
+      "filename": "11_Hostel_Policies.md",
+      "title": "11 Hostel Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "11",
+        "admission",
+        "and",
+        "asked",
+        "conduct",
+        "demo",
+        "eligibility",
+        "fees",
+        "frequently",
+        "gate",
+        "host",
+        "hostel",
+        "htet",
+        "keywords",
+        "md",
+        "policies",
+        "questions",
+        "search",
+        "timings"
+      ],
+      "content": "# 11 Hostel Policies\n**Category:** Hostel | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Admin | **Access:** Public\n\n> Hostel facilities are fictional HTET demo rules. Confirm current hostel availability with the Administrative Office.\n\n## HTET-HOST-001 Eligibility and Admission\n- **Rules [DEMO]:** Hostel is available on a first-come, first-served basis for outstation students. Application is through the Administrative Office.\n- **Approval Authority:** Administrative Officer (Mr. K. Srinivas).\n- **Keywords:** hostel admission, outstation, accommodation.\n\n## HTET-HOST-002 Gate Timings [DEMO]\n- **Rules:** Hostel gate closes at 9:30 PM. Late entry requires a written request to the warden.\n- **Keywords:** gate timing, late entry, curfew.\n\n## HTET-HOST-003 Hostel Conduct\n- **Rules:** No visitors after 7:00 PM. Ragging is prohibited (Policy 07). Alcohol and smoking are banned.\n- **Keywords:** hostel rules, visitors, conduct.\n\n## HTET-HOST-004 Fees\n- **Rules [DEMO]:** Hostel fee is paid per semester in advance. See Policy 13.\n- **Keywords:** hostel fee.\n\n## Frequently Asked Questions\n- **Q:** What time does the hostel gate close? **A:** 9:30 PM [DEMO].\n- **Q:** Can visitors come to the hostel? **A:** Not after 7:00 PM.\n\n## Search Keywords\nhostel, warden, gate timing, curfew, visitors, accommodation."
+    },
+    {
+      "id": "12",
+      "filename": "12_Transport_Policies.md",
+      "title": "12 Transport Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "12",
+        "asked",
+        "bus",
+        "conduct",
+        "demo",
+        "frequently",
+        "htet",
+        "keywords",
+        "lost",
+        "md",
+        "pass",
+        "policies",
+        "questions",
+        "search",
+        "service",
+        "trans",
+        "transport"
+      ],
+      "content": "# 12 Transport Policies\n**Category:** Transport | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Admin | **Access:** Public\n\n## HTET-TRANS-001 Bus Service [DEMO]\n- **Rules:** College bus service is available on fixed routes. Bus pass is issued by the Administrative Office against fee payment.\n- **Approval Authority:** Administrative Officer.\n- **Keywords:** bus, transport, pass.\n\n## HTET-TRANS-002 Bus Conduct\n- **Rules:** Students must board only at designated stops, remain seated, and not damage the bus. Misconduct is referred to Policy 06.\n- **Keywords:** bus conduct, stop.\n\n## HTET-TRANS-003 Lost Pass\n- **Rules [DEMO]:** Replacement pass fee ₹100 after filing a report with the Administrative Office.\n- **Keywords:** lost pass.\n\n## Frequently Asked Questions\n- **Q:** How do I get a bus pass? **A:** Apply at the Administrative Office and pay the fee.\n\n## Search Keywords\ntransport, bus, pass, route, conduct."
+    },
+    {
+      "id": "13",
+      "filename": "13_Fees_and_Scholarship_Policies.md",
+      "title": "13 Fees and Scholarship Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "13",
+        "and",
+        "application",
+        "asked",
+        "based",
+        "demo",
+        "fee",
+        "fees",
+        "frequently",
+        "htet",
+        "keywords",
+        "late",
+        "md",
+        "merit",
+        "need",
+        "payment",
+        "policies",
+        "questions",
+        "refunds",
+        "sch",
+        "scholarship",
+        "search",
+        "support",
+        "tuition"
+      ],
+      "content": "# 13 Fees and Scholarship Policies\n**Category:** Fees | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Admin | **Access:** Public\n\n> All fee amounts are fictional HTET demo values [DEMO]. Official fee structure must be approved by Management. Scholarship schemes must be verified against government schemes [VERIFY].\n\n## HTET-FEE-001 Application Fee\n- **Rules:** ₹500 (fictional), payable online during application.\n- **Keywords:** application fee, admission fee.\n\n## HTET-FEE-002 Tuition Fee Payment [DEMO]\n- **Rules:** Tuition fee is paid per semester. Payment modes: online, DD or bank transfer. Installment option available with Administrative Office approval.\n- **Approval Authority:** Administrative Officer; Chairman / Management for installment waivers.\n- **Keywords:** tuition, payment, installment.\n\n## HTET-FEE-003 Late Payment\n- **Rules [DEMO]:** Late fee of ₹100 per week after the due date. Students with unpaid fees are not allowed to write exams (see HTET-EXAM-001).\n- **Keywords:** late fee, due date, pending fee.\n\n## HTET-FEE-004 Refunds [DEMO]\n- **Rules:** Refund of tuition fee is considered only for withdrawal before the semester begins, minus a processing fee of ₹1,000. No refund after the semester begins.\n- **Keywords:** refund, withdrawal.\n\n## HTET-SCH-001 Merit Scholarship [DEMO]\n- **Rules:** Students with CGPA of 9.0 or above in the previous semester receive a 25% tuition waiver for the next semester.\n- **Approval Authority:** Principal.\n- **Keywords:** merit scholarship, waiver.\n\n## HTET-SCH-002 Need-based Support [DEMO]\n- **Rules:** Students from low-income families may apply with income certificate. Support is decided by a committee chaired by the Administrative Officer.\n- **Keywords:** need-based, financial aid.\n\n## Frequently Asked Questions\n- **Q:** What is the late fee? **A:** ₹100 per week after due date [DEMO].\n- **Q:** Can I get a merit scholarship? **A:** If your CGPA is 9.0 or above in the previous semester [DEMO].\n\n## Search Keywords\nfees, tuition, payment, late fee, refund, scholarship, waiver."
+    },
+    {
+      "id": "14",
+      "filename": "14_Placement_and_Internship_Policies.md",
+      "title": "14 Placement and Internship Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "14",
+        "and",
+        "asked",
+        "conduct",
+        "demo",
+        "eligibility",
+        "evaluation",
+        "frequently",
+        "htet",
+        "int",
+        "internship",
+        "keywords",
+        "md",
+        "offers",
+        "placement",
+        "plc",
+        "policies",
+        "questions",
+        "registration",
+        "requirement",
+        "search"
+      ],
+      "content": "# 14 Placement and Internship Policies\n**Category:** Placement | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Placement Officer | **Access:** Public\n\n## HTET-PLC-001 Placement Eligibility [DEMO]\n- **Rules:** Minimum CGPA of 6.5 at the time of registration; no active backlogs; attendance of 75% or above; no pending disciplinary action.\n- **Approval Authority:** Placement Officer (Mr. Rahul Sharma).\n- **Keywords:** placement eligibility, CGPA, backlog.\n\n## HTET-PLC-002 Registration\n- **Rules:** Register on the placement portal before the drive date. Late registration is not allowed.\n- **Keywords:** placement registration.\n\n## HTET-PLC-003 Offers and Conduct\n- **Rules:** A student who accepts an offer must not reject it later without a written reason accepted by the Placement Officer. Misrepresentation of marks or documents leads to disciplinary action.\n- **Keywords:** offer, placement conduct.\n\n## HTET-INT-001 Internship Requirement [DEMO]\n- **Rules:** Each student completes at least one internship of 6 weeks during the 3rd or 4th year. The internship must be approved in advance by the HOD.\n- **Procedure:** Internship proposal → HOD approval → joining letter → monthly report → completion certificate.\n- **Keywords:** internship, approval, certificate.\n\n## HTET-INT-002 Internship Evaluation\n- **Rules:** Evaluated by a faculty mentor and the company supervisor. Pass marks required for graduation.\n- **Keywords:** internship evaluation.\n\n## Frequently Asked Questions\n- **Q:** What is the placement eligibility criteria? **A:** Minimum CGPA 6.5, no active backlogs, 75% attendance [DEMO].\n- **Q:** Is an internship compulsory? **A:** Yes, a 6-week internship [DEMO].\n\n## Search Keywords\nplacement, eligibility, CGPA, internship, offer, Placement Officer."
+    },
+    {
+      "id": "15",
+      "filename": "15_Sports_and_Cultural_Policies.md",
+      "title": "15 Sports and Cultural Activity Policies",
+      "keywords": [
+        "001",
+        "002",
+        "15",
+        "activity",
+        "and",
+        "asked",
+        "cul",
+        "cultural",
+        "equipment",
+        "events",
+        "frequently",
+        "ground",
+        "htet",
+        "keywords",
+        "md",
+        "participation",
+        "policies",
+        "questions",
+        "search",
+        "sports",
+        "spt",
+        "use"
+      ],
+      "content": "# 15 Sports and Cultural Activity Policies\n**Category:** Sports and Culture | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students | **Access:** Public\n\n## HTET-SPT-001 Participation\n- **Rules:** Students may participate in college teams and events with HOD approval. Approved participation counts as OD (Policy 05).\n- **Keywords:** sports, team, OD.\n\n## HTET-CUL-001 Cultural Events\n- **Rules:** Cultural programmes must be approved by the Principal's office at least 7 days in advance. Content must not be offensive or violate HTET-HAR-001.\n- **Keywords:** cultural event, approval.\n\n## HTET-SPT-002 Equipment and Ground Use\n- **Rules:** Sports equipment is issued by the physical director (or nominee) and must be returned. Grounds are closed during exam periods.\n- **Keywords:** equipment, ground.\n\n## Frequently Asked Questions\n- **Q:** Does sports participation count as OD? **A:** Yes, with HOD approval.\n- **Q:** How early must cultural programmes be approved? **A:** At least 7 days ahead [DEMO].\n\n## Search Keywords\nsports, cultural, events, OD, approval, ground."
+    },
+    {
+      "id": "16",
+      "filename": "16_Student_Welfare_Policies.md",
+      "title": "16 Student Welfare and Counselling Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "16",
+        "advisor",
+        "and",
+        "asked",
+        "concerns",
+        "counselling",
+        "demo",
+        "frequently",
+        "htet",
+        "keywords",
+        "md",
+        "policies",
+        "questions",
+        "search",
+        "sensitive",
+        "services",
+        "student",
+        "system",
+        "wel",
+        "welfare"
+      ],
+      "content": "# 16 Student Welfare and Counselling Policies\n**Category:** Welfare | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty | **Access:** Public\n\n## HTET-WEL-001 Counselling Services [DEMO]\n- **Rules:** Confidential counselling is available through the faculty advisor and the counselling cell on request. Students can self-refer.\n- **Approval Authority:** Vice Principal (counselling cell oversight).\n- **Keywords:** counselling, support, confidential.\n\n## HTET-WEL-002 Student Advisor System\n- **Rules:** Each student is assigned a faculty advisor who meets them at least once per semester and tracks attendance, marks and welfare.\n- **Keywords:** advisor, mentor.\n\n## HTET-WEL-003 Sensitive Concerns\n- **Rules:** Concerns involving mental health, self-harm or personal crisis must be reported to the advisor or counselling cell immediately. Students in emergency should contact the medical room or emergency services (see Policy 23).\n- **Keywords:** mental health, crisis, emergency.\n\n## Frequently Asked Questions\n- **Q:** Can I talk to someone confidentially? **A:** Yes. Contact your faculty advisor or the counselling cell.\n\n## Search Keywords\ncounselling, welfare, advisor, mental health, support."
+    },
+    {
+      "id": "17",
+      "filename": "17_Faculty_Rules_and_Responsibilities.md",
+      "title": "17 Faculty Rules and Responsibilities",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "007",
+        "008",
+        "009",
+        "17",
+        "and",
+        "asked",
+        "attendance",
+        "demo",
+        "development",
+        "duties",
+        "examination",
+        "fac",
+        "faculty",
+        "frequently",
+        "hours",
+        "htet",
+        "keywords",
+        "leave",
+        "lesson",
+        "load",
+        "marks",
+        "md",
+        "mentoring",
+        "misconduct",
+        "planning",
+        "professional",
+        "questions",
+        "reporting",
+        "responsibilities",
+        "rules",
+        "search",
+        "student",
+        "syllabus",
+        "teaching",
+        "working"
+      ],
+      "content": "# 17 Faculty Rules and Responsibilities\n**Category:** Faculty | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Faculty, HOD | **Access:** RESTRICTED (staff)\n\n## HTET-FAC-001 Working Hours [DEMO]\n- **Rules:** Faculty work Monday to Saturday, 9:00 AM to 4:30 PM. Faculty must be on campus during working hours unless on approved leave or duty.\n- **Approval Authority:** HOD.\n- **Keywords:** faculty hours, working hours.\n\n## HTET-FAC-002 Teaching Load [DEMO]\n- **Rules:** Full-time faculty handle up to 16 periods per week. Lab periods count as 2 periods each.\n- **Approval Authority:** HOD.\n- **Keywords:** how many classes, teaching load, periods.\n\n## HTET-FAC-003 Lesson Planning and Syllabus\n- **Rules:** Lesson plan submitted to the HOD at the start of each semester. Syllabus completion is reviewed at mid-term. Syllabus gaps must be reported to the HOD.\n- **Keywords:** lesson plan, syllabus.\n\n## HTET-FAC-004 Attendance and Marks\n- **Rules:** Mark attendance within 15 minutes of each period (see HTET-ATT-004). Internal marks are submitted through the HOD to the Examination Cell within 5 working days after each internal exam (see HTET-ACAD-002).\n- **Keywords:** internal marks submission, attendance marking.\n\n## HTET-FAC-005 Mentoring\n- **Rules:** Faculty advisors meet assigned students at least once per semester (see HTET-WEL-002).\n- **Keywords:** mentoring, advisor.\n\n## HTET-FAC-006 Examination Duties\n- **Rules:** Faculty must be available for invigilation, evaluation and lab exams as assigned by the Examination Controller. Duty refusal without valid reason is a misconduct.\n- **Keywords:** exam duty, invigilation.\n\n## HTET-FAC-007 Leave\n- **Rules [DEMO]:** Casual leave up to 12 days per year. Apply in writing to the HOD at least 2 days in advance, except emergencies.\n- **Keywords:** faculty leave, how to apply leave.\n\n## HTET-FAC-008 Reporting Student Misconduct\n- **Procedure:** Record the incident in writing → inform the HOD within 24 hours → HOD refers to the Disciplinary Committee if needed (see Policy 06).\n- **Keywords:** report misconduct, disciplinary.\n\n## HTET-FAC-009 Professional Development [DEMO]\n- **Rules:** Faculty are encouraged to attend at least one FDP or workshop per year. Requests go through the HOD.\n- **Keywords:** FDP, development, training.\n\n## Frequently Asked Questions\n- **Q:** What are faculty working hours? **A:** Monday to Saturday, 9:00 AM–4:30 PM [DEMO].\n- **Q:** How do I apply for leave? **A:** Written application to the HOD, at least 2 days ahead except emergencies.\n- **Q:** How do I report misconduct? **A:** Record it in writing and inform the HOD within 24 hours.\n\n## Search Keywords\nfaculty, working hours, leave, internal marks, invigilation, mentoring, misconduct."
+    },
+    {
+      "id": "18",
+      "filename": "18_HOD_and_Department_Policies.md",
+      "title": "18 HOD and Department Administration Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "006",
+        "18",
+        "academic",
+        "administration",
+        "and",
+        "approving",
+        "asked",
+        "attendance",
+        "department",
+        "faculty",
+        "frequently",
+        "heads",
+        "hod",
+        "htet",
+        "keywords",
+        "md",
+        "monitoring",
+        "od",
+        "performance",
+        "policies",
+        "procedure",
+        "questions",
+        "reports",
+        "responsibilities",
+        "search",
+        "student"
+      ],
+      "content": "# 18 HOD and Department Administration Policies\n**Category:** HOD | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** HOD, Principal | **Access:** RESTRICTED (staff)\n\n## HTET-HOD-001 Department Heads\n- **Rules:** CSE HOD: Dr. A. Kiran. ECE HOD: Dr. V. Swathi.\n- **Keywords:** HOD, department head.\n\n## HTET-HOD-002 Department Responsibilities\n- Approve timetables and lesson plans.\n- Approve student OD and leave up to the limits in Policy 05.\n- Monitor faculty attendance and student attendance (monthly).\n- Review academic performance each semester.\n- Manage laboratories and equipment (Policy 10).\n- Chair department meetings monthly [DEMO].\n- Submit department report to the Academic Dean at the end of each semester.\n\n## HTET-HOD-003 Approving Student OD\n- **Procedure:** Student applies → faculty advisor recommends → HOD approves (or rejects) within 2 working days.\n- **Keywords:** approve OD, OD approval.\n\n## HTET-HOD-004 Faculty Attendance Procedure\n- **Rules [DEMO]:** HOD reviews faculty attendance records monthly and reports irregularities to the Academic Dean.\n- **Keywords:** faculty attendance, monitoring.\n\n## HTET-HOD-005 Academic Performance Monitoring\n- **Rules:** Review pass percentages, attendance and internal marks each semester. Identify subjects with pass percentage below 60% [DEMO] for corrective action.\n- **Keywords:** academic monitoring, pass percentage.\n\n## HTET-HOD-006 Department Reports\n- **Rules:** Submit an end-of-semester report covering attendance, results, lab status and faculty activities to the Academic Dean.\n- **Keywords:** department report.\n\n## Frequently Asked Questions\n- **Q:** How do I approve student OD? **A:** Verify the faculty advisor's recommendation and approve within 2 working days.\n- **Q:** How do I monitor academic performance? **A:** Review attendance, pass percentage and internal marks each semester.\n\n## Search Keywords\nHOD, department, OD approval, faculty attendance, academic performance, timetable."
+    },
+    {
+      "id": "19",
+      "filename": "19_Management_and_Administration_Policies.md",
+      "title": "19 Management, Principal, Academic Dean and Administrative Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "19",
+        "academic",
+        "adm",
+        "administration",
+        "administrative",
+        "and",
+        "approval",
+        "asked",
+        "dean",
+        "demo",
+        "frequently",
+        "hierarchy",
+        "htet",
+        "keywords",
+        "management",
+        "md",
+        "policies",
+        "principal",
+        "questions",
+        "record",
+        "retention",
+        "search",
+        "staff"
+      ],
+      "content": "# 19 Management, Principal, Academic Dean and Administrative Policies\n**Category:** Administration | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Staff | **Access:** RESTRICTED (staff)\n\n## HTET-ADM-001 Approval Hierarchy\n| Level | Authority | Scope |\n|---|---|---|\n| 1 | Faculty | Routine academic and classroom matters |\n| 2 | HOD | Department-level approvals |\n| 3 | Academic Dean (Dr. N. Prakash) | Academic policy and coordination |\n| 4 | Vice Principal (Dr. M. Anil Kumar) | Institutional academic administration |\n| 5 | Principal (Dr. P. Suresh Varma) | Major approvals and disciplinary decisions |\n| 6 | Chairman / Management (Dr. R. Vikram Rao) | Major institutional and financial decisions |\n\n- **Escalation:** Each level escalates to the next if the matter is outside its scope or unresolved within 10 working days [DEMO].\n- **Note:** Authority shown here is an internal HTET administrative structure. It is not a legally conferred authority unless verified [VERIFY].\n\n## HTET-ADM-002 Principal\n- Institutional administration and policy approval.\n- Academic monitoring and staff supervision.\n- Disciplinary authority (see Policy 06).\n- Institutional decision-making.\n\n## HTET-ADM-003 Academic Dean\n- Academic planning and curriculum monitoring.\n- Examination coordination with the Examination Controller (Dr. V. Ramesh).\n- Academic quality assurance.\n\n## HTET-ADM-004 Administrative Staff\n- **Student records:** Maintain accurate records; updates signed by the Administrative Officer (Mr. K. Srinivas).\n- **Certificate processing:** See Policy 24.\n- **Admission documentation:** Verify eligibility (10+2 with Mathematics, Physics and Chemistry) and fee payment.\n- **Fee records:** Maintain receipts and ledgers (Policy 13).\n- **Office hours:** Monday to Saturday, 9:00 AM–4:30 PM.\n\n## HTET-ADM-005 Record Retention [DEMO]\n- Student academic records retained for 10 years after graduation. Verify retention periods against statutory requirements [VERIFY].\n\n## Frequently Asked Questions\n- **Q:** Who approves major decisions? **A:** Principal for major institutional and disciplinary decisions; Chairman / Management for major institutional and financial decisions [DEMO].\n- **Q:** What are the admission requirements? **A:** 10+2 or equivalent with Mathematics, Physics and Chemistry; entrance examination (State Engineering Entrance, fictional); online application.\n- **Q:** How should student records be maintained? **A:** Accurately, with updates signed by the Administrative Officer, and retained per HTET-ADM-005.\n\n## Search Keywords\napproval, Principal, Academic Dean, Vice Principal, admin staff, admission, records, escalation."
+    },
+    {
+      "id": "20",
+      "filename": "20_IT_and_Digital_Security_Policies.md",
+      "title": "20 IT, Internet and Digital Security Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "20",
+        "acceptable",
+        "accounts",
+        "and",
+        "asked",
+        "cyber",
+        "data",
+        "digital",
+        "frequently",
+        "htet",
+        "incidents",
+        "installation",
+        "internet",
+        "it",
+        "keywords",
+        "md",
+        "passwords",
+        "phishing",
+        "policies",
+        "protection",
+        "questions",
+        "search",
+        "security",
+        "software",
+        "use"
+      ],
+      "content": "# 20 IT, Internet and Digital Security Policies\n**Category:** IT | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** All | **Access:** Public\n\n## HTET-IT-001 Acceptable Internet Use\n- **Rules:** Campus internet is for academic and college purposes. Downloading illegal content, hacking, torrenting and bypassing filters are prohibited.\n- **Violation:** Account suspension and referral to Policy 06. Legal action where applicable [VERIFY].\n- **Keywords:** internet use, wifi, illegal download.\n\n## HTET-IT-002 Accounts and Passwords\n- **Rules:** Do not share login credentials. Change passwords every 180 days [DEMO]. Report suspected compromise to the IT desk immediately.\n- **Keywords:** password, login, account.\n\n## HTET-IT-003 Software Installation\n- **Rules:** Only IT-approved software may be installed on college systems. Personal licensed software needs IT clearance.\n- **Keywords:** software, installation.\n\n## HTET-IT-004 Data Protection\n- **Rules:** Student and staff personal data must be handled confidentially and used only for college purposes. Sharing personal data outside HTET requires Administrative Officer approval. Compliance with applicable data protection law must be verified [VERIFY].\n- **Keywords:** data privacy, personal data.\n\n## HTET-IT-005 Phishing and Cyber Incidents\n- **Rules:** Report suspicious emails or messages to the IT desk. Do not click unknown links or share OTPs.\n- **Keywords:** phishing, cyber, security.\n\n## Frequently Asked Questions\n- **Q:** Can I install software on lab PCs? **A:** Only IT-approved software.\n- **Q:** How often do I change my password? **A:** Every 180 days [DEMO].\n\n## Search Keywords\nIT, internet, wifi, password, software, data privacy, phishing, cyber security."
+    },
+    {
+      "id": "21",
+      "filename": "21_Project_and_Research_Guidelines.md",
+      "title": "21 Project, Mini-Project and Research Guidelines",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "21",
+        "and",
+        "asked",
+        "evaluation",
+        "frequently",
+        "guidelines",
+        "htet",
+        "keywords",
+        "major",
+        "md",
+        "mini",
+        "prj",
+        "project",
+        "publications",
+        "questions",
+        "research",
+        "search"
+      ],
+      "content": "# 21 Project, Mini-Project and Research Guidelines\n**Category:** Projects | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Faculty | **Access:** Public\n\n## HTET-PRJ-001 Mini-Project\n- **Rules [DEMO]:** Mini-project in 5th semester, in groups of 2 to 4. Guide assigned by HOD. Internal evaluation 50 marks; external 50 marks.\n- **Keywords:** mini project, 5th sem.\n\n## HTET-PRJ-002 Major Project\n- **Rules [DEMO]:** Final-year project in groups of up to 4. Proposal approval by HOD within 4 weeks of semester start. Two reviews plus final viva.\n- **Approval Authority:** HOD.\n- **Keywords:** major project, final year, viva.\n\n## HTET-PRJ-003 Project Evaluation\n- **Rules [DEMO]:** Internal review marks 40, external viva 60. Plagiarism above 25% similarity [DEMO] requires revision.\n- **Keywords:** project evaluation, plagiarism.\n\n## HTET-PRJ-004 Research and Publications\n- **Rules:** Students publishing research must list HTET as affiliation only with faculty approval. Use of college funds requires Academic Dean approval.\n- **Keywords:** research, publication.\n\n## Frequently Asked Questions\n- **Q:** How big can a project group be? **A:** Up to 4 students [DEMO].\n- **Q:** What is the plagiarism limit? **A:** Above 25% similarity requires revision [DEMO].\n\n## Search Keywords\nproject, mini-project, major project, viva, research, plagiarism, guide."
+    },
+    {
+      "id": "22",
+      "filename": "22_Grievance_and_Complaint_Policies.md",
+      "title": "22 Student Grievance and Complaint Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "22",
+        "and",
+        "asked",
+        "committee",
+        "complaint",
+        "complaints",
+        "frequently",
+        "grievance",
+        "grv",
+        "htet",
+        "internal",
+        "keywords",
+        "md",
+        "policies",
+        "procedure",
+        "questions",
+        "ragging",
+        "search",
+        "student"
+      ],
+      "content": "# 22 Student Grievance and Complaint Policies\n**Category:** Grievance | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** All | **Access:** Public\n\n## HTET-GRV-001 Grievance Procedure\n- **Steps [DEMO]:** (1) Raise with the faculty advisor or class in-charge within 5 working days. (2) If unresolved, submit written complaint to HOD. (3) If unresolved within 10 working days, escalate to the Academic Dean. (4) Final appeal to the Principal.\n- **Keywords:** grievance, complaint, escalation.\n\n## HTET-GRV-002 Internal Complaints Committee\n- **Rules:** Handles harassment and discrimination complaints (Policy 07). Confidential. Chaired by a senior faculty member appointed by the Principal [DEMO].\n- **Verification:** Composition must meet applicable statutory requirements [VERIFY].\n- **Keywords:** internal complaints, harassment committee.\n\n## HTET-GRV-003 Ragging Complaints\n- Route to the Anti-Ragging Committee (Policy 07). Urgent cases may go directly to the Principal.\n\n## Frequently Asked Questions\n- **Q:** How do I file a complaint? **A:** Start with your faculty advisor; escalate to HOD, Academic Dean, then Principal if needed.\n- **Q:** Can I complain anonymously? **A:** For ragging, yes (Policy 07). For other grievances, contact the committee directly.\n\n## Search Keywords\ngrievance, complaint, appeal, escalation, committee, harassment."
+    },
+    {
+      "id": "23",
+      "filename": "23_Emergency_and_Safety_Policies.md",
+      "title": "23 Medical, Emergency and Campus Safety Policies",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "23",
+        "and",
+        "asked",
+        "campus",
+        "certificates",
+        "emergency",
+        "frequently",
+        "htet",
+        "keywords",
+        "md",
+        "medical",
+        "policies",
+        "procedure",
+        "questions",
+        "room",
+        "saf",
+        "safety",
+        "search",
+        "security"
+      ],
+      "content": "# 23 Medical, Emergency and Campus Safety Policies\n**Category:** Safety | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** All | **Access:** Public\n\n## HTET-SAF-001 Medical Room\n- **Rules [DEMO]:** Medical room available during working hours. Emergency first aid is provided. Serious cases are referred to the nearest hospital.\n- **Keywords:** medical room, first aid, sick.\n\n## HTET-SAF-002 Emergency Procedure\n- **Steps:** Call the emergency number posted at each block [VERIFY number], inform the Administrative Officer, and move to the assembly point in case of fire or evacuation.\n- **Keywords:** emergency, fire, evacuation.\n\n## HTET-SAF-003 Campus Security\n- **Rules:** Security guards at main gate and hostels. Vehicles must be parked only in designated areas. Unattended bags must be reported.\n- **Keywords:** security, parking, bag.\n\n## HTET-SAF-004 Medical Certificates\n- **Rules:** Medical leave requires a certificate (see HTET-LEAVE-002).\n- **Keywords:** medical certificate.\n\n## Frequently Asked Questions\n- **Q:** Where is the medical room? **A:** Available during working hours; ask at the Administrative Office for its location.\n- **Q:** What do I do in an emergency? **A:** Contact the emergency number posted at your block and inform the Administrative Officer.\n\n## Search Keywords\nemergency, medical, safety, first aid, fire, security, evacuation."
+    },
+    {
+      "id": "24",
+      "filename": "24_Certificate_and_Student_Services.md",
+      "title": "24 Certificate and Student Service Procedures",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "004",
+        "005",
+        "24",
+        "and",
+        "asked",
+        "bonafide",
+        "cert",
+        "certificate",
+        "certificates",
+        "conduct",
+        "documents",
+        "duplicate",
+        "frequently",
+        "htet",
+        "issuing",
+        "keywords",
+        "marks",
+        "md",
+        "memo",
+        "procedure",
+        "procedures",
+        "questions",
+        "search",
+        "service",
+        "services",
+        "student",
+        "study",
+        "transfer"
+      ],
+      "content": "# 24 Certificate and Student Service Procedures\n**Category:** Services | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Admin | **Access:** Public\n\n## HTET-CERT-001 Bonafide Certificate\n- **Rules [DEMO]:** Issued within 3 working days on request. Fee ₹50. Requires student ID.\n- **Approval Authority:** Administrative Officer.\n- **Keywords:** bonafide, certificate, student certificate.\n\n## HTET-CERT-002 Transfer Certificate\n- **Rules [DEMO]:** Issued within 15 working days after clearing library, lab, fee and hostel dues. Fee ₹200.\n- **Keywords:** TC, transfer certificate.\n\n## HTET-CERT-003 Study and Conduct Certificates\n- **Rules [DEMO]:** Issued within 5 working days. Conduct certificate requires Principal's signature.\n- **Keywords:** study certificate, conduct certificate.\n\n## HTET-CERT-004 Marks Memo and Duplicate Documents\n- **Rules [DEMO]:** Duplicate marks memo: ₹300 per memo, processed in 10 working days.\n- **Keywords:** marks memo, duplicate.\n\n## HTET-CERT-005 Certificate Issuing Procedure\n- **Steps:** Apply at Administrative Office → fee payment → verification → signature → issue. Track status with the Administrative Office.\n- **Keywords:** certificate procedure, how to get certificate.\n\n## Frequently Asked Questions\n- **Q:** How do I get a bonafide certificate? **A:** Apply at the Administrative Office with your ID; issued within 3 working days [DEMO].\n- **Q:** How long does a transfer certificate take? **A:** Up to 15 working days after dues are cleared [DEMO].\n\n## Search Keywords\ncertificate, bonafide, transfer certificate, marks memo, conduct certificate, duplicate."
+    },
+    {
+      "id": "25",
+      "filename": "25_Graduation_and_Degree_Regulations.md",
+      "title": "25 Graduation and Degree Regulations",
+      "keywords": [
+        "001",
+        "002",
+        "003",
+        "25",
+        "and",
+        "asked",
+        "certificate",
+        "convocation",
+        "degree",
+        "demo",
+        "eligibility",
+        "frequently",
+        "grad",
+        "graduation",
+        "htet",
+        "keywords",
+        "md",
+        "questions",
+        "regulations",
+        "search"
+      ],
+      "content": "# 25 Graduation and Degree Regulations\n**Category:** Graduation | **Version:** 1.0 | **Effective:** 2023-07-01 [DEMO] | **Last Updated:** 2026-12-01 [DEMO] | **Audience:** Students, Admin | **Access:** Public\n\n> Degree award is subject to the affiliating university's regulations [VERIFY]. Fictional HTET criteria below.\n\n## HTET-GRAD-001 Graduation Eligibility [DEMO]\n- Completion of all 160 credits (Policy 03).\n- No pending backlogs.\n- Pass in internship and major project (Policies 14 and 21).\n- Attendance of 75% in each subject.\n- No pending fees or library dues.\n- Approval Authority: Examination Controller confirms; Principal approves the list.\n- **Keywords:** graduation, eligibility, degree.\n\n## HTET-GRAD-002 Degree Certificate\n- **Rules [DEMO]:** Issued after results are published and clearances are complete. Processing time: 30 working days.\n- **Keywords:** degree certificate, convocation.\n\n## HTET-GRAD-003 Convocation\n- **Rules:** Convocation is held annually; attendance is voluntary.\n- **Keywords:** convocation, ceremony.\n\n## Frequently Asked Questions\n- **Q:** What do I need to graduate? **A:** 160 credits, no backlogs, internship and project passed, 75% attendance, and no dues [DEMO].\n- **Q:** How long does the degree certificate take? **A:** About 30 working days after clearance [DEMO].\n\n## Search Keywords\ngraduation, degree, convocation, eligibility, credits, degree certificate."
+    }
+  ]
+}

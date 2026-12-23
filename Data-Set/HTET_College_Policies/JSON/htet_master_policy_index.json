@@ -1,0 +1,581 @@
+{
+  "college": "HTET",
+  "policies": [
+    {
+      "file": "01_General_College_Rules.md",
+      "title": "01 General College Rules",
+      "category": "General",
+      "audience": "All",
+      "access": "public",
+      "policy_ids": [
+        "HTET-ATT-001",
+        "HTET-DISC-001",
+        "HTET-GEN-001",
+        "HTET-GEN-002",
+        "HTET-GEN-003",
+        "HTET-GEN-004",
+        "HTET-GEN-005",
+        "HTET-LIB-001"
+      ],
+      "keywords": [
+        "HTET",
+        "college rules",
+        "general rules",
+        "timings",
+        "ID card",
+        "visitors",
+        "notices",
+        "property."
+      ]
+    },
+    {
+      "file": "02_Student_Attendance_Policy.md",
+      "title": "02 Student Attendance Policy",
+      "category": "Attendance",
+      "audience": "Students, Faculty, HOD",
+      "access": "public",
+      "policy_ids": [
+        "HTET-ATT-001",
+        "HTET-ATT-002",
+        "HTET-ATT-003",
+        "HTET-ATT-004",
+        "HTET-EXAM-001",
+        "HTET-LEAVE-001",
+        "HTET-LEAVE-002"
+      ],
+      "keywords": [
+        "attendance",
+        "75%",
+        "shortage",
+        "detention",
+        "late entry",
+        "punctuality",
+        "eligibility",
+        "appeal."
+      ]
+    },
+    {
+      "file": "03_Academic_Regulations.md",
+      "title": "03 Academic Regulations",
+      "category": "Academic",
+      "audience": "Students, Faculty, HOD",
+      "access": "public",
+      "policy_ids": [
+        "HTET-ACAD-001",
+        "HTET-ACAD-002",
+        "HTET-ACAD-003",
+        "HTET-ACAD-004",
+        "HTET-ACAD-005",
+        "HTET-ACAD-006"
+      ],
+      "keywords": [
+        "academic rules",
+        "CGPA",
+        "SGPA",
+        "credits",
+        "internal marks",
+        "assignments",
+        "progression."
+      ]
+    },
+    {
+      "file": "04_Examination_Rules.md",
+      "title": "04 Examination Rules",
+      "category": "Examination",
+      "audience": "Students, Faculty, Exam Cell",
+      "access": "public",
+      "policy_ids": [
+        "HTET-ATT-001",
+        "HTET-EXAM-001",
+        "HTET-EXAM-002",
+        "HTET-EXAM-003",
+        "HTET-EXAM-004",
+        "HTET-EXAM-005",
+        "HTET-EXAM-006",
+        "HTET-EXAM-007",
+        "HTET-EXAM-008"
+      ],
+      "keywords": [
+        "exam",
+        "examination",
+        "hall ticket",
+        "revaluation",
+        "recounting",
+        "backlog",
+        "supplementary",
+        "malpractice."
+      ]
+    },
+    {
+      "file": "05_Student_Leave_OD_Policy.md",
+      "title": "05 Student Leave and On-Duty (OD) Policy",
+      "category": "Leave",
+      "audience": "Students, HOD",
+      "access": "public",
+      "policy_ids": [
+        "HTET-LEAVE-001",
+        "HTET-LEAVE-002",
+        "HTET-LEAVE-003",
+        "HTET-LEAVE-004"
+      ],
+      "keywords": [
+        "leave",
+        "OD",
+        "on duty",
+        "medical leave",
+        "casual leave",
+        "approval",
+        "HOD."
+      ]
+    },
+    {
+      "file": "06_Student_Code_of_Conduct.md",
+      "title": "06 Student Code of Conduct and Discipline",
+      "category": "Discipline",
+      "audience": "Students, HOD, Principal",
+      "access": "public",
+      "policy_ids": [
+        "HTET-DISC-001",
+        "HTET-DISC-002",
+        "HTET-DISC-003",
+        "HTET-DISC-004",
+        "HTET-DISC-005",
+        "HTET-DISC-006"
+      ],
+      "keywords": [
+        "code of conduct",
+        "discipline",
+        "phone",
+        "alcohol",
+        "property",
+        "social media",
+        "disciplinary committee",
+        "appeal."
+      ]
+    },
+    {
+      "file": "07_Anti_Ragging_and_Anti_Harassment.md",
+      "title": "07 Anti-Ragging and Anti-Harassment Policy",
+      "category": "Anti-Ragging",
+      "audience": "All",
+      "access": "public",
+      "policy_ids": [
+        "HTET-ARG-001",
+        "HTET-ARG-002",
+        "HTET-HAR-001",
+        "HTET-HAR-002"
+      ],
+      "keywords": [
+        "ragging",
+        "anti-ragging",
+        "harassment",
+        "bullying",
+        "discrimination",
+        "report",
+        "committee."
+      ]
+    },
+    {
+      "file": "08_Dress_Code_and_Campus_Behaviour.md",
+      "title": "08 Dress Code and Campus Behaviour",
+      "category": "Dress Code",
+      "audience": "Students",
+      "access": "public",
+      "policy_ids": [
+        "HTET-DRESS-001",
+        "HTET-DRESS-002",
+        "HTET-DRESS-003"
+      ],
+      "keywords": [
+        "dress code",
+        "uniform",
+        "apron",
+        "campus behaviour",
+        "ID card."
+      ]
+    },
+    {
+      "file": "09_Library_Rules.md",
+      "title": "09 Library Rules and Regulations",
+      "category": "Library",
+      "audience": "Students, Faculty",
+      "access": "public",
+      "policy_ids": [
+        "HTET-LIB-001",
+        "HTET-LIB-002",
+        "HTET-LIB-003",
+        "HTET-LIB-004",
+        "HTET-LIB-005"
+      ],
+      "keywords": [
+        "library",
+        "timings",
+        "borrow",
+        "fine",
+        "books",
+        "e-journal."
+      ]
+    },
+    {
+      "file": "10_Laboratory_Rules.md",
+      "title": "10 Laboratory Rules (Computer and Electronics)",
+      "category": "Laboratory",
+      "audience": "Students, Faculty, Lab staff",
+      "access": "public",
+      "policy_ids": [
+        "HTET-DISC-004",
+        "HTET-LAB-001",
+        "HTET-LAB-002",
+        "HTET-LAB-003",
+        "HTET-LAB-004",
+        "HTET-LAB-005",
+        "HTET-LAB-006"
+      ],
+      "keywords": [
+        "lab",
+        "laboratory",
+        "CSE lab",
+        "ECE lab",
+        "apron",
+        "booking",
+        "lab record",
+        "safety."
+      ]
+    },
+    {
+      "file": "11_Hostel_Policies.md",
+      "title": "11 Hostel Policies",
+      "category": "Hostel",
+      "audience": "Students, Admin",
+      "access": "public",
+      "policy_ids": [
+        "HTET-HOST-001",
+        "HTET-HOST-002",
+        "HTET-HOST-003",
+        "HTET-HOST-004"
+      ],
+      "keywords": [
+        "hostel",
+        "warden",
+        "gate timing",
+        "curfew",
+        "visitors",
+        "accommodation."
+      ]
+    },
+    {
+      "file": "12_Transport_Policies.md",
+      "title": "12 Transport Policies",
+      "category": "Transport",
+      "audience": "Students, Admin",
+      "access": "public",
+      "policy_ids": [
+        "HTET-TRANS-001",
+        "HTET-TRANS-002",
+        "HTET-TRANS-003"
+      ],
+      "keywords": [
+        "transport",
+        "bus",
+        "pass",
+        "route",
+        "conduct."
+      ]
+    },
+    {
+      "file": "13_Fees_and_Scholarship_Policies.md",
+      "title": "13 Fees and Scholarship Policies",
+      "category": "Fees",
+      "audience": "Students, Admin",
+      "access": "public",
+      "policy_ids": [
+        "HTET-EXAM-001",
+        "HTET-FEE-001",
+        "HTET-FEE-002",
+        "HTET-FEE-003",
+        "HTET-FEE-004",
+        "HTET-SCH-001",
+        "HTET-SCH-002"
+      ],
+      "keywords": [
+        "fees",
+        "tuition",
+        "payment",
+        "late fee",
+        "refund",
+        "scholarship",
+        "waiver."
+      ]
+    },
+    {
+      "file": "14_Placement_and_Internship_Policies.md",
+      "title": "14 Placement and Internship Policies",
+      "category": "Placement",
+      "audience": "Students, Placement Officer",
+      "access": "public",
+      "policy_ids": [
+        "HTET-INT-001",
+        "HTET-INT-002",
+        "HTET-PLC-001",
+        "HTET-PLC-002",
+        "HTET-PLC-003"
+      ],
+      "keywords": [
+        "placement",
+        "eligibility",
+        "CGPA",
+        "internship",
+        "offer",
+        "Placement Officer."
+      ]
+    },
+    {
+      "file": "15_Sports_and_Cultural_Policies.md",
+      "title": "15 Sports and Cultural Activity Policies",
+      "category": "Sports and Culture",
+      "audience": "Students",
+      "access": "public",
+      "policy_ids": [
+        "HTET-CUL-001",
+        "HTET-HAR-001",
+        "HTET-SPT-001",
+        "HTET-SPT-002"
+      ],
+      "keywords": [
+        "sports",
+        "cultural",
+        "events",
+        "OD",
+        "approval",
+        "ground."
+      ]
+    },
+    {
+      "file": "16_Student_Welfare_Policies.md",
+      "title": "16 Student Welfare and Counselling Policies",
+      "category": "Welfare",
+      "audience": "Students, Faculty",
+      "access": "public",
+      "policy_ids": [
+        "HTET-WEL-001",
+        "HTET-WEL-002",
+        "HTET-WEL-003"
+      ],
+      "keywords": [
+        "counselling",
+        "welfare",
+        "advisor",
+        "mental health",
+        "support."
+      ]
+    },
+    {
+      "file": "17_Faculty_Rules_and_Responsibilities.md",
+      "title": "17 Faculty Rules and Responsibilities",
+      "category": "Faculty",
+      "audience": "Faculty, HOD",
+      "access": "restricted",
+      "policy_ids": [
+        "HTET-ACAD-002",
+        "HTET-ATT-004",
+        "HTET-FAC-001",
+        "HTET-FAC-002",
+        "HTET-FAC-003",
+        "HTET-FAC-004",
+        "HTET-FAC-005",
+        "HTET-FAC-006",
+        "HTET-FAC-007",
+        "HTET-FAC-008",
+        "HTET-FAC-009",
+        "HTET-WEL-002"
+      ],
+      "keywords": [
+        "faculty",
+        "working hours",
+        "leave",
+        "internal marks",
+        "invigilation",
+        "mentoring",
+        "misconduct."
+      ]
+    },
+    {
+      "file": "18_HOD_and_Department_Policies.md",
+      "title": "18 HOD and Department Administration Policies",
+      "category": "HOD",
+      "audience": "HOD, Principal",
+      "access": "restricted",
+      "policy_ids": [
+        "HTET-HOD-001",
+        "HTET-HOD-002",
+        "HTET-HOD-003",
+        "HTET-HOD-004",
+        "HTET-HOD-005",
+        "HTET-HOD-006"
+      ],
+      "keywords": [
+        "HOD",
+        "department",
+        "OD approval",
+        "faculty attendance",
+        "academic performance",
+        "timetable."
+      ]
+    },
+    {
+      "file": "19_Management_and_Administration_Policies.md",
+      "title": "19 Management, Principal, Academic Dean and Administrative Policies",
+      "category": "Administration",
+      "audience": "Staff",
+      "access": "restricted",
+      "policy_ids": [
+        "HTET-ADM-001",
+        "HTET-ADM-002",
+        "HTET-ADM-003",
+        "HTET-ADM-004",
+        "HTET-ADM-005"
+      ],
+      "keywords": [
+        "approval",
+        "Principal",
+        "Academic Dean",
+        "Vice Principal",
+        "admin staff",
+        "admission",
+        "records",
+        "escalation."
+      ]
+    },
+    {
+      "file": "20_IT_and_Digital_Security_Policies.md",
+      "title": "20 IT, Internet and Digital Security Policies",
+      "category": "IT",
+      "audience": "All",
+      "access": "public",
+      "policy_ids": [
+        "HTET-IT-001",
+        "HTET-IT-002",
+        "HTET-IT-003",
+        "HTET-IT-004",
+        "HTET-IT-005"
+      ],
+      "keywords": [
+        "IT",
+        "internet",
+        "wifi",
+        "password",
+        "software",
+        "data privacy",
+        "phishing",
+        "cyber security."
+      ]
+    },
+    {
+      "file": "21_Project_and_Research_Guidelines.md",
+      "title": "21 Project, Mini-Project and Research Guidelines",
+      "category": "Projects",
+      "audience": "Students, Faculty",
+      "access": "public",
+      "policy_ids": [
+        "HTET-PRJ-001",
+        "HTET-PRJ-002",
+        "HTET-PRJ-003",
+        "HTET-PRJ-004"
+      ],
+      "keywords": [
+        "project",
+        "mini-project",
+        "major project",
+        "viva",
+        "research",
+        "plagiarism",
+        "guide."
+      ]
+    },
+    {
+      "file": "22_Grievance_and_Complaint_Policies.md",
+      "title": "22 Student Grievance and Complaint Policies",
+      "category": "Grievance",
+      "audience": "All",
+      "access": "public",
+      "policy_ids": [
+        "HTET-GRV-001",
+        "HTET-GRV-002",
+        "HTET-GRV-003"
+      ],
+      "keywords": [
+        "grievance",
+        "complaint",
+        "appeal",
+        "escalation",
+        "committee",
+        "harassment."
+      ]
+    },
+    {
+      "file": "23_Emergency_and_Safety_Policies.md",
+      "title": "23 Medical, Emergency and Campus Safety Policies",
+      "category": "Safety",
+      "audience": "All",
+      "access": "public",
+      "policy_ids": [
+        "HTET-LEAVE-002",
+        "HTET-SAF-001",
+        "HTET-SAF-002",
+        "HTET-SAF-003",
+        "HTET-SAF-004"
+      ],
+      "keywords": [
+        "emergency",
+        "medical",
+        "safety",
+        "first aid",
+        "fire",
+        "security",
+        "evacuation."
+      ]
+    },
+    {
+      "file": "24_Certificate_and_Student_Services.md",
+      "title": "24 Certificate and Student Service Procedures",
+      "category": "Services",
+      "audience": "Students, Admin",
+      "access": "public",
+      "policy_ids": [
+        "HTET-CERT-001",
+        "HTET-CERT-002",
+        "HTET-CERT-003",
+        "HTET-CERT-004",
+        "HTET-CERT-005"
+      ],
+      "keywords": [
+        "certificate",
+        "bonafide",
+        "transfer certificate",
+        "marks memo",
+        "conduct certificate",
+        "duplicate."
+      ]
+    },
+    {
+      "file": "25_Graduation_and_Degree_Regulations.md",
+      "title": "25 Graduation and Degree Regulations",
+      "category": "Graduation",
+      "audience": "Students, Admin",
+      "access": "public",
+      "policy_ids": [
+        "HTET-GRAD-001",
+        "HTET-GRAD-002",
+        "HTET-GRAD-003"
+      ],
+      "keywords": [
+        "graduation",
+        "degree",
+        "convocation",
+        "eligibility",
+        "credits",
+        "degree certificate."
+      ]
+    }
+  ]
+}

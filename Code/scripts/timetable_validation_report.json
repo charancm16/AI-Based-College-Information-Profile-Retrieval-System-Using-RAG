@@ -1,0 +1,28 @@
+{
+  "cseSemesters": 8,
+  "eceSemesters": 8,
+  "totalSubjectsInKey": 142,
+  "mismatchesCount": 0,
+  "mismatches": [],
+  "facultyClashesCount": 0,
+  "facultyClashes": [],
+  "needsReviewCount": 1,
+  "needsReviewItems": [
+    {
+      "branch": "ECE",
+      "term": "Even Term",
+      "year": "1st Year",
+      "semester": 2,
+      "code": "HTE11*",
+      "subject": "Basic Civil & Mechanical Engineering",
+      "category": "Theory",
+      "faculty": "Ms. Kavitha Kumari",
+      "facultyId": "ECEF04",
+      "periodsPerWeek": 3,
+      "expectedBlocks": 3,
+      "expectedBlockSize": 1,
+      "weeklyPattern": "3 separate periods, on 3 different days",
+      "needs_review": true
+    }
+  ]
+}

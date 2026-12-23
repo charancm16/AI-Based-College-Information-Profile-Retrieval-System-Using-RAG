@@ -1,0 +1,10 @@
+{
+  "audience": "Students, Faculty, Exam Cell",
+  "access": "public",
+  "qa_pairs": [
+    {"id": "HTET-EXAM-002", "q": "When do I get my hall ticket?", "alt_q": ["admit card"], "a": "The Examination Cell issues hall tickets 5 working days before the exam. Carry it with your ID card.", "source": "04_Examination_Rules.md, HTET-EXAM-002"},
+    {"id": "HTET-EXAM-006", "q": "When is the supplementary exam?", "alt_q": ["supply exam"], "a": "Held once a year, 45 days after results. Fee Rs. 500 per subject [DEMO].", "source": "04_Examination_Rules.md, HTET-EXAM-006"},
+    {"id": "HTET-EXAM-007", "q": "What is examination malpractice?", "alt_q": ["cheating in exam"], "a": "Copying, impersonation or carrying prohibited material. The Principal decides consequences, which can include exam cancellation and suspension.", "source": "04_Examination_Rules.md, HTET-EXAM-007"},
+    {"id": "HTET-EXAM-008", "q": "How are lab exams conducted?", "alt_q": ["practical exam"], "a": "One internal and one external examiner. Marks are shared with students the same day [VERIFY external examiner norms].", "source": "04_Examination_Rules.md, HTET-EXAM-008"}
+  ]
+}

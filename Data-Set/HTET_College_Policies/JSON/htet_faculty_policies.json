@@ -1,0 +1,13 @@
+{
+  "audience": "Faculty and HOD",
+  "access": "restricted",
+  "qa_pairs": [
+    {"id": "HTET-FAC-001", "q": "What are faculty working hours?", "alt_q": ["faculty timings"], "a": "Monday to Saturday, 9:00 AM to 4:30 PM [DEMO].", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-001"},
+    {"id": "HTET-FAC-007", "q": "How can I apply for leave?", "alt_q": ["faculty leave application"], "a": "Apply in writing to the HOD at least 2 days in advance, except emergencies. Casual leave up to 12 days per year [DEMO].", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-007"},
+    {"id": "HTET-FAC-003", "q": "What are my academic responsibilities?", "alt_q": ["faculty duties"], "a": "Lesson planning and syllabus completion, attendance marking within 15 minutes of each period, internal marks submission, mentoring, lab supervision and examination duties.", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-003 to 006"},
+    {"id": "HTET-ACAD-002", "q": "What is the procedure for submitting internal marks?", "alt_q": ["how to submit internal marks"], "a": "Submit through the HOD to the Examination Cell within 5 working days after the last internal exam.", "source": "03_Academic_Regulations.md, HTET-ACAD-002"},
+    {"id": "HTET-FAC-002", "q": "How many classes should I handle?", "alt_q": ["teaching load"], "a": "Full-time faculty handle up to 16 periods per week. Lab periods count as 2 periods [DEMO].", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-002"},
+    {"id": "HTET-FAC-006", "q": "What are the examination duties?", "alt_q": ["invigilation duty"], "a": "Invigilation, evaluation and lab exam duties as assigned by the Examination Controller. Refusal without valid reason is misconduct.", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-006"},
+    {"id": "HTET-FAC-008", "q": "How do I report student misconduct?", "alt_q": ["report ragging", "report a student"], "a": "Record the incident in writing and inform the HOD within 24 hours. The HOD refers it to the Disciplinary Committee if needed.", "source": "17_Faculty_Rules_and_Responsibilities.md, HTET-FAC-008"}
+  ]
+}

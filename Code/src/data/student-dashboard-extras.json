@@ -1,0 +1,57 @@
+{
+  "weeklyActivity": {
+    "targetHours": 25,
+    "completedHours": 19.5,
+    "dailyProgressPercent": 78,
+    "days": [
+      { "day": "Mon", "hours": 4.2 },
+      { "day": "Tue", "hours": 3.8 },
+      { "day": "Wed", "hours": 4.5 },
+      { "day": "Thu", "hours": 3.2 },
+      { "day": "Fri", "hours": 3.8 }
+    ]
+  },
+  "upcomingClasses": [
+    {
+      "id": "cls-1",
+      "time": "09:30 AM",
+      "title": "Core Theory Lecture",
+      "mode": "Offline"
+    },
+    {
+      "id": "cls-2",
+      "time": "11:30 AM",
+      "title": "Department Lab Session",
+      "mode": "Offline"
+    },
+    {
+      "id": "cls-3",
+      "time": "02:15 PM",
+      "title": "Technical Seminar & Review",
+      "mode": "Online"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "asg-1",
+      "title": "Unit III Problem Set Submission",
+      "dueDate": "Tomorrow",
+      "dueTime": "04:30 PM",
+      "status": "Pending"
+    },
+    {
+      "id": "asg-2",
+      "title": "Laboratory Record Verification",
+      "dueDate": "Fri, Dec 20",
+      "dueTime": "01:00 PM",
+      "status": "In Progress"
+    },
+    {
+      "id": "asg-3",
+      "title": "Internal Assessment Viva Prep",
+      "dueDate": "Mon, Dec 23",
+      "dueTime": "10:00 AM",
+      "status": "Completed"
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTE Faculty Portal — High Tech Engineering and Technology</title>
+
+  <!-- Google Fonts: Inter & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #060b14;
+      color: #f1f5f9;
+      font-family: 'Inter', system-ui, sans-serif;
+      background-image:
+        radial-gradient(circle at 14% 12%, rgba(20, 184, 166, 0.12), transparent 36%),
+        radial-gradient(circle at 86% 16%, rgba(245, 158, 11, 0.08), transparent 34%),
+        radial-gradient(circle at 52% 90%, rgba(56, 189, 248, 0.08), transparent 42%);
+      min-height: 100vh;
+    }
+
+    .glass-card {
+      background: linear-gradient(155deg, rgba(15, 23, 42, 0.78), rgba(11, 17, 32, 0.88));
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow:
+        0 18px 42px -20px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 rgba(255, 255, 255, 0.04);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(20, 184, 166, 0.34);
+      box-shadow:
+        0 20px 48px -18px rgba(0, 0, 0, 0.82),
+        0 0 24px -10px rgba(20, 184, 166, 0.22),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .field-input {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px dashed rgba(148, 163, 184, 0.26);
+      color: #f8fafc;
+      transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .field-input:focus {
+      outline: none;
+      border-style: solid;
+      border-color: #14b8a6;
+      background: rgba(15, 23, 42, 0.88);
+      box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.16);
+    }
+
+    .field-input::placeholder {
+      color: #64748b;
+    }
+
+    /* Category badge styles ready for dynamic subject population */
+    .cat-placeholder { border: 1px dashed rgba(148, 163, 184, 0.32); background: rgba(15, 23, 42, 0.45); color: #64748b; }
+    .cat-theory { border: 1px solid rgba(56, 189, 248, 0.35); background: rgba(56, 189, 248, 0.1); color: #7dd3fc; }
+    .cat-lab { border: 1px solid rgba(20, 184, 166, 0.35); background: rgba(20, 184, 166, 0.1); color: #5eead4; }
+    .cat-practical { border: 1px solid rgba(245, 158, 11, 0.35); background: rgba(245, 158, 11, 0.1); color: #fcd34d; }
+    .cat-project { border: 1px solid rgba(129, 140, 248, 0.35); background: rgba(129, 140, 248, 0.1); color: #a5b4fc; }
+    .cat-activity { border: 1px solid rgba(244, 114, 182, 0.35); background: rgba(244, 114, 182, 0.1); color: #f9a8d4; }
+    .cat-viva { border: 1px solid rgba(16, 185, 129, 0.35); background: rgba(16, 185, 129, 0.1); color: #6ee7b7; }
+
+    /* Smooth entrance animations */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-enter {
+      opacity: 0;
+      animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .delay-1 { animation-delay: 0.05s; }
+    .delay-2 { animation-delay: 0.14s; }
+    .delay-3 { animation-delay: 0.22s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .animate-enter {
+        opacity: 1 !important;
+        animation: none !important;
+        transform: none !important;
+      }
+      .glass-card {
+        transition: none !important;
+      }
+    }
+
+    /* Clean Print / Export Profile View */
+    @media print {
+      body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #0f172a !important;
+      }
+      .glass-card {
+        background: #ffffff !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+        color: #0f172a !important;
+        break-inside: avoid;
+      }
+      .field-input {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        color: #0f172a !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-text-dark {
+        color: #0f172a !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-teal-500/30 selection:text-white">
+  <!-- 1. Top Navigation / Header Bar -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#060B14]/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- Institution Branding -->
+      <div class="flex items-center gap-3">
+        <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-teal-500/35 bg-teal-500/10 text-teal-400 shadow-[0_0_20px_-6px_rgba(20,184,166,0.5)]">
+          <i data-lucide="landmark" class="h-5 w-5"></i>
+        </div>
+        <div>
+          <h1 class="font-display text-sm font-semibold tracking-tight text-slate-100 print-text-dark sm:text-base">
+            High Tech Engineering and Technology
+          </h1>
+          <p class="text-xs text-teal-400/90">HTE Faculty Portal</p>
+        </div>
+      </div>
+
+      <!-- Right: Print Button + Empty Profile Summary -->
+      <div class="flex items-center gap-3 sm:gap-4">
+        <button
+          id="print-btn"
+          type="button"
+          class="no-print inline-flex items-center gap-2 rounded-xl border border-sky-400/30 bg-sky-500/10 px-3.5 py-2 text-xs font-medium text-sky-300 transition hover:border-sky-400/60 hover:bg-sky-500/20 focus:outline-none focus:ring-2 focus:ring-teal-400"
+        >
+          <i data-lucide="printer" class="h-4 w-4"></i>
+          <span class="hidden sm:inline">Print / Export Profile</span>
+          <span class="sm:hidden">Print</span>
+        </button>
+
+        <div class="flex items-center gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 px-3 py-1.5">
+          <!-- Circular Avatar Placeholder -->
+          <div
+            aria-label="Faculty avatar placeholder"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-dashed border-slate-600 bg-slate-800/80 text-slate-400"
+          >
+            <i data-lucide="user" class="h-4 w-4"></i>
+          </div>
+
+          <div class="min-w-[125px] leading-tight">
+            <div class="flex items-center gap-2">
+              <span id="header-faculty-name" class="text-xs font-semibold text-slate-200 print-text-dark">
+                —
+              </span>
+              <span
+                id="header-role-badge"
+                class="inline-flex items-center rounded-full border border-amber-400/30 bg-amber-500/10 px-2 py-0.5 text-[10px] font-medium text-amber-300"
+              >
+                —
+              </span>
+            </div>
+            <p class="mt-0.5 text-[11px] text-slate-400">
+              ID: <span id="header-faculty-id" class="font-mono text-slate-300" title="Format: CSE001 / ECE001">—</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-6 lg:px-8">
+    <!-- 2. Hero / Personal Details Card -->
+    <section aria-labelledby="faculty-details-heading" class="glass-card animate-enter delay-1 rounded-2xl p-6 sm:p-8">
+      <div class="flex flex-col justify-between gap-3 border-b border-slate-800/80 pb-5 sm:flex-row sm:items-center">
+        <div class="flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-amber-400/25 bg-amber-500/10 text-amber-300">
+            <i data-lucide="id-card" class="h-5 w-5"></i>
+          </div>
+          <div>
+            <h2 id="faculty-details-heading" class="font-display text-lg font-semibold text-white print-text-dark">
+              Personal Details
+            </h2>
+            <p class="text-xs text-slate-400">Faculty profile &amp; departmental assignment record</p>
+          </div>
+        </div>
+        <span class="inline-flex w-fit items-center gap-1.5 rounded-full border border-slate-700/80 bg-slate-900/70 px-3 py-1 text-[11px] text-slate-400">
+          <span class="h-1.5 w-1.5 rounded-full bg-teal-400"></span>
+          ID Format: CSE001 / ECE001
+        </span>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <!-- Full Name -->
+        <div>
+          <label for="field-full-name" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="user-round" class="h-3.5 w-3.5 text-teal-400"></i>
+            <span>Full Name:</span>
+          </label>
+          <input
+            id="field-full-name"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Full Name"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Department -->
+        <div>
+          <label for="field-department" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="building-2" class="h-3.5 w-3.5 text-sky-400"></i>
+            <span>Department:</span>
+          </label>
+          <input
+            id="field-department"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Department"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Designation -->
+        <div>
+          <label for="field-designation" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="briefcase" class="h-3.5 w-3.5 text-amber-300"></i>
+            <span>Designation:</span>
+          </label>
+          <input
+            id="field-designation"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Designation"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Qualification -->
+        <div>
+          <label for="field-qualification" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="graduation-cap" class="h-3.5 w-3.5 text-teal-400"></i>
+            <span>Qualification:</span>
+          </label>
+          <input
+            id="field-qualification"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Qualification"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <label for="field-experience" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="clock" class="h-3.5 w-3.5 text-sky-400"></i>
+            <span>Experience:</span>
+          </label>
+          <input
+            id="field-experience"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Experience"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Email (with Copy) -->
+        <div>
+          <label for="field-email" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="mail" class="h-3.5 w-3.5 text-sky-400"></i>
+            <span>Email:</span>
+          </label>
+          <div class="relative flex items-center">
+            <input
+              id="field-email"
+              type="email"
+              value=""
+              placeholder="—"
+              aria-label="Email"
+              class="field-input w-full rounded-xl py-2.5 pl-3.5 pr-11 text-sm"
+            />
+            <button
+              type="button"
+              data-copy-target="field-email"
+              aria-label="Copy Email"
+              title="Copy Email"
+              class="no-print absolute right-1.5 inline-flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 transition hover:bg-slate-800 hover:text-teal-300"
+            >
+              <i data-lucide="copy" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Phone (with Copy) -->
+        <div>
+          <label for="field-phone" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="phone" class="h-3.5 w-3.5 text-teal-400"></i>
+            <span>Phone:</span>
+          </label>
+          <div class="relative flex items-center">
+            <input
+              id="field-phone"
+              type="tel"
+              value=""
+              placeholder="—"
+              aria-label="Phone"
+              class="field-input w-full rounded-xl py-2.5 pl-3.5 pr-11 font-mono text-sm"
+            />
+            <button
+              type="button"
+              data-copy-target="field-phone"
+              aria-label="Copy Phone"
+              title="Copy Phone"
+              class="no-print absolute right-1.5 inline-flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 transition hover:bg-slate-800 hover:text-teal-300"
+            >
+              <i data-lucide="copy" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Login Role -->
+        <div>
+          <label for="field-login-role" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="shield-check" class="h-3.5 w-3.5 text-amber-300"></i>
+            <span>Login Role:</span>
+          </label>
+          <input
+            id="field-login-role"
+            type="text"
+            value=""
+            placeholder="—"
+            aria-label="Login Role"
+            class="field-input w-full rounded-xl px-3.5 py-2.5 text-sm"
+          />
+        </div>
+
+        <!-- Faculty ID (User ID) (with Copy) -->
+        <div>
+          <label for="field-faculty-id" class="mb-1.5 flex items-center gap-2 text-xs font-medium text-slate-400">
+            <i data-lucide="hash" class="h-3.5 w-3.5 text-teal-400"></i>
+            <span>Faculty ID (User ID):</span>
+          </label>
+          <div class="relative flex items-center">
+            <input
+              id="field-faculty-id"
+              type="text"
+              value=""
+              placeholder="e.g., CSE001 / ECE001"
+              aria-label="Faculty ID (User ID)"
+              class="field-input w-full rounded-xl py-2.5 pl-3.5 pr-11 font-mono text-sm"
+            />
+            <button
+              type="button"
+              data-copy-target="field-faculty-id"
+              aria-label="Copy Faculty ID"
+              title="Copy Faculty ID"
+              class="no-print absolute right-1.5 inline-flex h-8 w-8 items-center justify-center rounded-lg text-slate-400 transition hover:bg-slate-800 hover:text-teal-300"
+            >
+              <i data-lucide="copy" class="h-4 w-4"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Summary Stat Row (Quick Overview Cards) -->
+    <section aria-label="Faculty teaching summary" class="animate-enter delay-2 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between text-xs text-slate-400">
+          <span>Total Subjects Assigned:</span>
+          <i data-lucide="book-open" class="h-4 w-4 text-teal-400"></i>
+        </div>
+        <div id="stat-subjects" class="mt-3 font-display text-3xl font-semibold text-slate-300 print-text-dark">
+          —
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between text-xs text-slate-400">
+          <span>Semesters Covered:</span>
+          <i data-lucide="layers" class="h-4 w-4 text-sky-400"></i>
+        </div>
+        <div id="stat-semesters" class="mt-3 font-display text-3xl font-semibold text-slate-300 print-text-dark">
+          —
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-5">
+        <div class="flex items-center justify-between text-xs text-slate-400">
+          <span>Total Classes Held:</span>
+          <i data-lucide="presentation" class="h-4 w-4 text-amber-300"></i>
+        </div>
+        <div id="stat-classes" class="mt-3 font-display text-3xl font-semibold text-slate-300 print-text-dark">
+          —
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Subjects Assigned Section (Data Table Card) -->
+    <section aria-labelledby="subjects-assigned-heading" class="glass-card animate-enter delay-3 rounded-2xl p-6 sm:p-7">
+      <div class="flex flex-col justify-between gap-3 border-b border-slate-800/80 pb-5 sm:flex-row sm:items-center">
+        <div class="flex items-center gap-3">
+          <div class="flex h-10 w-10 items-center justify-center rounded-xl border border-sky-400/25 bg-sky-500/10 text-sky-400">
+            <i data-lucide="table-2" class="h-5 w-5"></i>
+          </div>
+          <div>
+            <h2 id="subjects-assigned-heading" class="font-display text-lg font-semibold text-white print-text-dark">
+              Subjects Assigned
+            </h2>
+            <p class="text-xs text-slate-400">Course allocation &amp; classes held summary</p>
+          </div>
+        </div>
+
+        <!-- Subtle Category Legend -->
+        <div class="flex flex-wrap items-center gap-1.5 text-[10px]">
+          <span class="cat-theory rounded-full px-2 py-0.5 font-medium">Theory</span>
+          <span class="cat-lab rounded-full px-2 py-0.5 font-medium">Lab</span>
+          <span class="cat-practical rounded-full px-2 py-0.5 font-medium">Practical</span>
+          <span class="cat-project rounded-full px-2 py-0.5 font-medium">Project</span>
+          <span class="cat-activity rounded-full px-2 py-0.5 font-medium">Activity</span>
+          <span class="cat-viva rounded-full px-2 py-0.5 font-medium">Viva</span>
+        </div>
+      </div>
+
+      <div class="mt-5 overflow-x-auto rounded-xl border border-slate-800/90">
+        <table class="w-full min-w-[600px] border-collapse text-left text-sm">
+          <thead>
+            <tr class="border-b border-slate-800 bg-slate-900/75 text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <th class="px-4 py-3">Sem</th>
+              <th class="px-4 py-3">Code</th>
+              <th class="px-4 py-3">Subject Name</th>
+              <th class="px-4 py-3">Category</th>
+              <th class="px-4 py-3 text-right">Classes Held</th>
+            </tr>
+          </thead>
+          <tbody id="subjects-table-body" class="divide-y divide-slate-800/70 bg-slate-950/30 text-slate-300">
+            <!-- 7 clean empty placeholder rows ready for dynamic population -->
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+            <tr class="transition-colors hover:bg-slate-900/45">
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 font-mono text-xs text-slate-500">—</td>
+              <td class="px-4 py-3.5 text-slate-500">—</td>
+              <td class="px-4 py-3.5"><span class="cat-placeholder inline-flex rounded-full px-2.5 py-0.5 text-[11px]">—</span></td>
+              <td class="px-4 py-3.5 text-right font-mono text-xs text-slate-500">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="no-print pointer-events-none fixed bottom-6 right-6 z-50 translate-y-3 opacity-0 transition-all duration-200"
+  >
+    <div class="flex items-center gap-2 rounded-xl border border-teal-500/35 bg-slate-900/95 px-4 py-2.5 text-xs font-medium text-teal-300 shadow-xl backdrop-blur-md">
+      <i data-lucide="check" class="h-4 w-4"></i>
+      <span id="toast-text">Copied!</span>
+    </div>
+  </div>
+
+  <script>
+    // Render Lucide icons from CDN
+    if (window.lucide) {
+      window.lucide.createIcons();
+    }
+
+    // Toast helper
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toast-text');
+      if (!toast || !toastText) return;
+
+      toastText.textContent = message;
+      toast.classList.remove('translate-y-3', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-3', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 1800);
+    }
+
+    // Copy buttons for Email, Phone, and Faculty ID
+    document.querySelectorAll('[data-copy-target]').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const targetId = btn.getAttribute('data-copy-target');
+        const input = targetId ? document.getElementById(targetId) : null;
+        const val = input && 'value' in input ? input.value.trim() : '';
+
+        if (!val) {
+          showToast('Field is empty — nothing to copy');
+          return;
+        }
+
+        try {
+          await navigator.clipboard.writeText(val);
+          showToast('Copied!');
+        } catch {
+          input.select();
+          document.execCommand('copy');
+          showToast('Copied!');
+        }
+      });
+    });
+
+    // Print / Export Profile trigger
+    const printBtn = document.getElementById('print-btn');
+    if (printBtn) {
+      printBtn.addEventListener('click', () => {
+        window.print();
+      });
+    }
+  </script>
+</body>
+</html>

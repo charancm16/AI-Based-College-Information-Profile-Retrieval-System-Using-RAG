@@ -1,0 +1,154 @@
+{
+  "cseStudentsCount": 45,
+  "eceStudentsCount": 40,
+  "cseSubjectsCount": 72,
+  "eceSubjectsCount": 70,
+  "mismatchesCount": 0,
+  "mismatches": [],
+  "needsReviewSubjects": [
+    {
+      "branch": "ECE",
+      "semester": 2,
+      "code": "HTE14",
+      "name": "Basic Civil & Mechanical Engineering",
+      "category": "Theory",
+      "maxMarks": 100,
+      "sourceCode": "HTE11",
+      "needs_review": true
+    }
+  ],
+  "inconsistentPassBacklogCount": 12,
+  "inconsistentPassBacklogCases": [
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 1,
+      "rollNumber": "HTECSE007",
+      "percentage": 48.8,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 46.8,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 1,
+      "rollNumber": "HTECSE027",
+      "percentage": 49.3,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 46.8,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 3,
+      "rollNumber": "HTECSE027",
+      "percentage": 50.7,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE030",
+      "comparedToPercentage": 48.6,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 4,
+      "rollNumber": "HTECSE027",
+      "percentage": 49.0,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 48.3,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 7,
+      "rollNumber": "HTECSE027",
+      "percentage": 51.33,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 50.22,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 4,
+      "rollNumber": "HTECSE030",
+      "percentage": 48.6,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 48.3,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 5,
+      "rollNumber": "HTECSE030",
+      "percentage": 51.33,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 50.44,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "CSE",
+      "semester": 7,
+      "rollNumber": "HTECSE030",
+      "percentage": 51.89,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTECSE034",
+      "comparedToPercentage": 50.22,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "ECE",
+      "semester": 7,
+      "rollNumber": "HTEECE007",
+      "percentage": 52.56,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTEECE019",
+      "comparedToPercentage": 49.33,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "ECE",
+      "semester": 6,
+      "rollNumber": "HTEECE015",
+      "percentage": 50.89,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTEECE010",
+      "comparedToPercentage": 50.56,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "semester",
+      "branch": "ECE",
+      "semester": 1,
+      "rollNumber": "HTEECE036",
+      "percentage": 51.5,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTEECE019",
+      "comparedToPercentage": 46.8,
+      "comparedToResult": "PASS"
+    },
+    {
+      "scope": "overall",
+      "branch": "ECE",
+      "rollNumber": "HTEECE007",
+      "percentage": 55.46,
+      "result": "BACKLOG (1)",
+      "comparedToRoll": "HTEECE018",
+      "comparedToPercentage": 54.5,
+      "comparedToResult": "PASS"
+    }
+  ]
+}

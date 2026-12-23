@@ -1,0 +1,10 @@
+{
+  "audience": "Students, Faculty, HOD",
+  "access": "public",
+  "qa_pairs": [
+    {"id": "HTET-ACAD-004", "q": "How is CGPA calculated?", "alt_q": ["SGPA formula", "how to calculate CGPA"], "a": "SGPA = sum of (credit x grade point) / total credits in the semester. CGPA = average of all SGPAs [DEMO].", "source": "03_Academic_Regulations.md, HTET-ACAD-004"},
+    {"id": "HTET-ACAD-005", "q": "How many credits do I need to graduate?", "alt_q": ["total credits required"], "a": "160 credits for B.Tech [DEMO].", "source": "03_Academic_Regulations.md, HTET-ACAD-005"},
+    {"id": "HTET-ACAD-001", "q": "What are the year-wise promotion rules?", "alt_q": ["can I move to next year"], "a": "First to second year: 50% of first-year credits cleared. Second to third: 50% of cumulative credits. Third to fourth: 60% of cumulative credits [DEMO].", "source": "03_Academic_Regulations.md, HTET-ACAD-001"},
+    {"id": "HTET-ACAD-003", "q": "How are assignments evaluated?", "alt_q": ["assignment marks"], "a": "Assignments are evaluated within 10 working days and shown to students before the next internal exam.", "source": "03_Academic_Regulations.md, HTET-ACAD-003"}
+  ]
+}

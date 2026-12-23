@@ -1,0 +1,376 @@
+{
+  "metadata": {
+    "collegeName": "High Tech Engineering and Technology",
+    "batch": "2020–2024",
+    "durationYears": 4,
+    "totalSemesters": 8,
+    "assessment": {
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100
+    },
+    "branches": {
+      "CSE": {
+        "name": "Computer Science and Engineering",
+        "studentsPerBatch": 45,
+        "rollNumberRange": "HTECSE001–HTECSE045",
+        "subjectCodeRange": "HTC01–HTC72",
+        "totalSubjects": 72
+      },
+      "ECE": {
+        "name": "Electronics and Communication Engineering",
+        "studentsPerBatch": 40,
+        "rollNumberRange": "HTEECE001–HTEECE040",
+        "subjectCodeRange": "HTE01–HTE70",
+        "totalSubjects": 70
+      }
+    },
+    "dataNotes": [
+      "ECE 2nd Semester lists code HTE11 for two subjects (Communicative English and Basic Civil & Mechanical Engineering). The second entry is preserved as HTE11* (likely intended code: HTE14).",
+      "CSE 2nd Semester source heading previously read '2st Semester' and is normalized to '2nd Semester'.",
+      "Subject counts are 10 in Semesters 1–4 for CSE (9 in Sems 5–7, 5 in Sem 8) and 10 in Semesters 1–2 for ECE (9 in Sems 3–7, 5 in Sem 8).",
+      "Subjects HTC05 and HTE04 (Engineering Graphics) carry the combined 'Theory / Practical' category from the source PDF."
+    ]
+  },
+  "semesters": [
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 1,
+      "semesterTitle": "1st Semester",
+      "semesterLabel": "1-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC01", "name": "Mathematics – I", "category": "Theory" },
+        { "code": "HTC02", "name": "Applied Physics", "category": "Theory" },
+        { "code": "HTC03", "name": "Programming for Problem Solving", "category": "Theory" },
+        { "code": "HTC04", "name": "Basic Electrical and Electronics Engineering", "category": "Theory" },
+        { "code": "HTC05", "name": "Engineering Graphics", "category": "Theory / Practical" },
+        { "code": "HTC06", "name": "English / Communication Skills", "category": "Theory" },
+        { "code": "HTC07", "name": "Applied Physics Laboratory", "category": "Lab" },
+        { "code": "HTC08", "name": "Programming for Problem Solving Laboratory", "category": "Lab" },
+        { "code": "HTC09", "name": "Basic Electrical Engineering Laboratory", "category": "Lab" },
+        { "code": "HTC10", "name": "Engineering Workshop", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 2,
+      "semesterTitle": "2nd Semester",
+      "semesterLabel": "1-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC11", "name": "Mathematics – II", "category": "Theory" },
+        { "code": "HTC12", "name": "Engineering Chemistry", "category": "Theory" },
+        { "code": "HTC13", "name": "Basic Civil and Mechanical Engineering", "category": "Theory" },
+        { "code": "HTC14", "name": "Data Structures", "category": "Theory" },
+        { "code": "HTC15", "name": "Digital Logic Design", "category": "Theory" },
+        { "code": "HTC16", "name": "Communicative English", "category": "Theory" },
+        { "code": "HTC17", "name": "Engineering Chemistry Laboratory", "category": "Lab" },
+        { "code": "HTC18", "name": "Data Structures Laboratory", "category": "Lab" },
+        { "code": "HTC19", "name": "IT Workshop", "category": "Lab" },
+        { "code": "HTC20", "name": "Engineering Workshop", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 3,
+      "semesterTitle": "3rd Semester",
+      "semesterLabel": "2-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC21", "name": "Discrete Mathematics", "category": "Theory" },
+        { "code": "HTC22", "name": "Mathematics – III", "category": "Theory" },
+        { "code": "HTC23", "name": "Object Oriented Programming", "category": "Theory" },
+        { "code": "HTC24", "name": "Database Management Systems", "category": "Theory" },
+        { "code": "HTC25", "name": "Operating Systems", "category": "Theory" },
+        { "code": "HTC26", "name": "OOP Laboratory", "category": "Lab" },
+        { "code": "HTC27", "name": "DBMS Laboratory", "category": "Lab" },
+        { "code": "HTC28", "name": "Operating Systems Laboratory", "category": "Lab" },
+        { "code": "HTC29", "name": "Skill Development Course", "category": "Practical" },
+        { "code": "HTC30", "name": "Environmental Science", "category": "Theory" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 4,
+      "semesterTitle": "4th Semester",
+      "semesterLabel": "2-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC31", "name": "Computer Networks", "category": "Theory" },
+        { "code": "HTC32", "name": "Design and Analysis of Algorithms", "category": "Theory" },
+        { "code": "HTC33", "name": "Software Engineering", "category": "Theory" },
+        { "code": "HTC34", "name": "Formal Languages and Automata Theory", "category": "Theory" },
+        { "code": "HTC35", "name": "Probability and Statistics", "category": "Theory" },
+        { "code": "HTC36", "name": "Computer Networks Laboratory", "category": "Lab" },
+        { "code": "HTC37", "name": "Design and Analysis of Algorithms Laboratory", "category": "Lab" },
+        { "code": "HTC38", "name": "Software Engineering Laboratory", "category": "Lab" },
+        { "code": "HTC39", "name": "Web Technologies Laboratory", "category": "Lab" },
+        { "code": "HTC40", "name": "Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 5,
+      "semesterTitle": "5th Semester",
+      "semesterLabel": "3-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC41", "name": "Machine Learning", "category": "Theory" },
+        { "code": "HTC42", "name": "Computer Organization and Architecture", "category": "Theory" },
+        { "code": "HTC43", "name": "Compiler Design", "category": "Theory" },
+        { "code": "HTC44", "name": "Artificial Intelligence", "category": "Theory" },
+        { "code": "HTC45", "name": "Professional Elective – I", "category": "Theory" },
+        { "code": "HTC46", "name": "Machine Learning Laboratory", "category": "Lab" },
+        { "code": "HTC47", "name": "Compiler Design Laboratory", "category": "Lab" },
+        { "code": "HTC48", "name": "Artificial Intelligence Laboratory", "category": "Lab" },
+        { "code": "HTC49", "name": "Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 6,
+      "semesterTitle": "6th Semester",
+      "semesterLabel": "3-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC50", "name": "Cloud Computing", "category": "Theory" },
+        { "code": "HTC51", "name": "Cryptography and Network Security", "category": "Theory" },
+        { "code": "HTC52", "name": "Software Project Management", "category": "Theory" },
+        { "code": "HTC53", "name": "Professional Elective – II", "category": "Theory" },
+        { "code": "HTC54", "name": "Open Elective – I", "category": "Theory" },
+        { "code": "HTC55", "name": "Cloud Computing Laboratory", "category": "Lab" },
+        { "code": "HTC56", "name": "Network Security Laboratory", "category": "Lab" },
+        { "code": "HTC57", "name": "Mini Project", "category": "Project" },
+        { "code": "HTC58", "name": "Internship / Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 7,
+      "semesterTitle": "7th Semester",
+      "semesterLabel": "4-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC59", "name": "Deep Learning", "category": "Theory" },
+        { "code": "HTC60", "name": "Internet of Things (IoT)", "category": "Theory" },
+        { "code": "HTC61", "name": "Professional Elective – III", "category": "Theory" },
+        { "code": "HTC62", "name": "Professional Elective – IV", "category": "Theory" },
+        { "code": "HTC63", "name": "Open Elective – II", "category": "Theory" },
+        { "code": "HTC64", "name": "Deep Learning Laboratory", "category": "Lab" },
+        { "code": "HTC65", "name": "IoT Laboratory", "category": "Lab" },
+        { "code": "HTC66", "name": "Project Work – Phase I", "category": "Project" },
+        { "code": "HTC67", "name": "Seminar", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "CSE",
+      "batch": "2020–2024",
+      "semester": 8,
+      "semesterTitle": "8th Semester",
+      "semesterLabel": "4-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTC68", "name": "Professional Elective – V", "category": "Theory" },
+        { "code": "HTC69", "name": "Open Elective – III", "category": "Theory" },
+        { "code": "HTC70", "name": "Project Work – Phase II", "category": "Project" },
+        { "code": "HTC71", "name": "Internship / Industrial Training", "category": "Practical" },
+        { "code": "HTC72", "name": "Comprehensive Viva-Voce", "category": "Viva" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 1,
+      "semesterTitle": "1st Semester",
+      "semesterLabel": "1-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE01", "name": "Engineering Physics", "category": "Theory" },
+        { "code": "HTE02", "name": "Linear Algebra & Calculus", "category": "Theory" },
+        { "code": "HTE03", "name": "Basic Electrical & Electronics Engineering", "category": "Theory" },
+        { "code": "HTE04", "name": "Engineering Graphics", "category": "Theory / Practical" },
+        { "code": "HTE05", "name": "Introduction to Programming", "category": "Theory" },
+        { "code": "HTE06", "name": "IT Workshop", "category": "Lab" },
+        { "code": "HTE07", "name": "Engineering Physics Laboratory", "category": "Lab" },
+        { "code": "HTE08", "name": "Electrical & Electronics Engineering Workshop", "category": "Practical" },
+        { "code": "HTE09", "name": "Computer Programming Laboratory", "category": "Lab" },
+        { "code": "HTE10", "name": "NSS / NCC / Community Service", "category": "Activity" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 2,
+      "semesterTitle": "2nd Semester",
+      "semesterLabel": "1-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE11", "name": "Communicative English", "category": "Theory" },
+        { "code": "HTE12", "name": "Engineering Chemistry", "category": "Theory" },
+        { "code": "HTE13", "name": "Differential Equations & Vector Calculus", "category": "Theory" },
+        {
+          "code": "HTE11*",
+          "name": "Basic Civil & Mechanical Engineering",
+          "category": "Theory",
+          "codeNote": "Duplicate HTE11 in source PDF; marked HTE11* (likely intended HTE14)"
+        },
+        { "code": "HTE15", "name": "Electronic Devices and Circuits", "category": "Theory" },
+        { "code": "HTE16", "name": "Communicative English Laboratory", "category": "Lab" },
+        { "code": "HTE17", "name": "Engineering Chemistry Laboratory", "category": "Lab" },
+        { "code": "HTE18", "name": "Engineering Workshop", "category": "Practical" },
+        { "code": "HTE19", "name": "Electronics Workshop / Laboratory", "category": "Lab" },
+        { "code": "HTE20", "name": "Health and Wellness, Yoga and Sports", "category": "Activity" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 3,
+      "semesterTitle": "3rd Semester",
+      "semesterLabel": "2-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE21", "name": "Electronic Circuit Analysis", "category": "Theory" },
+        { "code": "HTE22", "name": "Signals and Systems", "category": "Theory" },
+        { "code": "HTE23", "name": "Digital System Design", "category": "Theory" },
+        { "code": "HTE24", "name": "Electromagnetic Waves and Transmission Lines", "category": "Theory" },
+        { "code": "HTE25", "name": "Probability Theory and Stochastic Processes", "category": "Theory" },
+        { "code": "HTE26", "name": "Electronic Devices and Circuits Laboratory", "category": "Lab" },
+        { "code": "HTE27", "name": "Digital System Design Laboratory", "category": "Lab" },
+        { "code": "HTE28", "name": "Python Programming Laboratory", "category": "Lab" },
+        { "code": "HTE29", "name": "Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 4,
+      "semesterTitle": "4th Semester",
+      "semesterLabel": "2-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE30", "name": "Analog Communications", "category": "Theory" },
+        { "code": "HTE31", "name": "Linear IC Applications", "category": "Theory" },
+        { "code": "HTE32", "name": "Analog and Digital Electronics", "category": "Theory" },
+        { "code": "HTE33", "name": "Control Systems", "category": "Theory" },
+        { "code": "HTE34", "name": "Electronic Circuit Analysis Laboratory", "category": "Lab" },
+        { "code": "HTE35", "name": "Analog Communications Laboratory", "category": "Lab" },
+        { "code": "HTE36", "name": "Linear IC Applications Laboratory", "category": "Lab" },
+        { "code": "HTE37", "name": "Universal Human Values", "category": "Theory" },
+        { "code": "HTE38", "name": "Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 5,
+      "semesterTitle": "5th Semester",
+      "semesterLabel": "3-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE39", "name": "Digital Communications", "category": "Theory" },
+        { "code": "HTE40", "name": "Microprocessors and Microcontrollers", "category": "Theory" },
+        { "code": "HTE41", "name": "Antennas and Wave Propagation", "category": "Theory" },
+        { "code": "HTE42", "name": "Digital Signal Processing", "category": "Theory" },
+        { "code": "HTE43", "name": "Professional Elective – I", "category": "Theory" },
+        { "code": "HTE44", "name": "Digital Communications Laboratory", "category": "Lab" },
+        { "code": "HTE45", "name": "Microprocessors Laboratory", "category": "Lab" },
+        { "code": "HTE46", "name": "Digital Signal Processing Laboratory", "category": "Lab" },
+        { "code": "HTE47", "name": "Skill Development Course", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 6,
+      "semesterTitle": "6th Semester",
+      "semesterLabel": "3-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE48", "name": "VLSI Design", "category": "Theory" },
+        { "code": "HTE49", "name": "Computer Networks", "category": "Theory" },
+        { "code": "HTE50", "name": "Microwave Engineering", "category": "Theory" },
+        { "code": "HTE51", "name": "Professional Elective – II", "category": "Theory" },
+        { "code": "HTE52", "name": "Open Elective – I", "category": "Theory" },
+        { "code": "HTE53", "name": "VLSI Design Laboratory", "category": "Lab" },
+        { "code": "HTE54", "name": "Microwave Engineering Laboratory", "category": "Lab" },
+        { "code": "HTE55", "name": "Mini Project", "category": "Project" },
+        { "code": "HTE56", "name": "Internship", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 7,
+      "semesterTitle": "7th Semester",
+      "semesterLabel": "4-1",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE57", "name": "Optical Communications", "category": "Theory" },
+        { "code": "HTE58", "name": "Embedded Systems", "category": "Theory" },
+        { "code": "HTE59", "name": "Professional Elective – III", "category": "Theory" },
+        { "code": "HTE60", "name": "Professional Elective – IV", "category": "Theory" },
+        { "code": "HTE61", "name": "Open Elective – II", "category": "Theory" },
+        { "code": "HTE62", "name": "Optical Communications Laboratory", "category": "Lab" },
+        { "code": "HTE63", "name": "Embedded Systems Laboratory", "category": "Lab" },
+        { "code": "HTE64", "name": "Project Work – Phase I", "category": "Project" },
+        { "code": "HTE65", "name": "Seminar", "category": "Practical" }
+      ]
+    },
+    {
+      "branch": "ECE",
+      "batch": "2020–2024",
+      "semester": 8,
+      "semesterTitle": "8th Semester",
+      "semesterLabel": "4-2",
+      "internalMarks": 30,
+      "externalMarks": 70,
+      "totalMarks": 100,
+      "subjects": [
+        { "code": "HTE66", "name": "Professional Elective – V", "category": "Theory" },
+        { "code": "HTE67", "name": "Open Elective – III", "category": "Theory" },
+        { "code": "HTE68", "name": "Project Work – Phase II", "category": "Project" },
+        { "code": "HTE69", "name": "Internship / Industrial Training", "category": "Practical" },
+        { "code": "HTE70", "name": "Comprehensive Viva-Voce", "category": "Viva" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+/* ==========================================================================
+   HTET Academic Command Center — Crisp Light SaaS Design System
+   ========================================================================== */
+
+.cc-root {
+  --cc-bg: #EFF6FF;
+  --cc-surface: #ffffff;
+  --cc-surface-2: #E0F2FE;
+  --cc-surface-hover: #BAE6FD;
+  --cc-border: rgba(56, 189, 248, 0.25);
+  --cc-border-strong: rgba(14, 165, 233, 0.45);
+  --cc-glass: rgba(255, 255, 255, 0.88);
+
+  --cc-text: #0F172A;
+  --cc-text-secondary: #3f3f46;
+  --cc-text-muted: #71717a;
+
+  --cc-accent: #0284C7;
+  --cc-accent-cyan: #38BDF8;
+  --cc-accent-soft: rgba(56, 189, 248, 0.14);
+  --cc-accent-border: rgba(56, 189, 248, 0.35);
+
+  --cc-emerald: #0284C7;
+  --cc-emerald-soft: rgba(56, 189, 248, 0.14);
+  --cc-emerald-border: rgba(56, 189, 248, 0.35);
+
+  --cc-amber: #0369A1;
+  --cc-amber-soft: rgba(186, 230, 253, 0.45);
+  --cc-amber-border: rgba(56, 189, 248, 0.35);
+
+  --cc-crimson: #0369A1;
+  --cc-crimson-soft: rgba(186, 230, 253, 0.45);
+  --cc-crimson-border: rgba(56, 189, 248, 0.35);
+
+  --cc-font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --cc-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  min-height: 100vh;
+  background-color: var(--cc-bg);
+  color: var(--cc-text);
+  font-family: var(--cc-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.cc-mono {
+  font-family: var(--cc-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.cc-card {
+  background-color: var(--cc-surface);
+  border: 1px solid var(--cc-border);
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03), 0 8px 24px -12px rgba(15, 23, 42, 0.06);
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.cc-card:hover {
+  border-color: var(--cc-border-strong);
+}
+
+.cc-glass-header {
+  background-color: var(--cc-glass);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--cc-border);
+}
+
+.cc-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.cc-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cc-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--cc-border-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cc-root *,
+  .cc-root *::before,
+  .cc-root *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

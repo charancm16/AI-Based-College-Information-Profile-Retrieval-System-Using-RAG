@@ -1,0 +1,1140 @@
+[
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC01",
+    "name": "Mathematics – I",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC02",
+    "name": "Applied Physics",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC03",
+    "name": "Programming for Problem Solving",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC04",
+    "name": "Basic Electrical and Electronics Engineering",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC05",
+    "name": "Engineering Graphics",
+    "category": "Theory / Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC06",
+    "name": "English / Communication Skills",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC07",
+    "name": "Applied Physics Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC08",
+    "name": "Programming for Problem Solving Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC09",
+    "name": "Basic Electrical Engineering Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 1,
+    "code": "HTC10",
+    "name": "Engineering Workshop",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC11",
+    "name": "Mathematics – II",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC12",
+    "name": "Engineering Chemistry",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC13",
+    "name": "Basic Civil and Mechanical Engineering",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC14",
+    "name": "Data Structures",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC15",
+    "name": "Digital Logic Design",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC16",
+    "name": "Communicative English",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC17",
+    "name": "Engineering Chemistry Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC18",
+    "name": "Data Structures Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC19",
+    "name": "IT Workshop",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 2,
+    "code": "HTC20",
+    "name": "Engineering Workshop",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC21",
+    "name": "Discrete Mathematics",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC22",
+    "name": "Mathematics – III",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC23",
+    "name": "Object Oriented Programming",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC24",
+    "name": "Database Management Systems",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC25",
+    "name": "Operating Systems",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC26",
+    "name": "OOP Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC27",
+    "name": "DBMS Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC28",
+    "name": "Operating Systems Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC29",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 3,
+    "code": "HTC30",
+    "name": "Environmental Science",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC31",
+    "name": "Computer Networks",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC32",
+    "name": "Design and Analysis of Algorithms",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC33",
+    "name": "Software Engineering",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC34",
+    "name": "Formal Languages and Automata Theory",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC35",
+    "name": "Probability and Statistics",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC36",
+    "name": "Computer Networks Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC37",
+    "name": "Design and Analysis of Algorithms Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC38",
+    "name": "Software Engineering Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC39",
+    "name": "Web Technologies Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 4,
+    "code": "HTC40",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC41",
+    "name": "Machine Learning",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC42",
+    "name": "Computer Organization and Architecture",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC43",
+    "name": "Compiler Design",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC44",
+    "name": "Artificial Intelligence",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC45",
+    "name": "Professional Elective – I",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC46",
+    "name": "Machine Learning Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC47",
+    "name": "Compiler Design Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC48",
+    "name": "Artificial Intelligence Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 5,
+    "code": "HTC49",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC50",
+    "name": "Cloud Computing",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC51",
+    "name": "Cryptography and Network Security",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC52",
+    "name": "Software Project Management",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC53",
+    "name": "Professional Elective – II",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC54",
+    "name": "Open Elective – I",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC55",
+    "name": "Cloud Computing Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC56",
+    "name": "Network Security Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC57",
+    "name": "Mini Project",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 6,
+    "code": "HTC58",
+    "name": "Internship / Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC59",
+    "name": "Deep Learning",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC60",
+    "name": "Internet of Things (IoT)",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC61",
+    "name": "Professional Elective – III",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC62",
+    "name": "Professional Elective – IV",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC63",
+    "name": "Open Elective – II",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC64",
+    "name": "Deep Learning Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC65",
+    "name": "IoT Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC66",
+    "name": "Project Work – Phase I",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 7,
+    "code": "HTC67",
+    "name": "Seminar",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 8,
+    "code": "HTC68",
+    "name": "Professional Elective – V",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 8,
+    "code": "HTC69",
+    "name": "Open Elective – III",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 8,
+    "code": "HTC70",
+    "name": "Project Work – Phase II",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 8,
+    "code": "HTC71",
+    "name": "Internship / Industrial Training",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "CSE",
+    "semester": 8,
+    "code": "HTC72",
+    "name": "Comprehensive Viva-Voce",
+    "category": "Viva",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE01",
+    "name": "Engineering Physics",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE02",
+    "name": "Linear Algebra & Calculus",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE03",
+    "name": "Basic Electrical & Electronics Engineering",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE04",
+    "name": "Engineering Graphics",
+    "category": "Theory / Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE05",
+    "name": "Introduction to Programming",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE06",
+    "name": "IT Workshop",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE07",
+    "name": "Engineering Physics Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE08",
+    "name": "Electrical & Electronics Engineering Workshop",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE09",
+    "name": "Computer Programming Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 1,
+    "code": "HTE10",
+    "name": "NSS / NCC / Community Service",
+    "category": "Activity",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE11",
+    "name": "Communicative English",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE12",
+    "name": "Engineering Chemistry",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE13",
+    "name": "Differential Equations & Vector Calculus",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE14",
+    "name": "Basic Civil & Mechanical Engineering",
+    "category": "Theory",
+    "maxMarks": 100,
+    "sourceCode": "HTE11",
+    "needs_review": true
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE15",
+    "name": "Electronic Devices and Circuits",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE16",
+    "name": "Communicative English Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE17",
+    "name": "Engineering Chemistry Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE18",
+    "name": "Engineering Workshop",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE19",
+    "name": "Electronics Workshop / Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 2,
+    "code": "HTE20",
+    "name": "Health and Wellness, Yoga and Sports",
+    "category": "Activity",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE21",
+    "name": "Electronic Circuit Analysis",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE22",
+    "name": "Signals and Systems",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE23",
+    "name": "Digital System Design",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE24",
+    "name": "Electromagnetic Waves and Transmission Lines",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE25",
+    "name": "Probability Theory and Stochastic Processes",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE26",
+    "name": "Electronic Devices and Circuits Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE27",
+    "name": "Digital System Design Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE28",
+    "name": "Python Programming Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 3,
+    "code": "HTE29",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE30",
+    "name": "Analog Communications",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE31",
+    "name": "Linear IC Applications",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE32",
+    "name": "Analog and Digital Electronics",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE33",
+    "name": "Control Systems",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE34",
+    "name": "Electronic Circuit Analysis Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE35",
+    "name": "Analog Communications Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE36",
+    "name": "Linear IC Applications Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE37",
+    "name": "Universal Human Values",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 4,
+    "code": "HTE38",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE39",
+    "name": "Digital Communications",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE40",
+    "name": "Microprocessors and Microcontrollers",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE41",
+    "name": "Antennas and Wave Propagation",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE42",
+    "name": "Digital Signal Processing",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE43",
+    "name": "Professional Elective – I",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE44",
+    "name": "Digital Communications Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE45",
+    "name": "Microprocessors Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE46",
+    "name": "Digital Signal Processing Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 5,
+    "code": "HTE47",
+    "name": "Skill Development Course",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE48",
+    "name": "VLSI Design",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE49",
+    "name": "Computer Networks",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE50",
+    "name": "Microwave Engineering",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE51",
+    "name": "Professional Elective – II",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE52",
+    "name": "Open Elective – I",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE53",
+    "name": "VLSI Design Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE54",
+    "name": "Microwave Engineering Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE55",
+    "name": "Mini Project",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 6,
+    "code": "HTE56",
+    "name": "Internship",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE57",
+    "name": "Optical Communications",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE58",
+    "name": "Embedded Systems",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE59",
+    "name": "Professional Elective – III",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE60",
+    "name": "Professional Elective – IV",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE61",
+    "name": "Open Elective – II",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE62",
+    "name": "Optical Communications Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE63",
+    "name": "Embedded Systems Laboratory",
+    "category": "Lab",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE64",
+    "name": "Project Work – Phase I",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 7,
+    "code": "HTE65",
+    "name": "Seminar",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 8,
+    "code": "HTE66",
+    "name": "Professional Elective – V",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 8,
+    "code": "HTE67",
+    "name": "Open Elective – III",
+    "category": "Theory",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 8,
+    "code": "HTE68",
+    "name": "Project Work – Phase II",
+    "category": "Project",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 8,
+    "code": "HTE69",
+    "name": "Internship / Industrial Training",
+    "category": "Practical",
+    "maxMarks": 100
+  },
+  {
+    "branch": "ECE",
+    "semester": 8,
+    "code": "HTE70",
+    "name": "Comprehensive Viva-Voce",
+    "category": "Viva",
+    "maxMarks": 100
+  }
+]

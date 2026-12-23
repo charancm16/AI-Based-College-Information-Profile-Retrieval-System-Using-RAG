@@ -1,0 +1,15 @@
+{
+  "isPlaceholder": true,
+  "warning": "Front-end demo credentials only. Replace with a secure backend before production use.",
+  "student": {
+    "rollNumber": "HTECSE001",
+    "password": "HtetStudent2026!",
+    "isPlaceholder": true
+  },
+  "faculty": {
+    "facultyId": "HTET-FAC-001",
+    "department": "CSE",
+    "password": "HtetFaculty2026!",
+    "isPlaceholder": true
+  }
+}

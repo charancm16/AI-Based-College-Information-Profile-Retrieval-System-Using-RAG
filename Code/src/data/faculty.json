@@ -1,0 +1,1370 @@
+[
+  {
+    "facultyId": "CSEF01",
+    "password": "CSEF01",
+    "role": "faculty",
+    "fullName": "Dr. Kalyani Varma",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 24,
+    "experienceLabel": "24 years",
+    "email": "kalyani.varma@faculty.example.edu.in",
+    "phone": "8314815611",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC01",
+        "subjectName": "Mathematics - I",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC13",
+        "subjectName": "Basic Civil and Mechanical Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC25",
+        "subjectName": "Operating Systems",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTC37",
+        "subjectName": "Design and Analysis of Algorithms Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 5,
+        "code": "HTC49",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 7,
+        "code": "HTC61",
+        "subjectName": "Professional Elective - III",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/csef01.png"
+  },
+  {
+    "facultyId": "CSEF02",
+    "password": "CSEF02",
+    "role": "faculty",
+    "fullName": "Mr. Srinivasa Chowdary",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 19,
+    "experienceLabel": "19 years",
+    "email": "srinivasa.chowdary@faculty.example.edu.in",
+    "phone": "8785690208",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC02",
+        "subjectName": "Applied Physics",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC14",
+        "subjectName": "Data Structures",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC26",
+        "subjectName": "OOP Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTC38",
+        "subjectName": "Software Engineering Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTC50",
+        "subjectName": "Cloud Computing",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTC62",
+        "subjectName": "Professional Elective - IV",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/csef02.png"
+  },
+  {
+    "facultyId": "CSEF03",
+    "password": "CSEF03",
+    "role": "faculty",
+    "fullName": "Mr. Srikanth Kota",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 15,
+    "experienceLabel": "15 years",
+    "email": "srikanth.kota@faculty.example.edu.in",
+    "phone": "8331644874",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC03",
+        "subjectName": "Programming for Problem Solving",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC15",
+        "subjectName": "Digital Logic Design",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC27",
+        "subjectName": "DBMS Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTC39",
+        "subjectName": "Web Technologies Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTC51",
+        "subjectName": "Cryptography and Network Security",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTC63",
+        "subjectName": "Open Elective - II",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/csef03.png"
+  },
+  {
+    "facultyId": "CSEF04",
+    "password": "CSEF04",
+    "role": "faculty",
+    "fullName": "Dr. Padmaja Yadav",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 13,
+    "experienceLabel": "13 years",
+    "email": "padmaja.yadav@faculty.example.edu.in",
+    "phone": "8201349441",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC04",
+        "subjectName": "Basic Electrical and Electronics Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC16",
+        "subjectName": "Communicative English",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC28",
+        "subjectName": "Operating Systems Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTC40",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 6,
+        "code": "HTC52",
+        "subjectName": "Software Project Management",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTC64",
+        "subjectName": "Deep Learning Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      }
+    ],
+    "avatar": "./assets/faculty/csef04.png"
+  },
+  {
+    "facultyId": "CSEF05",
+    "password": "CSEF05",
+    "role": "faculty",
+    "fullName": "Ms. Narayana Dasari",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 12,
+    "experienceLabel": "12 years",
+    "email": "narayana.dasari@faculty.example.edu.in",
+    "phone": "8323980247",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC05",
+        "subjectName": "Engineering Graphics",
+        "category": "Theory / Practical",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC17",
+        "subjectName": "Engineering Chemistry Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTC29",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 5,
+        "code": "HTC41",
+        "subjectName": "Machine Learning",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTC53",
+        "subjectName": "Professional Elective - II",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTC65",
+        "subjectName": "IoT Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      }
+    ],
+    "avatar": "./assets/faculty/csef05.png"
+  },
+  {
+    "facultyId": "CSEF06",
+    "password": "CSEF06",
+    "role": "faculty",
+    "fullName": "Ms. Madhavi Bhupathi",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. (CSE)",
+    "experience": 12,
+    "experienceLabel": "12 years",
+    "email": "madhavi.bhupathi@faculty.example.edu.in",
+    "phone": "8749931845",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC06",
+        "subjectName": "English / Communication Skills",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTC18",
+        "subjectName": "Data Structures Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTC30",
+        "subjectName": "Environmental Science",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC42",
+        "subjectName": "Computer Organization and Architecture",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTC54",
+        "subjectName": "Open Elective - I",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTC66",
+        "subjectName": "Project Work - Phase I",
+        "category": "Project",
+        "classesHeld": 20
+      }
+    ],
+    "avatar": "./assets/faculty/csef06.png"
+  },
+  {
+    "facultyId": "CSEF07",
+    "password": "CSEF07",
+    "role": "faculty",
+    "fullName": "Ms. Ramesh Nallamilli",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 10,
+    "experienceLabel": "10 years",
+    "email": "ramesh.nallamilli@faculty.example.edu.in",
+    "phone": "8864615109",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC07",
+        "subjectName": "Applied Physics Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 2,
+        "code": "HTC19",
+        "subjectName": "IT Workshop",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTC31",
+        "subjectName": "Computer Networks",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC43",
+        "subjectName": "Compiler Design",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTC55",
+        "subjectName": "Cloud Computing Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 7,
+        "code": "HTC67",
+        "subjectName": "Seminar",
+        "category": "Practical",
+        "classesHeld": 12
+      }
+    ],
+    "avatar": "./assets/faculty/csef07.png"
+  },
+  {
+    "facultyId": "CSEF08",
+    "password": "CSEF08",
+    "role": "faculty",
+    "fullName": "Ms. Padmaja Rao",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 3,
+    "experienceLabel": "3 years",
+    "email": "padmaja.rao@faculty.example.edu.in",
+    "phone": "8231149902",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC08",
+        "subjectName": "Programming for Problem Solving Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 2,
+        "code": "HTC20",
+        "subjectName": "Engineering Workshop",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 4,
+        "code": "HTC32",
+        "subjectName": "Design and Analysis of Algorithms",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC44",
+        "subjectName": "Artificial Intelligence",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTC56",
+        "subjectName": "Network Security Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 8,
+        "code": "HTC68",
+        "subjectName": "Professional Elective - V",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/csef08.png"
+  },
+  {
+    "facultyId": "CSEF09",
+    "password": "CSEF09",
+    "role": "faculty",
+    "fullName": "Mr. Rajesh Murthy",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 2,
+    "experienceLabel": "2 years",
+    "email": "rajesh.murthy@faculty.example.edu.in",
+    "phone": "8651003178",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC09",
+        "subjectName": "Basic Electrical Engineering Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTC21",
+        "subjectName": "Discrete Mathematics",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTC33",
+        "subjectName": "Software Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC45",
+        "subjectName": "Professional Elective - I",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTC57",
+        "subjectName": "Mini Project",
+        "category": "Project",
+        "classesHeld": 20
+      },
+      {
+        "semester": 8,
+        "code": "HTC69",
+        "subjectName": "Open Elective - III",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/csef09.png"
+  },
+  {
+    "facultyId": "CSEF10",
+    "password": "CSEF10",
+    "role": "faculty",
+    "fullName": "Dr. Rajesh Dasari",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 7,
+    "experienceLabel": "7 years",
+    "email": "rajesh.dasari@faculty.example.edu.in",
+    "phone": "8185414889",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTC10",
+        "subjectName": "Engineering Workshop",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 3,
+        "code": "HTC22",
+        "subjectName": "Mathematics - III",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTC34",
+        "subjectName": "Formal Languages and Automata Theory",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC46",
+        "subjectName": "Machine Learning Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTC58",
+        "subjectName": "Internship / Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 8,
+        "code": "HTC70",
+        "subjectName": "Project Work - Phase II",
+        "category": "Project",
+        "classesHeld": 20
+      }
+    ],
+    "avatar": "./assets/faculty/csef10.png"
+  },
+  {
+    "facultyId": "CSEF11",
+    "password": "CSEF11",
+    "role": "faculty",
+    "fullName": "Ms. Rajesh Nallamilli",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (CSE)",
+    "experience": 7,
+    "experienceLabel": "7 years",
+    "email": "rajesh.nallamilli@faculty.example.edu.in",
+    "phone": "8786817770",
+    "subjects": [
+      {
+        "semester": 2,
+        "code": "HTC11",
+        "subjectName": "Mathematics - II",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC23",
+        "subjectName": "Object Oriented Programming",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTC35",
+        "subjectName": "Probability and Statistics",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTC47",
+        "subjectName": "Compiler Design Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 7,
+        "code": "HTC59",
+        "subjectName": "Deep Learning",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTC71",
+        "subjectName": "Internship / Industrial Training",
+        "category": "Practical",
+        "classesHeld": 12
+      }
+    ],
+    "avatar": "./assets/faculty/csef11.png"
+  },
+  {
+    "facultyId": "CSEF12",
+    "password": "CSEF12",
+    "role": "faculty",
+    "fullName": "Dr. Jagadish Tadepalli",
+    "department": "CSE",
+    "departmentName": "CSE - Computer Science Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (CSE)",
+    "experience": 4,
+    "experienceLabel": "4 years",
+    "email": "jagadish.tadepalli@faculty.example.edu.in",
+    "phone": "8511199224",
+    "subjects": [
+      {
+        "semester": 2,
+        "code": "HTC12",
+        "subjectName": "Engineering Chemistry",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTC24",
+        "subjectName": "Database Management Systems",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTC36",
+        "subjectName": "Computer Networks Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 5,
+        "code": "HTC48",
+        "subjectName": "Artificial Intelligence Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 7,
+        "code": "HTC60",
+        "subjectName": "Internet of Things (IoT)",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTC72",
+        "subjectName": "Comprehensive Viva-Voce",
+        "category": "Viva",
+        "classesHeld": 2
+      }
+    ],
+    "avatar": "./assets/faculty/csef12.png"
+  },
+  {
+    "facultyId": "ECEF01",
+    "password": "ECEF01",
+    "role": "faculty",
+    "fullName": "Dr. Sridevi Nallamilli",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Professor",
+    "qualification": "Ph.D. (ECE)",
+    "experience": 21,
+    "experienceLabel": "21 years",
+    "email": "sridevi.nallamilli@faculty.example.edu.in",
+    "phone": "8601847700",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE01",
+        "subjectName": "Engineering Physics",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTE11",
+        "subjectName": "Communicative English",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTE21",
+        "subjectName": "Electronic Circuit Analysis",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTE31",
+        "subjectName": "Linear IC Applications",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTE41",
+        "subjectName": "Antennas and Wave Propagation",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTE51",
+        "subjectName": "Professional Elective - II",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTE61",
+        "subjectName": "Open Elective - II",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/ecef01.png"
+  },
+  {
+    "facultyId": "ECEF02",
+    "password": "ECEF02",
+    "role": "faculty",
+    "fullName": "Dr. Srinivasa Naidu",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Professor",
+    "qualification": "M.Tech (ECE)",
+    "experience": 21,
+    "experienceLabel": "21 years",
+    "email": "srinivasa.naidu@faculty.example.edu.in",
+    "phone": "8609744186",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE02",
+        "subjectName": "Linear Algebra & Calculus",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTE12",
+        "subjectName": "Engineering Chemistry",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTE22",
+        "subjectName": "Signals and Systems",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTE32",
+        "subjectName": "Analog and Digital Electronics",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTE42",
+        "subjectName": "Digital Signal Processing",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTE52",
+        "subjectName": "Open Elective - I",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTE62",
+        "subjectName": "Optical Communications Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      }
+    ],
+    "avatar": "./assets/faculty/ecef02.png"
+  },
+  {
+    "facultyId": "ECEF03",
+    "password": "ECEF03",
+    "role": "faculty",
+    "fullName": "Dr. Rajesh Nallamilli",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (ECE)",
+    "experience": 16,
+    "experienceLabel": "16 years",
+    "email": "rajesh.nallamilli@faculty.example.edu.in",
+    "phone": "8801292645",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE03",
+        "subjectName": "Basic Electrical & Electronics Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTE13",
+        "subjectName": "Differential Equations & Vector Calculus",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTE23",
+        "subjectName": "Digital System Design",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTE33",
+        "subjectName": "Control Systems",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTE43",
+        "subjectName": "Professional Elective - I",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTE53",
+        "subjectName": "VLSI Design Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 7,
+        "code": "HTE63",
+        "subjectName": "Embedded Systems Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      }
+    ],
+    "avatar": "./assets/faculty/ecef03.png"
+  },
+  {
+    "facultyId": "ECEF04",
+    "password": "ECEF04",
+    "role": "faculty",
+    "fullName": "Ms. Kavitha Kumari",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (ECE)",
+    "experience": 10,
+    "experienceLabel": "10 years",
+    "email": "kavitha.kumari@faculty.example.edu.in",
+    "phone": "8680022404",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE04",
+        "subjectName": "Engineering Graphics",
+        "category": "Theory / Practical",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTE11*",
+        "subjectName": "Basic Civil & Mechanical Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTE24",
+        "subjectName": "Electromagnetic Waves and Transmission Lines",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTE34",
+        "subjectName": "Electronic Circuit Analysis Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 5,
+        "code": "HTE44",
+        "subjectName": "Digital Communications Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTE54",
+        "subjectName": "Microwave Engineering Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 7,
+        "code": "HTE64",
+        "subjectName": "Project Work - Phase I",
+        "category": "Project",
+        "classesHeld": 20
+      }
+    ],
+    "avatar": "./assets/faculty/ecef04.png"
+  },
+  {
+    "facultyId": "ECEF05",
+    "password": "ECEF05",
+    "role": "faculty",
+    "fullName": "Dr. Radhika Kota",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Associate Professor",
+    "qualification": "Ph.D. (ECE)",
+    "experience": 11,
+    "experienceLabel": "11 years",
+    "email": "radhika.kota@faculty.example.edu.in",
+    "phone": "8965309207",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE05",
+        "subjectName": "Introduction to Programming",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 2,
+        "code": "HTE15",
+        "subjectName": "Electronic Devices and Circuits",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 3,
+        "code": "HTE25",
+        "subjectName": "Probability Theory and Stochastic Processes",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 4,
+        "code": "HTE35",
+        "subjectName": "Analog Communications Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 5,
+        "code": "HTE45",
+        "subjectName": "Microprocessors Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTE55",
+        "subjectName": "Mini Project",
+        "category": "Project",
+        "classesHeld": 20
+      },
+      {
+        "semester": 7,
+        "code": "HTE65",
+        "subjectName": "Seminar",
+        "category": "Practical",
+        "classesHeld": 12
+      }
+    ],
+    "avatar": "./assets/faculty/ecef05.png"
+  },
+  {
+    "facultyId": "ECEF06",
+    "password": "ECEF06",
+    "role": "faculty",
+    "fullName": "Dr. Prasanna Naidu",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Associate Professor",
+    "qualification": "M.Tech (ECE)",
+    "experience": 13,
+    "experienceLabel": "13 years",
+    "email": "prasanna.naidu@faculty.example.edu.in",
+    "phone": "8518156609",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE06",
+        "subjectName": "IT Workshop",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 2,
+        "code": "HTE16",
+        "subjectName": "Communicative English Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTE26",
+        "subjectName": "Electronic Devices and Circuits Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTE36",
+        "subjectName": "Linear IC Applications Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 5,
+        "code": "HTE46",
+        "subjectName": "Digital Signal Processing Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 6,
+        "code": "HTE56",
+        "subjectName": "Internship",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 8,
+        "code": "HTE66",
+        "subjectName": "Professional Elective - V",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/ecef06.png"
+  },
+  {
+    "facultyId": "ECEF07",
+    "password": "ECEF07",
+    "role": "faculty",
+    "fullName": "Dr. Radhika Naidu",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "M.Tech (ECE)",
+    "experience": 3,
+    "experienceLabel": "3 years",
+    "email": "radhika.naidu@faculty.example.edu.in",
+    "phone": "8484836551",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE07",
+        "subjectName": "Engineering Physics Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 2,
+        "code": "HTE17",
+        "subjectName": "Engineering Chemistry Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTE27",
+        "subjectName": "Digital System Design Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTE37",
+        "subjectName": "Universal Human Values",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTE47",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 7,
+        "code": "HTE57",
+        "subjectName": "Optical Communications",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTE67",
+        "subjectName": "Open Elective - III",
+        "category": "Theory",
+        "classesHeld": 40
+      }
+    ],
+    "avatar": "./assets/faculty/ecef07.png"
+  },
+  {
+    "facultyId": "ECEF08",
+    "password": "ECEF08",
+    "role": "faculty",
+    "fullName": "Dr. Kavitha Vemula",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (ECE)",
+    "experience": 3,
+    "experienceLabel": "3 years",
+    "email": "kavitha.vemula@faculty.example.edu.in",
+    "phone": "8230214188",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE08",
+        "subjectName": "Electrical & Electronics Engineering Workshop",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 2,
+        "code": "HTE18",
+        "subjectName": "Engineering Workshop",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 3,
+        "code": "HTE28",
+        "subjectName": "Python Programming Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 4,
+        "code": "HTE38",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 6,
+        "code": "HTE48",
+        "subjectName": "VLSI Design",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTE58",
+        "subjectName": "Embedded Systems",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTE68",
+        "subjectName": "Project Work - Phase II",
+        "category": "Project",
+        "classesHeld": 20
+      }
+    ],
+    "avatar": "./assets/faculty/ecef08.png"
+  },
+  {
+    "facultyId": "ECEF09",
+    "password": "ECEF09",
+    "role": "faculty",
+    "fullName": "Dr. Venkata Murthy",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (ECE)",
+    "experience": 5,
+    "experienceLabel": "5 years",
+    "email": "venkata.murthy@faculty.example.edu.in",
+    "phone": "8490338028",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE09",
+        "subjectName": "Computer Programming Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 2,
+        "code": "HTE19",
+        "subjectName": "Electronics Workshop / Laboratory",
+        "category": "Lab",
+        "classesHeld": 16
+      },
+      {
+        "semester": 3,
+        "code": "HTE29",
+        "subjectName": "Skill Development Course",
+        "category": "Practical",
+        "classesHeld": 12
+      },
+      {
+        "semester": 5,
+        "code": "HTE39",
+        "subjectName": "Digital Communications",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTE49",
+        "subjectName": "Computer Networks",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTE59",
+        "subjectName": "Professional Elective - III",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTE69",
+        "subjectName": "Internship / Industrial Training",
+        "category": "Practical",
+        "classesHeld": 12
+      }
+    ],
+    "avatar": "./assets/faculty/ecef09.png"
+  },
+  {
+    "facultyId": "ECEF10",
+    "password": "ECEF10",
+    "role": "faculty",
+    "fullName": "Dr. Rajesh Dasari",
+    "department": "ECE",
+    "departmentName": "ECE - Electronics and Communication Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "Ph.D. (ECE)",
+    "experience": 5,
+    "experienceLabel": "5 years",
+    "email": "rajesh.dasari@faculty.example.edu.in",
+    "phone": "8681448764",
+    "subjects": [
+      {
+        "semester": 1,
+        "code": "HTE10",
+        "subjectName": "NSS / NCC / Community Service",
+        "category": "Activity",
+        "classesHeld": 10
+      },
+      {
+        "semester": 2,
+        "code": "HTE20",
+        "subjectName": "Health and Wellness, Yoga and Sports",
+        "category": "Activity",
+        "classesHeld": 10
+      },
+      {
+        "semester": 4,
+        "code": "HTE30",
+        "subjectName": "Analog Communications",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 5,
+        "code": "HTE40",
+        "subjectName": "Microprocessors and Microcontrollers",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 6,
+        "code": "HTE50",
+        "subjectName": "Microwave Engineering",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 7,
+        "code": "HTE60",
+        "subjectName": "Professional Elective - IV",
+        "category": "Theory",
+        "classesHeld": 40
+      },
+      {
+        "semester": 8,
+        "code": "HTE70",
+        "subjectName": "Comprehensive Viva-Voce",
+        "category": "Viva",
+        "classesHeld": 2
+      }
+    ],
+    "avatar": "./assets/faculty/ecef10.png"
+  }
+]
